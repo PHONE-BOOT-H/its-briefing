@@ -68,33 +68,33 @@
    - 분야: 신호·관제 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://aceh.tribunnews.com/nanggroe/1055524/banda-aceh-hadirkan-atcs-lampu-lalu-lintas-cerdas-beroperasi-di-tiga-persimpangan
 
-14. Kapsch opens SR 509 and SR 167 express toll lanes in Washington
+14. Smart traffic management system increases road safety, efficiency in Liaoning
+   - 분야: 신호·관제 / 게재일: 2026-11-23 / 매체: 巴士的報
+   - 원문: https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkxyc1dyUktzZ0VtR3hzV3p2VEI0aGlSdHE5RUlqYmlqNnlnQldfZUx6M2lmenpTWlpPN21TbU1nWFQ1TXhUWVM5c3hJY2VCQnRMaUMzN1BUYzRuMXpPRGxUeFhlYkx3UmN3TmY4U1pFSU9UT2g5QTRBTjZLNFlLNWtQVU8wbDM0SE5URFVnSmc3QzdWMVBsT3RiaURXN1dNU2tVajRZamx0RFFkSDloM2lPUmp3Ti1NSlJkRC1lcl9YdWNkU2Fn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+15. Kapsch opens SR 509 and SR 167 express toll lanes in Washington
    - 분야: 요금·통행료 / 게재일: 2026-11-25 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/tolling/kapsch-opens-sr-509-and-sr-167-express-toll-lanes-in-washington.html
 
-15. Las Palmas takes digital push into ship traffic control
+16. Las Palmas takes digital push into ship traffic control
    - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: Splash247
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEU0S2xxTGJDSHlzYTNlRW8xU2t0YXlYLUMzQWR0YXJlUUtfYkdQek1mMWJIWm8tVTZGY3VnSFppM0plSXFqc2xaSGp0Wms2UDNuNGdTY2JnRHVvVjZ6RWZ6UHZvWkpaUVd4MUNVRU0xR3FGMEFkT1A5aTZMSS1YVjV5RDk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. President of Intelligent Transport System Indonesia for 2026–2029 elected
+17. President of Intelligent Transport System Indonesia for 2026–2029 elected
    - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: RRI.co.id
    - 원문: https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHBleV9JWXpQOHltVVU4Sk9WZXgzN2dCMjY4cS0yWG5PYmwtRjF0Q0JMVkdoNXRlS01qcDdqNkFfWVdOYlJYYldjQXk1RWtWdDM4dl9nMm9wbzlQd1RwVHVUOU0ydUgtci1iRWlJS1hLbEsyUjJXaUpDUVRjWTBOMmh0VEY3a1JXTGlWc3BhdEFCeWl3S0ozb2hDcm12aHR0UTBPZW5TbndzQU9oWnlkUw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. ‘One step closer’: Stantec awarded contract for Hwy 17 expansion
+18. ‘One step closer’: Stantec awarded contract for Hwy 17 expansion
    - 분야: 산업·투자 / 게재일: 2026-11-23 / 매체: My Barry's Bay Now
    - 원문: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFJVT1lmS0ZTU2xaZ1NVUWg0SkJyRVBTcHdnaURvMXJxcjFLbF9Bd0JkdWRhMlVfcS1ZQ3ltLXc2QndZaDN5LVBGMWE0ZEVxT1ptTzc5QkNhNThoQWxuSFVuUFJlTUxsR1VpeFJDUkV2OU16ajRmVnFmQV9OUVc4OU9NSVN4REJPOGc4alRZT0NHalpKZFV1RElQWkI3bmVUc1kwTjloaXJPZUJTM1BzakNPc0RIekpCTHhV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Elbit Systems Deutschland Wins Contract To Equip German Navy Frigates With EW Suites
+19. Penang ANPR: 27,734 Parking Fines Cancelled, Future Plans Explained
+   - 분야: 단속·집행 / 게재일: 2026-11-23 / 매체: Carz Automedia Malaysia
+   - 원문: https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1JxM3V1S1BFZ1UtajhGeGJJN1lmZWhVYTRUalUwcnB0MjhkTWloYzM0OG1nNlJsZENQYjBDOXFkYXpRS0NGRHBINWxUMDZHNDVjcndSMk9Ya3pyTmRPNW5FZ09Cb0RIaVZsVU5uZm9hUnpXaUZpcTFPSjUzcmVlaVpETU92M0RpSU8tRkx0RExVNThMWjBnbkZYMS0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. Elbit Systems Deutschland Wins Contract To Equip German Navy Frigates With EW Suites
    - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Ocean News & Technology
    - 원문: https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmF6NEVfNDBmZnVBOW1BRWVJT3otQlFzUFFpWlBrcmF3b2U2bWNSN05XUEFwSWw3UEFGS041N3N2bFVRYmpVSlJTM0E3R3JEeFFNS2xKeldackFwVUNSY2x4ZWhYTXFMY1l3VzV3eVF4OWlRLWNWWjFILWlvaERjMFNSckZtNlpuOElIRmJIUDdmdXRyU2RVa3Jkb1FudVJMTjU2dEVBUGVocUZTXzN0OFFzdllUdDRtYWY0Qg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. AIS wins contract for cable protection at 390MW Shinan-Ui wind farm
-   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Energy Monitor
-   - 원문: https://news.google.com/rss/articles/CBMifEFVX3lxTFBKemtsOWRmWm1mNi1zcURQTlhOX1FqZWVwTzVHNmt6RWc2R09EX0JialRtT1M5cndYRTdtTU5aNm42R0t3Nmk4WkllQm05QnhVZU1hYzdEQTBra3gtX0ZQRW5YYXdXb1ZsbUhOM0x6VkRJRnlqLXpFdUJDdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. BMD wins contract for Tonkin Highway interchange project in Australia
-   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: World Construction Network
-   - 원문: https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWt3bVRKTGtIMUt2TmRzd3hLTUczc1pwMlJIUHU1WnhTcDJTX29pLUFzTHlOdkl5cnNLcXZlSjZFTENRVUtMSEtNand2d3ZKSVNqSF9CVnR3cnBMVjZEOGd4aFV5aEJPWDB4TTluazRWSW5ZaEtWZW1HR05JT1dOMkstT1lxQnNMei05M242QQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -162,25 +162,25 @@
    - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 뉴스핌
    - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE02bmp3TTFfeU5TNEtMeVVoS1R4b2k2Z3lXOTFwZ1BpUXpYSERiUy12NHkzLVgwZUVfeHhMSWpLSUwzdDdveTFZUlRWRUZ1TjFSN3hQeUl1SjRrVngw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 테슬라 자율주행 'FSD V15' 공개, 리얼리티 뷰로 주행 상황 실시간 구현
-   - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 데이터투자
-   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRGZ1NGs3REVQVS1uWDd0ZDdLRnJFc2tlRmpna2RxWGxoUWRyWWdCSUI1TTQ4eUZhdWpMWlR2X2JUS2VGbWRZUUM5ZzlCeFRTdGVCNTV2ckg4Ui1uazBPaFNwVFFaMlBQUWp5cE1OVlV0akE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. 스트라드비젼, 日 완성차에 비전 인식 SW 양산 공급..E2E 자율주행 공략
+16. 스트라드비젼, 日 완성차에 비전 인식 SW 양산 공급..E2E 자율주행 공략
    - 분야: 자율주행 / 게재일: 2026-11-25 / 매체: 데일리카
    - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZ3lWVVZLcVFWaXNJTEVmUDhOQXBKRTVfdDNQanEyWjRXWnJ3MWxsNWJfRkR2Ui0wYTMteWdNdUdWc0xZNG0yVGpJR2xZX0d5eEl1QzRhYnNuakF5ZUxlT0FMV1BlajN3Ti1vRVhvZVBlYlFRQlE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 인천 강화 학교 자율주행 AI로봇, 한 업체가 독점 공급…인천시의회 예산 전액 삭감
+17. 인천 강화 학교 자율주행 AI로봇, 한 업체가 독점 공급…인천시의회 예산 전액 삭감
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 인천일보
    - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9VUnNIalJ1ZWhoZEJuV1lsR0RBX1FSbE12UkhqM2RuOWtKMi1PVC1VV1BpNEVXVGpueGh3Mk5vaTlnVXUxYXcxZnV4eFozQ2lZNmJlazhVVkw4Yzc2aVNyb0NZM3RGZmI4aFFNUXBRbFM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 로봇택배·자율주행…'세종 미래도시' 2191가구
+18. 로봇택배·자율주행…'세종 미래도시' 2191가구
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 한국경제
    - 원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMTl1bjRyRkRxUzRvdWV4QjNzck5lTVg1QzU0WXpNUFJNaHRzMEdsXzFwWm1iaDVFVWhXOWs3VGY3bzkzczZaMThxY3NTVkRuMzA3eG43T05sUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. EU, 테슬라 자율주행 기술 승인 논의 연기
+19. EU, 테슬라 자율주행 기술 승인 논의 연기
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 더구루
    - 원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XOWotU1ZGd0gzaFV4RGVCSHhLZktudi1tb2NveEdPMDBKQ3BBMG93YjQ5eV90R2dxSklUejZiRzNSWXY5MUZwRnVJcVdqX19DMHVvUEM1cDFQcUN0RkxCX3B0VQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 테슬라의 새로운 자율주행 V15
+   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 일요시사
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OQjRVT3pSRnA2amlYamdsemdsLTFaejJLRHVwaW5pZmkyWW1RUVFsMzVBOXhSS2ZCZU84Znk1R1lSdnd2SFFUVU5GTVJDbFh5V3Q3dnNTendjY3pkbkREVjZialg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
