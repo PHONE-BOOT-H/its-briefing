@@ -1,4 +1,4 @@
-# ITS 브리핑 2026-11-28
+# ITS 브리핑 2026-11-29
 
 해외 ITS 기사·국내 ITS 기사·해외 발주 공고를 매일 06시에 모은 것입니다.
 이미 게시판에 올린 건, 관련도가 낮은 건, 원문이 오래된 건은 빼고 후보만 남겼습니다.
@@ -68,33 +68,33 @@
    - 분야: 신호·관제 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://aceh.tribunnews.com/nanggroe/1055524/banda-aceh-hadirkan-atcs-lampu-lalu-lintas-cerdas-beroperasi-di-tiga-persimpangan
 
-14. Smart traffic management system increases road safety, efficiency in Liaoning
-   - 분야: 신호·관제 / 게재일: 2026-11-23 / 매체: 巴士的報
-   - 원문: https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkxyc1dyUktzZ0VtR3hzV3p2VEI0aGlSdHE5RUlqYmlqNnlnQldfZUx6M2lmenpTWlpPN21TbU1nWFQ1TXhUWVM5c3hJY2VCQnRMaUMzN1BUYzRuMXpPRGxUeFhlYkx3UmN3TmY4U1pFSU9UT2g5QTRBTjZLNFlLNWtQVU8wbDM0SE5URFVnSmc3QzdWMVBsT3RiaURXN1dNU2tVajRZamx0RFFkSDloM2lPUmp3Ti1NSlJkRC1lcl9YdWNkU2Fn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-15. [호주] 신호데이터 기반 ‘보행자 지체시간’ 분석…차량 중심 신호운영 개선 논의
-   - 분야: 신호·관제 / 게재일: 2026-11-22 / 매체: ITS Korea
-   - 원문: https://imoveaustralia.com/its-monday/23-november-2026/?utm_source=chatgpt.com
-
-16. Kapsch opens SR 509 and SR 167 express toll lanes in Washington
+14. Kapsch opens SR 509 and SR 167 express toll lanes in Washington
    - 분야: 요금·통행료 / 게재일: 2026-11-25 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/tolling/kapsch-opens-sr-509-and-sr-167-express-toll-lanes-in-washington.html
 
-17. Chennai to get Rs 645-crore intelligent transport system with Japanese assistance
-   - 분야: 신호·관제 / 게재일: 2026-11-24 / 매체: News On AIR
-   - 원문: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTTh4S0RGTUhCU1VVSjNTc1Q0ZWhqb0NvTFNMNWUxak1BNDBJSnpzZW9ieFlYYktKRm1jV002TlBtc0d0S3dySE96ZkVlaktzQ092S2tJclZqNWlwZGJnWEp2dDVDd0pqNlRCU3JQOEZ6UjRMQk11U1JlWkVfQkhYYzZiN245VXJiMS0wRXdVVXhCUFViTFpoUHVHZWt2Q2ZGN3ZCbTFUMHVYb28?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-18. Las Palmas takes digital push into ship traffic control
+15. Las Palmas takes digital push into ship traffic control
    - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: Splash247
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEU0S2xxTGJDSHlzYTNlRW8xU2t0YXlYLUMzQWR0YXJlUUtfYkdQek1mMWJIWm8tVTZGY3VnSFppM0plSXFqc2xaSGp0Wms2UDNuNGdTY2JnRHVvVjZ6RWZ6UHZvWkpaUVd4MUNVRU0xR3FGMEFkT1A5aTZMSS1YVjV5RDk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. ‘One step closer’: Stantec awarded contract for Hwy 17 expansion
+16. President of Intelligent Transport System Indonesia for 2026–2029 elected
+   - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: RRI.co.id
+   - 원문: https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHBleV9JWXpQOHltVVU4Sk9WZXgzN2dCMjY4cS0yWG5PYmwtRjF0Q0JMVkdoNXRlS01qcDdqNkFfWVdOYlJYYldjQXk1RWtWdDM4dl9nMm9wbzlQd1RwVHVUOU0ydUgtci1iRWlJS1hLbEsyUjJXaUpDUVRjWTBOMmh0VEY3a1JXTGlWc3BhdEFCeWl3S0ozb2hDcm12aHR0UTBPZW5TbndzQU9oWnlkUw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+17. ‘One step closer’: Stantec awarded contract for Hwy 17 expansion
    - 분야: 산업·투자 / 게재일: 2026-11-23 / 매체: My Barry's Bay Now
    - 원문: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFJVT1lmS0ZTU2xaZ1NVUWg0SkJyRVBTcHdnaURvMXJxcjFLbF9Bd0JkdWRhMlVfcS1ZQ3ltLXc2QndZaDN5LVBGMWE0ZEVxT1ptTzc5QkNhNThoQWxuSFVuUFJlTUxsR1VpeFJDUkV2OU16ajRmVnFmQV9OUVc4OU9NSVN4REJPOGc4alRZT0NHalpKZFV1RElQWkI3bmVUc1kwTjloaXJPZUJTM1BzakNPc0RIekpCTHhV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Penang ANPR: 27,734 Parking Fines Cancelled, Future Plans Explained
-   - 분야: 단속·집행 / 게재일: 2026-11-23 / 매체: Carz Automedia Malaysia
-   - 원문: https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1JxM3V1S1BFZ1UtajhGeGJJN1lmZWhVYTRUalUwcnB0MjhkTWloYzM0OG1nNlJsZENQYjBDOXFkYXpRS0NGRHBINWxUMDZHNDVjcndSMk9Ya3pyTmRPNW5FZ09Cb0RIaVZsVU5uZm9hUnpXaUZpcTFPSjUzcmVlaVpETU92M0RpSU8tRkx0RExVNThMWjBnbkZYMS0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+18. Elbit Systems Deutschland Wins Contract To Equip German Navy Frigates With EW Suites
+   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Ocean News & Technology
+   - 원문: https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmF6NEVfNDBmZnVBOW1BRWVJT3otQlFzUFFpWlBrcmF3b2U2bWNSN05XUEFwSWw3UEFGS041N3N2bFVRYmpVSlJTM0E3R3JEeFFNS2xKeldackFwVUNSY2x4ZWhYTXFMY1l3VzV3eVF4OWlRLWNWWjFILWlvaERjMFNSckZtNlpuOElIRmJIUDdmdXRyU2RVa3Jkb1FudVJMTjU2dEVBUGVocUZTXzN0OFFzdllUdDRtYWY0Qg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. AIS wins contract for cable protection at 390MW Shinan-Ui wind farm
+   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Energy Monitor
+   - 원문: https://news.google.com/rss/articles/CBMifEFVX3lxTFBKemtsOWRmWm1mNi1zcURQTlhOX1FqZWVwTzVHNmt6RWc2R09EX0JialRtT1M5cndYRTdtTU5aNm42R0t3Nmk4WkllQm05QnhVZU1hYzdEQTBra3gtX0ZQRW5YYXdXb1ZsbUhOM0x6VkRJRnlqLXpFdUJDdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. BMD wins contract for Tonkin Highway interchange project in Australia
+   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: World Construction Network
+   - 원문: https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWt3bVRKTGtIMUt2TmRzd3hLTUczc1pwMlJIUHU1WnhTcDJTX29pLUFzTHlOdkl5cnNLcXZlSjZFTENRVUtMSEtNand2d3ZKSVNqSF9CVnR3cnBMVjZEOGd4aFV5aEJPWDB4TTluazRWSW5ZaEtWZW1HR05JT1dOMkstT1lxQnNMei05M242QQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -102,85 +102,85 @@
 
 등록 게시판: ITS국제협력센터 > 소통창구 > 공지사항(영어)
 
-1. 대전시, 전국 최초 자율주행 데이터 개방… 미래 모빌리티 인재 양성 신호탄
-   - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: 피디언뉴스
-   - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sTmhISEVUY2tlT2VlRkZ4QVdfQ3hVOXp6R0doTVVKSmx6d0JsMldWblhYUVViU2dIYkxQZmphdDA0WXlIdnBmdmYwc3ZHNWNkSTBQUm4xencxdlJy?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-2. [지자체] 대전 자율주행버스 데이터 최초로 개방…교육·연구에 활용
+1. [지자체] 대전 자율주행버스 데이터 최초로 개방…교육·연구에 활용
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.yna.co.kr/view/AKR20261126081600063?utm_source=chatgpt.com
 
-3. [지자체] 구미시 급행버스 하루 1천 명 돌파…KTX 주차 수요를 급행버스로 돌려야
+2. [지자체] 구미시 급행버스 하루 1천 명 돌파…KTX 주차 수요를 급행버스로 돌려야
    - 분야: 대중교통·물류 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.mediadf.co.kr/news/articleView.html?idxno=21280
 
-4. [회원사/동향] 카카오모빌리티, 육군과 실증 협력 추진… 방산에 모빌리티 기술 적용
+3. [회원사/동향] 카카오모빌리티, 육군과 실증 협력 추진… 방산에 모빌리티 기술 적용
    - 분야: 기타 / 게재일: 2026-11-25 / 매체: ITS Korea
    - 원문: https://www.munhwa.com/article/11634003
 
-5. [회원사/동향] 웨이티즈, 유럽 C-ITS 크로스 테스트 참가…실도로서 V2X 호환성 검증
+4. [회원사/동향] 웨이티즈, 유럽 C-ITS 크로스 테스트 참가…실도로서 V2X 호환성 검증
    - 분야: C-ITS·V2X / 게재일: 2026-11-25 / 매체: ITS Korea
    - 원문: https://www.etnews.com/20261125000513
 
-6. 현대차, 웨이모 공급으로 자율주행 사업 확대…로보택시 상용화 속도
-   - 분야: 자율주행 / 게재일: 2026-11-23 / 매체: 위키리크스한국
-   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTFBtSFhmdE5QdmxZQVhUU1d1bW1DZDNjLVh0b2V6WjFBSVpubW9WeVdfdUVZQXlwaS1UX012djFjelNNYlFobEZqVDBwMzZZdmM0VXVfd2ktUVhPYkdLeHZsdWhfZHZvUUotMUlUOFI0cVM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-7. V2X 반도체 '에티포스', 311억 시리즈C 투자유치…목표치 상회 - 머니투데이
+5. V2X 반도체 '에티포스', 311억 시리즈C 투자유치…목표치 상회 - 머니투데이
    - 분야: C-ITS·V2X / 게재일: 2026-11-23 / 매체: 머니투데이
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE9VeXhOWF9YMGZfWDFHTnExUmZ4eU1CLTZzY2dVTXRfRzBnOW1Wakd3RnNGUEhJSEM5UUMyOVRMVnBQM3I1OFhQSXNtTHJVSHF6WnAtd0xiRFZmRUJfOV9NNmhiV0E2b3o2dnfSAW9BVV95cUxNbldOUDNEeEQyVlRLVGw4YVBtX0h4OTlJdy1MWTdTWlRCVDB4V19kZzNpREFMZEQ0NVM0WWlmTDZCY0J4ekttZHNxYmtyVHVaeDdialM5SWdjTjNaZlRPYVluRlYyOEczb3RNMHFSX2s?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-8. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
+6. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 오피니언뉴스
    - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE9kVGx2U2NUdUtaaFZkUmx0T3Q4YTZySVpuN3lXZTJFVldPRFBrb0RSMUxfZVFkTlQtR2RzYkNqOHQ1X2tVVEUtTGJZU2JnVXVUV1FGdElnMXVjelE5ZEdRLWJJN05OdVJ6QWFFaGRERXRfZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 퀄컴, 스마트폰 넘어 자율주행 시장 정조준…차량용 AI 반도체에 승부수
+7. 퀄컴, 스마트폰 넘어 자율주행 시장 정조준…차량용 AI 반도체에 승부수
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 제민일보
    - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydG40bG1uMnVFLTJHNmM1S3BaVWdRR2hFN3I0RE83MURZdkRvZk96MlFPLS1hWmZOeHVMUFlfWkZHWklJdkUzMnZhRUZFNWdDVU1oZUkyMkNXVmZFbGFJTG80SDViSmc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
+8. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
    - 분야: 산업·투자 / 게재일: 2026-11-28 / 매체: 동행일보
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CVmhaeU9JRWNhcFZQN3ZYX0RNUU9aU055SVdmLVdNNWpxZTAwX2NnYzQ4MHBTQXFQdWJuM1dwc2Zvd0MxUWNPZVRnN2NIU0NMR3lXanNST0RVR1dReFk3a280SFNqRVA3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. [지자체] 구미시, 버스정보시스템 보안 긴급 점검…30일까지 보안 패치 완료
+9. [지자체] 구미시, 버스정보시스템 보안 긴급 점검…30일까지 보안 패치 완료
    - 분야: 대중교통·물류 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.mediadf.co.kr/news/articleView.html?idxno=21257
 
-12. [회원사/동향] 팅크웨어, QXD 최초 4K 블랙박스 출시…야간·주차 녹화 강화
+10. [회원사/동향] 팅크웨어, QXD 최초 4K 블랙박스 출시…야간·주차 녹화 강화
    - 분야: 대중교통·물류 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.m-i.kr/news/articleView.html?idxno=2024053
 
-13. [회원사/동향] 에스트래픽, LA 메트로 추가 수주…북미 요금시스템 사업 확대
+11. [회원사/동향] 에스트래픽, LA 메트로 추가 수주…북미 요금시스템 사업 확대
    - 분야: 산업·투자 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.epnc.co.kr/news/articleView.html?idxno=410357
 
-14. [지자체] 평택시 교차로 입체화·대중교통 연계 대안 부상…평택링 11개 노선 논의
+12. [지자체] 평택시 교차로 입체화·대중교통 연계 대안 부상…평택링 11개 노선 논의
    - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.incheonilbo.com/news/articleView.html?idxno=1337913
 
-15. [국토부/보도자료] 시내버스 두 대 중 한 대 이상은 저상버스 교통약자 이동환경의 꾸준한 개선, 모두를 위한 변화
+13. [국토부/보도자료] 시내버스 두 대 중 한 대 이상은 저상버스 교통약자 이동환경의 꾸준한 개선, 모두를 위한 변화
    - 분야: 대중교통·물류 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092652
 
-16. 투자 1.8조 줄인 현대차, 자율주행엔 자금 수혈…기술 고도화 '풀액셀'
-   - 분야: 자율주행 / 게재일: 2026-11-22 / 매체: 매일일보
-   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vYzk0N08xalYydHVGbnVvaG00ajFoRHVLM09YU1A3bERwUXJjQl9abnltTlVROUM0YUhzSjNUMWlHVFN6bkJ4MTg2R2M5ZlBpZUZBSXpUWVZjeW9pY2lBX214amo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. 현대모비스, 자율주행 ‘눈ㆍ발’ 신기술 확보 속도
+14. 현대모비스, 자율주행 ‘눈ㆍ발’ 신기술 확보 속도
    - 분야: 자율주행 / 게재일: 2026-11-23 / 매체: 대한경제
-   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Uclh0Rk54WUlGYjlaaFd5ald4MGlxakx1Zi14V3RXTXN0MVJ0S0ZoaUpWNGVJNHFwSzFhLW5DQXVXWloxRThjemNBTGEwSFliNzkyUUw4TllSTzFhXzVkcHVjSHdJR3lRWUYzbkR3VWZLXzg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE4wWnNUZkZPTTJEb25STE9ELVQ5Rk5NY2xsWkJISHpFU3JRNkJXZWU1ZmpJS2U1RFU1eUNTZzBCaWN2WTk0ZFg4cUFjODY4dFpqeGJRSzMzMGpnR1JwTEpoakxDVU1TTkgwZmd2NENTUzBJVzJt?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 대성하이텍, 자율주행로봇 누적 제작 100대 돌파
+15. 대성하이텍, 자율주행로봇 누적 제작 100대 돌파
    - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 뉴스핌
    - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE02bmp3TTFfeU5TNEtMeVVoS1R4b2k2Z3lXOTFwZ1BpUXpYSERiUy12NHkzLVgwZUVfeHhMSWpLSUwzdDdveTFZUlRWRUZ1TjFSN3hQeUl1SjRrVngw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 노타, 엔비디아 자율주행 AI 추론 15배 가속…피지컬 AI 최적화 확대
-   - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 테크월드
-   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QVEd6aGQyYURPNmpWNFJIc09BcjNJZE5za200RDNiUVNVTTl5VFhPbi1WWjZHcUpUczZ2S09wQlVzeFQ2WGx3eW1vemNrS2UyV3kyUHFxMmp5eEh5M2FzcHJTWlRwUDk2?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 테슬라 자율주행 'FSD V15' 공개, 리얼리티 뷰로 주행 상황 실시간 구현
+16. 테슬라 자율주행 'FSD V15' 공개, 리얼리티 뷰로 주행 상황 실시간 구현
    - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 데이터투자
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBGRGZ1NGs3REVQVS1uWDd0ZDdLRnJFc2tlRmpna2RxWGxoUWRyWWdCSUI1TTQ4eUZhdWpMWlR2X2JUS2VGbWRZUUM5ZzlCeFRTdGVCNTV2ckg4Ui1uazBPaFNwVFFaMlBQUWp5cE1OVlV0akE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+17. 스트라드비젼, 日 완성차에 비전 인식 SW 양산 공급..E2E 자율주행 공략
+   - 분야: 자율주행 / 게재일: 2026-11-25 / 매체: 데일리카
+   - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZ3lWVVZLcVFWaXNJTEVmUDhOQXBKRTVfdDNQanEyWjRXWnJ3MWxsNWJfRkR2Ui0wYTMteWdNdUdWc0xZNG0yVGpJR2xZX0d5eEl1QzRhYnNuakF5ZUxlT0FMV1BlajN3Ti1vRVhvZVBlYlFRQlE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 인천 강화 학교 자율주행 AI로봇, 한 업체가 독점 공급…인천시의회 예산 전액 삭감
+   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 인천일보
+   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9VUnNIalJ1ZWhoZEJuV1lsR0RBX1FSbE12UkhqM2RuOWtKMi1PVC1VV1BpNEVXVGpueGh3Mk5vaTlnVXUxYXcxZnV4eFozQ2lZNmJlazhVVkw4Yzc2aVNyb0NZM3RGZmI4aFFNUXBRbFM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 로봇택배·자율주행…'세종 미래도시' 2191가구
+   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 한국경제
+   - 원문: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xMTl1bjRyRkRxUzRvdWV4QjNzck5lTVg1QzU0WXpNUFJNaHRzMEdsXzFwWm1iaDVFVWhXOWs3VGY3bzkzczZaMThxY3NTVkRuMzA3eG43T05sUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. EU, 테슬라 자율주행 기술 승인 논의 연기
+   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 더구루
+   - 원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XOWotU1ZGd0gzaFV4RGVCSHhLZktudi1tb2NveEdPMDBKQ3BBMG93YjQ5eV90R2dxSklUejZiRzNSWXY5MUZwRnVJcVdqX19DMHVvUEM1cDFQcUN0RkxCX3B0VQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -226,6 +226,10 @@
   - 마감 2026-12-08 / 발주처 Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o.
   - 원문: https://ted.europa.eu/en/notice/-/detail/811741-2026
 
+- [브라질] Contratacao de transporte fluvial com embarcacao e tripulacao para deslocamento e permanencia a bordo dos participantes da Expedicao de Campo a RESEX do Medio Jurua, no trajeto Tefe, Jurua e Carauari/AM (ICMBio/NGI Tefe).
+  - 마감 2026-12-09 / 발주처 Getulio Vargas Foundation
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484347
+
 - [루마니아] Romania – Traffic-monitoring equipment – FURNIZAREA ȘI INTEGRAREA SISTEMELOR ITS (INTELLIGENT TRANSPORT SYSTEM) DE INFORMARE A CĂLĂTORILOR, MONITORIZARE VIDEO ȘI NUMĂRARE A CĂLĂTORILOR PENTRU FLOTA DE AUTOBUZE ȘI MICROBUZE DESTINATĂ TRANSPORTULUI PUBLIC DE PERSOANE DIN MUNICIPIUL BACĂU
   - 마감 2026-12-10 / 발주처 TRANSPORT PUBLIC SA
   - 원문: https://ted.europa.eu/en/notice/-/detail/817338-2026
@@ -241,7 +245,3 @@
 - [덴마크] Denmark – Car park control equipment – Parkeringssystem
   - 마감 2026-12-17 / 발주처 Danmarks Tekniske Universitet - DTU
   - 원문: https://ted.europa.eu/en/notice/-/detail/823375-2026
-
-- [폴란드] Poland – Repair, maintenance and associated services related to roads and other equipment – Bieżące utrzymanie barier ochronnych oraz innych urządzeń BRD, oznakowania pionowego i sygnalizacji świetlnej na drogach administrowanych przez GDDKiA Oddział w Szczecinie z podziałem na 2 części
-  - 마감 2026-12-17 / 발주처 Generalna Dyrekcja Dróg Krajowych i Autostrad
-  - 원문: https://ted.europa.eu/en/notice/-/detail/814921-2026
