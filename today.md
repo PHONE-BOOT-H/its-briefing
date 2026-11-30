@@ -37,7 +37,7 @@
    - 원문: https://www.irobotnews.com/news/articleView.html?idxno=49862
 
 6. 폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: ITS Korea
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: ITS Korea
    - 원문: https://www.etnews.com/20261127000122
 
 7. [미국] WSDoT opens new express toll lanes
@@ -118,69 +118,69 @@
    - 분야: 대중교통·물류 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.mediadf.co.kr/news/articleView.html?idxno=21280
 
-5. 광주 자율주행 실증 ‘1호차’ 30일 투입
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 토목신문
-   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cE1ZYlUxTUIxV250MG9NYkJldnNnbGxvajVROTZjZ21xbXhURnhDeUpkZ1hqVUdKOEs4RkdESDBWVEpfYTZQZFRzT3oxaFluQy1yOWJROFBlNFg1RVNtc1ZYUXlTR005?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-6. 자율주행 시대 눈앞…광주서 1호 차량 '현장 실증'
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 신아일보
-   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTFBDMjczc19Na0N2R3RSUEVsWVd2X2JkYjNrVlVRY1VVSmpJLU5iQVhsYmpCMXIwZUYxOGVmd3N5b19tMXdIcl9JMl9pOXp2UUR1MXo1TWVRemY5WEhROU4wWlIxdXpwVGV6M0R0UnZmXzc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-7. 광주 자율주행 실증도시, 11월 30일 1호차 투입…2027년 1월까지 200대 목표
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 월드장애인사랑뉴스
-   - 원문: https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNU82UlktSHBGODdGTkdBR1dxU1oxVU5kYW5mVnoyOWZxMHFUQzd4NVlZRzJQS3UzNGl0UmU2bS1xZUUtVGllT05CV2tnR01LSkxwUkMyMUdrRG45Uzg2X2lfamp1ZGRROUJwSzROWQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-8. 광주 자율주행 실증도시 본격 가동…2027년 전국 3천대 확대
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 포쓰저널
-   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE81OXVwTlg1dGdPSGJadUpPNU5sdU5lMzJpRm9QeGhsVnVwSzFkYkxyeWw0Y09SZDJfcmdvSWN1YVloX054Q3VjZUJKSlBiWTJzdnIyRVZjTEZJUmJHZWlsZTBURmQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-9. [산업종합저널 | INDUSTRY SIGNAL] 광주 자율주행 실증 개시…SW 주간·공항계획 공청회·공공기관 냉난방 기준 완화
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 산업종합저널
-   - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVlI2OWNTblBxY182dzJMYnh1SXYzMzNvWXBfVzBMSEh6MHFUeG1XTS1MN0VfWEU5Wm9hUWNxQlRDYzF0VHk3alpOdGh1Vk5Icmhn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-10. [지자체] 전국 최초 '자율주행 데이터' 개방...허태정 시장 “청년들이 실제 데이터로 연구하고 성장”
+5. [지자체] 전국 최초 '자율주행 데이터' 개방...허태정 시장 “청년들이 실제 데이터로 연구하고 성장”
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.localnewsroom.co.kr/news/articleView.html?idxno=9314
 
-11. V2X 반도체 기업 '에티포스', 311억 시리즈C 유치 - 머니투데이
+6. V2X 반도체 기업 '에티포스', 311억 시리즈C 유치 - 머니투데이
    - 분야: C-ITS·V2X / 게재일: 2026-11-23 / 매체: 머니투데이
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZ3Z0RGhwVXNXMlBZaDBmQURKWFF2Q1Y0THFONVV4X2twejhwR2NCaUd2dnc1cUxhRTVBMW9iMndzTUtwQlZ2TXh6QXp5cS02ME1xbG1CZENkMGlsX3FFU0hwU3g5d29YWEHSAW9BVV95cUxNQlZjX2t5cVhNbGd2TWpmQUZQMUdBdWlEYUwxeFJyVDZ5OWdTU2FkU2xPOG53c3BLSWlDNUdzY1hDLVluSjhSZjg4QkszSjZiR1FtQWNuUVFWVDdkREpDT3duNUl4a0VReDNGcTFjS2c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
+7. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 오피니언뉴스
    - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE9kVGx2U2NUdUtaaFZkUmx0T3Q4YTZySVpuN3lXZTJFVldPRFBrb0RSMUxfZVFkTlQtR2RzYkNqOHQ1X2tVVEUtTGJZU2JnVXVUV1FGdElnMXVjelE5ZEdRLWJJN05OdVJ6QWFFaGRERXRfZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 후우 응이 국경 검문소를 통해 화물을 운송하는 자율주행 차량의 운영 절차.
-   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: Vietnam.vn
-   - 원문: https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHRXTmVJMUlic3lvN3RVajFMOG55LU9hWGVZSUoyQTk1bHN0ZXpBZzZHZGVtWW5Na0tLMS1JLUtGQXNEZHMzY29ibjBQWXlHVnFiT2JCNjRFRWxPZTh4bVkwejJWb21tSl9PamFlUGVrRER6WUdGVUo1YjJpVy00b3RPeGRvU2VvWXBtZXViaXRXNl9pdjhaVDVR?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. 퀄컴, 스마트폰 넘어 자율주행 시장 정조준…차량용 AI 반도체에 승부수
+8. 퀄컴, 스마트폰 넘어 자율주행 시장 정조준…차량용 AI 반도체에 승부수
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 제민일보
    - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydG40bG1uMnVFLTJHNmM1S3BaVWdRR2hFN3I0RE83MURZdkRvZk96MlFPLS1hWmZOeHVMUFlfWkZHWklJdkUzMnZhRUZFNWdDVU1oZUkyMkNXVmZFbGFJTG80SDViSmc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
+9. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
    - 분야: 산업·투자 / 게재일: 2026-11-28 / 매체: 동행일보
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CVmhaeU9JRWNhcFZQN3ZYX0RNUU9aU055SVdmLVdNNWpxZTAwX2NnYzQ4MHBTQXFQdWJuM1dwc2Zvd0MxUWNPZVRnN2NIU0NMR3lXanNST0RVR1dReFk3a280SFNqRVA3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려
+10. 광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려
    - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9nNWh4NlJjWHgwenNqeEtPeU1xVUF1emgxUUdadS0yNUVWbTRPODdtdDd6MHZpSkRJQ0dSMkMwVjh1dlFQOE85dnN1QnBuTktsVWNNbVlMTFg2bDZiOUl5Wm9PYUc3MEdSNlozUHV3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. [회원사/동향] 팅크웨어, QXD 최초 4K 블랙박스 출시…야간·주차 녹화 강화
+11. [회원사/동향] 팅크웨어, QXD 최초 4K 블랙박스 출시…야간·주차 녹화 강화
    - 분야: 대중교통·물류 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.m-i.kr/news/articleView.html?idxno=2024053
 
-18. [회원사/동향] 에스트래픽, LA 메트로 추가 수주…북미 요금시스템 사업 확대
+12. [회원사/동향] 에스트래픽, LA 메트로 추가 수주…북미 요금시스템 사업 확대
    - 분야: 산업·투자 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.epnc.co.kr/news/articleView.html?idxno=410357
 
-19. [지자체] 광명시, AI로 전기차 화재 위험 잡는다… 공공주차장 24시간 감시
+13. [지자체] 광명시, AI로 전기차 화재 위험 잡는다… 공공주차장 24시간 감시
    - 분야: 대중교통·물류 / 게재일: 2026-11-30 / 매체: ITS Korea
    - 원문: https://dailyn.net/news/article.html?no=116363
 
-20. [지자체] 용인특례시, ‘긴급차량 우선 신호 안내 경광등’ 시범 운영
+14. [지자체] 용인특례시, ‘긴급차량 우선 신호 안내 경광등’ 시범 운영
    - 분야: 신호·관제 / 게재일: 2026-11-29 / 매체: ITS Korea
    - 원문: https://www.newsfire.co.kr/news/articleView.html?idxno=2014005
+
+15. [지자체] 평택시 교차로 입체화·대중교통 연계 대안 부상…평택링 11개 노선 논의
+   - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: ITS Korea
+   - 원문: https://www.incheonilbo.com/news/articleView.html?idxno=1337913
+
+16. [국토부/보도자료] 시내버스 두 대 중 한 대 이상은 저상버스 교통약자 이동환경의 꾸준한 개선, 모두를 위한 변화
+   - 분야: 대중교통·물류 / 게재일: 2026-11-27 / 매체: ITS Korea
+   - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092652
+
+17. [특징주] 노타, 엔비디아 자율주행 AI 추론 속도 15배 향상에 14%↑
+   - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 뉴스핌
+   - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xeE1aS25ndDRvTFNTc0I2SXpPUko4QjdoejZCYml4eTEzVE9nczVfRG5kamRrRnlSckRoTmR0STd2LTJYaXdmYlNrSU9qWVVoemZnVDhUV1R0cDQ5?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 노타, 엔비디아 자율주행AI 15배 가속…칩 부족에 최적화 솔루션 부상
+   - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 블로터
+   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbWk2Y01jejRDZXhCZzdhNXVHYWtVM0tmaTZEWURPVzZIWkVpRXdIWTVYcVQ5c2l3elNuLWlFWHVOTTBJMjItMUF1OTJ6RHFQTWF5MHpJU2E5Z1pNckJYS3ZaUmFEaDBh0gFsQVVfeXFMTVU4RTFscjdkbkxqeVdadVpPNUhuNUwxd1pLcjA1THREdnN0WUxabEdPeUNHaDdQNHd4X0lqTVhod29SRWJGU2lUalpWT2VJV3daclczMXJMQlFWWHd3ejRLRUdObUw3QXR6akQy?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. "0.076초 만에 주행 경로 생성"…노타, 엔비디아 자율주행 AI 최적화 - 머니투데이
+   - 분야: 자율주행 / 게재일: 2026-11-24 / 매체: 머니투데이
+   - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSHRvSWtuOEd4U2c3a0xqcnI3dzNrSi1lNjBIY24yNkplQkJYRXpJV0RWSTlIcXJCVzNHZl9MYlhPX0lNSXl5cjVPcEF0ZE1zQVRQcThCUG1pZDNiTTVCS2xiWjd4dnVtSUZMNmJvVllhZ2RPS3fSAXtBVV95cUxOMG9vRzN0Rlo3cS1TUkE5VlFaT2xqbUlKNllUY1cxVGJLc1pxZWhtN3RiaWdyWnFFcGlwZUxFbk5yWnBXLUxoQVd4T09PTng3Nm5aY1NiV1ZacmgtVEt1X0NYSlN5b2ZhV2NIdlY1elVjVExkUmM3NE11OUE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 스트라드비젼, 日 완성차에 비전 인식 SW 양산 공급..E2E 자율주행 공략
+   - 분야: 자율주행 / 게재일: 2026-11-25 / 매체: 데일리카
+   - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZ3lWVVZLcVFWaXNJTEVmUDhOQXBKRTVfdDNQanEyWjRXWnJ3MWxsNWJfRkR2Ui0wYTMteWdNdUdWc0xZNG0yVGpJR2xZX0d5eEl1QzRhYnNuakF5ZUxlT0FMV1BlajN3Ti1vRVhvZVBlYlFRQlE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -242,6 +242,6 @@
   - 마감 2026-12-17 / 발주처 Danmarks Tekniske Universitet - DTU
   - 원문: https://ted.europa.eu/en/notice/-/detail/823375-2026
 
-- [프랑스] France – Electricity distribution and control apparatus – Conception, Fabrication et Livraison de Baies API pour les lignes de métro 6, 8, 7, 7bis, 2 et 10
-  - 마감 2026-12-17 / 발주처 RATP
-  - 원문: https://ted.europa.eu/en/notice/-/detail/814366-2026
+- [폴란드] Poland – Repair, maintenance and associated services related to roads and other equipment – Bieżące utrzymanie barier ochronnych oraz innych urządzeń BRD, oznakowania pionowego i sygnalizacji świetlnej na drogach administrowanych przez GDDKiA Oddział w Szczecinie z podziałem na 2 części
+  - 마감 2026-12-17 / 발주처 Generalna Dyrekcja Dróg Krajowych i Autostrad
+  - 원문: https://ted.europa.eu/en/notice/-/detail/814921-2026
