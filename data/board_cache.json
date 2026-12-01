@@ -267,6 +267,34 @@
   "link": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261120_27724817.htm",
   "refNo": "420301202601000669"
  },
+ "16328": {
+  "link": "https://documents1.worldbank.org/curated/en/099112726082515538/pdf/P507659-e12f913f-00a7-4855-a492-be509b29b5d0.pdf",
+  "refNo": "P507659"
+ },
+ "16329": {
+  "link": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27775560.htm",
+  "refNo": "1401992026CGK00960"
+ },
+ "16330": {
+  "link": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=a1c55011-6bc6-4994-a26f-4f3a8875a576&notifyId=a1c55011-6bc6-4994-a26f-4f3a8875a576&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600622393&planNo=PL2500214022&step=tbmt&isInternet=1",
+  "refNo": "IB2600622393"
+ },
+ "16331": {
+  "link": "https://ted.europa.eu/en/notice/-/detail/821603-2026",
+  "refNo": "821603-2026"
+ },
+ "16332": {
+  "link": "https://ted.europa.eu/en/notice/-/detail/827448-2026",
+  "refNo": "827448-2026"
+ },
+ "16333": {
+  "link": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261124_27747755.htm",
+  "refNo": "CQS26C03284"
+ },
+ "16334": {
+  "link": "https://www.gets.govt.nz/NZP/ExternalTenderDetails.htm?id=35654961",
+  "refNo": "35654961"
+ },
  "m16198": {
   "date": "2026-10-15",
   "links": [
@@ -918,6 +946,61 @@
    "https://www.mot.gov.sg/news-resources/newsroom/deployment-challenges-for-autonomous-bus-services-400-and-191/"
   ],
   "title": "[싱가포르] 자율주행 버스, 일반 노선보다 직원 셔틀 등 용도 중심으로 단계적 도입",
+  "tokens": []
+ },
+ "m16255": {
+  "date": "2026-12-01",
+  "links": [
+   "https://www.kapsch.net/_Resources/Persistent/05e00df37a5dabd6ff5e116430e826ecde22d780/Aerial%20view%20of%20Oscar",
+   "https://www.kapsch.net/en/press/releases/20261126"
+  ],
+  "title": "[스웨덴] 캅쉬, 스톡홀름에 교통신호 통합관리시스템 ‘ÖTS3’ 가동",
+  "tokens": [
+   "trafikverket"
+  ]
+ },
+ "m16256": {
+  "date": "2026-12-01",
+  "links": [
+   "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/bee-network-announces-major-changes-34972302"
+  ],
+  "title": "[영국] 그레이터맨체스터, 40곳에서 버스 우선 AI 신호제어 실증",
+  "tokens": [
+   "fusion"
+  ]
+ },
+ "m16257": {
+  "date": "2026-12-01",
+  "links": [
+   "https://www.the-star.co.ke/news/2026-11-27-kura-launches-smart-traffic-system-to-ease-nairobi-congestion"
+  ],
+  "title": "[케냐] 도시도로청, 나이로비 혼잡 완화 위한 지능형교통체계 공개",
+  "tokens": []
+ },
+ "m16258": {
+  "date": "2026-12-01",
+  "links": [
+   "https://cdn.rdn.com.py/e55e468021d26b2745ed989dab595f33.avif",
+   "https://www.rdn.com.py/2026/11/27/ciudad-del-este-comienza-a-multar-con-camaras-de-ia/"
+  ],
+  "title": "[파라과이] 시우다드델에스테, AI 카메라 활용 교통위반 단속 개시",
+  "tokens": []
+ },
+ "m16259": {
+  "date": "2026-12-01",
+  "links": [
+   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH56zcvyluiDs3opLARFmcr50KdjCVNh9QqP1q89anxg&s=10",
+   "https://www.gov.za/news/media-statements/gauteng-roads-and-transport-integrates-smart-technology-traffic-light"
+  ],
+  "title": "[남아공] 하우텡주, 교통신호 원격감시·고장 감지체계 확대",
+  "tokens": []
+ },
+ "m16260": {
+  "date": "2026-12-01",
+  "links": [
+   "https://diario.madrid.es/blog/notas-de-prensa/madrid-ampliara-su-red-de-medicion-de-la-movilidad-con-50-nuevas-estaciones-y-una-plataforma-inteligente-de-analisis-de-datos/"
+  ],
+  "title": "[스페인] 마드리드, 교통량 측정소 50곳 추가·통합 이동데이터 플랫폼 구축 추진",
   "tokens": []
  }
 }

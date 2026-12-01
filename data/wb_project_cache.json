@@ -153,6 +153,13 @@
   "impagency": "Municipality of La Paz,Municipality of Santa Cruz",
   "total": 70000000.0
  },
+ "P166020": {
+  "borrower": "Republic of India",
+  "closing": "2027-09-30",
+  "funder": "IBRD (세계은행)",
+  "impagency": "Government of West Bengal",
+  "total": 150000000.0
+ },
  "P166732": {
   "borrower": "Islamic Republic of Pakistan",
   "closing": "2028-12-31",
