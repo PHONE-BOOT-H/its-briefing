@@ -76,25 +76,25 @@
    - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: ITS Korea
    - 원문: https://umjornalregional.com.br/transito/rolandia-comeca-a-instalar-semaforos-inteligentes/2026/11/28/
 
-16. President of Intelligent Transport System Indonesia for 2026–2029 elected
-   - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: RRI.co.id
-   - 원문: https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHBleV9JWXpQOHltVVU4Sk9WZXgzN2dCMjY4cS0yWG5PYmwtRjF0Q0JMVkdoNXRlS01qcDdqNkFfWVdOYlJYYldjQXk1RWtWdDM4dl9nMm9wbzlQd1RwVHVUOU0ydUgtci1iRWlJS1hLbEsyUjJXaUpDUVRjWTBOMmh0VEY3a1JXTGlWc3BhdEFCeWl3S0ozb2hDcm12aHR0UTBPZW5TbndzQU9oWnlkUw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. Elbit Systems Deutschland Wins Contract To Equip German Navy Frigates With EW Suites
+16. Elbit Systems Deutschland Wins Contract To Equip German Navy Frigates With EW Suites
    - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Ocean News & Technology
    - 원문: https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmF6NEVfNDBmZnVBOW1BRWVJT3otQlFzUFFpWlBrcmF3b2U2bWNSN05XUEFwSWw3UEFGS041N3N2bFVRYmpVSlJTM0E3R3JEeFFNS2xKeldackFwVUNSY2x4ZWhYTXFMY1l3VzV3eVF4OWlRLWNWWjFILWlvaERjMFNSckZtNlpuOElIRmJIUDdmdXRyU2RVa3Jkb1FudVJMTjU2dEVBUGVocUZTXzN0OFFzdllUdDRtYWY0Qg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. AIS wins contract for cable protection at 390MW Shinan-Ui wind farm
-   - 분야: 산업·투자 / 게재일: 2026-11-24 / 매체: Energy Monitor
-   - 원문: https://news.google.com/rss/articles/CBMifEFVX3lxTFBKemtsOWRmWm1mNi1zcURQTlhOX1FqZWVwTzVHNmt6RWc2R09EX0JialRtT1M5cndYRTdtTU5aNm42R0t3Nmk4WkllQm05QnhVZU1hYzdEQTBra3gtX0ZQRW5YYXdXb1ZsbUhOM0x6VkRJRnlqLXpFdUJDdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. CI$1.8M contract to shape traffic enforcement
+17. CI$1.8M contract to shape traffic enforcement
    - 분야: 단속·집행 / 게재일: 2026-11-25 / 매체: Cayman News Service
    - 원문: https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUIwbmNxaEFIVVZqbnZtU05DTDVUbkxReWg4NHpzb0ZySWlucnBRcGhSb2stZ1J4Nm5aOFNEekRhYy11MUxkSkk2dFkxd3dBQTI2RGx4WUltcTJsNkIzbmx3VWx5VWtnSEpNYTEwc2ZQbllVcEt2MTRlR203NjlVbmdkMmNXRUhrTnVNYkxseWJWN0s1dmFtbmZzN3JSN2c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Korea Expressway Corporation Simplifies Unpaid Toll Payments With ‘Whistle’... Selected as a Win-Win Honors Success Story
+18. Korea Expressway Corporation Simplifies Unpaid Toll Payments With ‘Whistle’... Selected as a Win-Win Honors Success Story
    - 분야: 요금·통행료 / 게재일: 2026-11-25 / 매체: 파이낸셜뉴스
    - 원문: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MRzlrY29sOEc0OGFGWk9nT3hndmxuWVV2TmtJRmZGYVUzSFJGTzc1eTBfSVgyblNla3g5bGtPRTNlWjdTVk1zSzhOTVVMX1NkRUR2Y01mS3A?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. Oman’s Madkour Projects wins contract to build 400 kV grid station at Sadaf
+   - 분야: 산업·투자 / 게재일: 2026-11-25 / 매체: Power Magazine India
+   - 원문: https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm14NERnNHFMR0RTWlJUVG5qTnFNVUJzeHhUNWVaWDZJUGkxbVZLYmJ4ZGUtS2FiN3d6RTZidDVpMXZCQjVVM1ZRUDVMTDB5NlByRlgwOWZTQUVsZm1NMGlQdEpEU1IxT291VnUyNTk1LXIyRTQtcjNiQnVKdnZBeUw0YlhCR1RTYnVLVmJjVzdzcHZPWFEzUWNTektCUjVxaTlhU05zVzI5RDFwUTRiRHBUWQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. National Highways ends speed camera contract after wrongful speeding fines
+   - 분야: 단속·집행 / 게재일: 2026-11-25 / 매체: Visordown
+   - 원문: https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUlhNW1GWXFhRld0OFd4cTZBd2xPRzU5VG85WUNwWlo4SGRlM25NNzRyOGc4MkxBQUdPMnNENzU1eGtWcXU0X0JCWjI2a3Z5bVVZMGlidXBDXzFNdDRCRTU4cEpRZDI4SWlQNGpzZTRPZkJzSnE2ZHUwS1BzM1ZUcXZwQ3d2VFdiRExGMTgwWjhCQWFSNDBN?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -114,73 +114,73 @@
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: ITS Korea
    - 원문: https://www.yna.co.kr/view/AKR20261126081600063?utm_source=chatgpt.com
 
-4. [국토부/공지사항] 자율주행자동차 시범운행지구 운영성과(‘25년) 평가결과 공고
+4. 전남광주통합특별시, '광주 자율주행 실증 1호차’ 도심도로 첫 운행
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 파이낸셜포스트
+   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9iTEU5eDlQSGNsMHdRY0RPREtlNkJBdVIxOE1zUW9pODhxc3lxdmZDRHI3emJldUJSMHV1eDBMRlJOaExZSmFQSTl2X01NRmJ1bkdIQVlVTkExd2hmTlF4TkxlSGE2UDhYcmlkX3NYWGVjTWRm?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+5. [국토부/공지사항] 자율주행자동차 시범운행지구 운영성과(‘25년) 평가결과 공고
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: ITS Korea
    - 원문: https://www.molit.go.kr/USR/BORD0201/m_69/DTL.jsp?id=N01_B&cate=&mode=view&idx=270598&key=&search=&search_regdate_s=2025-11-30&search_regdate_e=2026-11-30&order=&desc=asc&srch_prc_stts=&item_num=0&search_dept_id=&search_dept_nm=&srch_usr_nm=N&srch_usr_titl=N&srch_usr_ctnt=N&srch_mng_nm=N&old_dept_nm=&search_gbn=&search_section=&source=&search1=&lcmspage=1
 
-5. [지자체] 구미시 급행버스 하루 1천 명 돌파…KTX 주차 수요를 급행버스로 돌려야
+6. [지자체] 구미시 급행버스 하루 1천 명 돌파…KTX 주차 수요를 급행버스로 돌려야
    - 분야: 대중교통·물류 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.mediadf.co.kr/news/articleView.html?idxno=21280
 
-6. 민형배 전남광주시장, 광주 자율주행 실증 '1호차' 점검
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 전자신문
-   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5udjdOM2hLVXVLTGppNzdXODBCcnNHa3o3QVZvYlRxZVVxcDVFMzFFcXR3MjUxS1VndW5JWlBMWW8yVFNwZlpCdHBWY01GZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+7. 광주 자율주행 실증 ‘1호차’ 30일 투입
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 토목신문
+   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cE1ZYlUxTUIxV250MG9NYkJldnNnbGxvajVROTZjZ21xbXhURnhDeUpkZ1hqVUdKOEs4RkdESDBWVEpfYTZQZFRzT3oxaFluQy1yOWJROFBlNFg1RVNtc1ZYUXlTR005?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. [지자체] 전국 최초 '자율주행 데이터' 개방...허태정 시장 “청년들이 실제 데이터로 연구하고 성장”
+8. 광주 자율주행 실증도시 30일 첫 운행…내년 1월까지 200대 투입
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴스1
+   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iU2VIWXY1UHVkWkNuWkVOVFBZUDkzamJCWUthQ0JKenN1RVltTEFYb2JmZEdaZmpnUWtPOWcta3F6WU83XzZRQ3ltYnI1dFpXTlhRRFVvcWozR00?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+9. [산업종합저널 | INDUSTRY SIGNAL] 광주 자율주행 실증 개시…SW 주간·공항계획 공청회·공공기관 냉난방 기준 완화
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 산업종합저널
+   - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVlI2OWNTblBxY182dzJMYnh1SXYzMzNvWXBfVzBMSEh6MHFUeG1XTS1MN0VfWEU5Wm9hUWNxQlRDYzF0VHk3alpOdGh1Vk5Icmhn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+10. [지자체] 전국 최초 '자율주행 데이터' 개방...허태정 시장 “청년들이 실제 데이터로 연구하고 성장”
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: ITS Korea
    - 원문: https://www.localnewsroom.co.kr/news/articleView.html?idxno=9314
 
-8. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
+11. [김시호의 AI와 자율주행] 자율주행차와 보험..."운전 주체가 사고 위험도 부담해야"
    - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 오피니언뉴스
    - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE9kVGx2U2NUdUtaaFZkUmx0T3Q4YTZySVpuN3lXZTJFVldPRFBrb0RSMUxfZVFkTlQtR2RzYkNqOHQ1X2tVVEUtTGJZU2JnVXVUV1FGdElnMXVjelE5ZEdRLWJJN05OdVJ6QWFFaGRERXRfZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
+12. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
    - 분야: 산업·투자 / 게재일: 2026-11-28 / 매체: 동행일보
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CVmhaeU9JRWNhcFZQN3ZYX0RNUU9aU055SVdmLVdNNWpxZTAwX2NnYzQ4MHBTQXFQdWJuM1dwc2Zvd0MxUWNPZVRnN2NIU0NMR3lXanNST0RVR1dReFk3a280SFNqRVA3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려
+13. 광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려
    - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9nNWh4NlJjWHgwenNqeEtPeU1xVUF1emgxUUdadS0yNUVWbTRPODdtdDd6MHZpSkRJQ0dSMkMwVjh1dlFQOE85dnN1QnBuTktsVWNNbVlMTFg2bDZiOUl5Wm9PYUc3MEdSNlozUHV3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. 시운전하는 자율주행 차량
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vd1htaGZKcnMzS1NBb3pEbjliUUxxOGRmSGN3Q092OF9jUDBadklJVENOUWVuM1VhbEMwaTBQMnQ2b1VuMDVRdm5tTGlTLUg1MzJXNHU2ZEhPMHR4YjR2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-12. 전기차 다음은 자율주행·로보택시…현대모비스·HL만도 투자 포인트는?
+14. 전기차 다음은 자율주행·로보택시…현대모비스·HL만도 투자 포인트는?
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 핀포인트뉴스
    - 원문: https://news.google.com/rss/articles/CBMid0FVX3lxTE9Hd0pNSTl6aE9TUXhKN3J3M0R5OWs4dWpmZVNzb1ZsQ09PRW9hZHBxVG1CN0dLbm9iVlFNMGtCSlo5YUxWMFRnbFVvdGZ2djR3YjBUMUZfNWpONkc0Y2QyLUlvVkJ4cGx6T0NSdXlSSHJzZ2JZWXB30gF3QVVfeXFMT0d3Sk1JOXpoT1NReEo3cnczRHk5azh1amZlU3NvVmxDT09Fb2FkcHFUbUI3R0tub2JWUU0wa0JKWjlhTFYwVGdsVW90ZnZ2NHdiMFQxRl81ak42RzRjZDItSW9WQnhwbHpPQ1J1eVJIcnNnYllZcHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 대전 중구, '원도심 주차난·교통혼잡 해소'... 2027년까지 AI 주차 실증
+15. 시운전하는 자율주행 차량
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vd1htaGZKcnMzS1NBb3pEbjliUUxxOGRmSGN3Q092OF9jUDBadklJVENOUWVuM1VhbEMwaTBQMnQ2b1VuMDVRdm5tTGlTLUg1MzJXNHU2ZEhPMHR4YjR2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+16. 무인 자율주행 시대 성큼…자동차보험 개편 필요성 대두
+   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 보험매일
+   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Rk00aU1lZHRjdjBGeXBfMmlsS1pUa0dfUk1ERXdPWTJITzJ5MzMtWW41OExlMVlhaHBSVVdoTms5VlI2c1hRWC00VkxhSXRDbHhSOGN0SHVJaTMwR3RKT2J6N3c5XzZk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+17. 대전 중구, '원도심 주차난·교통혼잡 해소'... 2027년까지 AI 주차 실증
    - 분야: 신호·관제 / 게재일: 2026-11-30 / 매체: 뉴스워커
    - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUXBzNjRmOEtqa2s4emJGNDJmOFlHbU9iYkJaMW01NjNYckhPa0NxbTFrVmNKNkRjMzV6SVdZRUVjMVBGdWFzYzFjbkpoR0V0SEM5RHRqNVh2Z1puSjVaQl9jaHJGZWpTcFBMWnNza1nSAXRBVV95cUxNMHhCX1RBaGJFdW1rM2U2NVFtbk9kcXM0UVFFRmZlMURFeHIxTEpQa1Nic0R5c2J1RmR2RHBWMFdIckwwQVdYbGl1X19KTmhrd2hXT2duTjFlQnpxV2JrSkZRYnJnUjZJcHZGM3UwWWR2Vl9RTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. [지자체] 광명시, AI로 전기차 화재 위험 잡는다… 공공주차장 24시간 감시
+18. [지자체] 광명시, AI로 전기차 화재 위험 잡는다… 공공주차장 24시간 감시
    - 분야: 대중교통·물류 / 게재일: 2026-11-30 / 매체: ITS Korea
    - 원문: https://dailyn.net/news/article.html?no=116363
 
-15. [지자체] 용인특례시, ‘긴급차량 우선 신호 안내 경광등’ 시범 운영
+19. [지자체] 용인특례시, ‘긴급차량 우선 신호 안내 경광등’ 시범 운영
    - 분야: 신호·관제 / 게재일: 2026-11-29 / 매체: ITS Korea
    - 원문: https://www.newsfire.co.kr/news/articleView.html?idxno=2014005
 
-16. [회원사/동향] 쿠도커뮤니케이션, 교정·요양시설 AI CCTV 위험 탐지 사업 수주
+20. [회원사/동향] 쿠도커뮤니케이션, 교정·요양시설 AI CCTV 위험 탐지 사업 수주
    - 분야: 산업·투자 / 게재일: 2026-11-30 / 매체: ITS Korea
    - 원문: https://www.dailysecu.com/news/articleView.html?idxno=209849
-
-17. [회원사/동향] 롯데이노베이트, 주차 안내에 휴머노이드 투입…로봇 사업 확대
-   - 분야: 대중교통·물류 / 게재일: 2026-11-30 / 매체: ITS Korea
-   - 원문: https://zdnet.co.kr/view/?no=20261130171827
-
-18. [지자체] 평택시 교차로 입체화·대중교통 연계 대안 부상…평택링 11개 노선 논의
-   - 분야: 신호·관제 / 게재일: 2026-11-26 / 매체: ITS Korea
-   - 원문: https://www.incheonilbo.com/news/articleView.html?idxno=1337913
-
-19. 스트라드비젼, 日 완성차에 비전 인식 SW 양산 공급..E2E 자율주행 공략
-   - 분야: 자율주행 / 게재일: 2026-11-25 / 매체: 데일리카
-   - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE5VZ3lWVVZLcVFWaXNJTEVmUDhOQXBKRTVfdDNQanEyWjRXWnJ3MWxsNWJfRkR2Ui0wYTMteWdNdUdWc0xZNG0yVGpJR2xZX0d5eEl1QzRhYnNuakF5ZUxlT0FMV1BlajN3Ti1vRVhvZVBlYlFRQlE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 인천 강화 학교 자율주행 AI로봇, 한 업체가 독점 공급…인천시의회 예산 전액 삭감
-   - 분야: 자율주행 / 게재일: 2026-11-26 / 매체: 인천일보
-   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9VUnNIalJ1ZWhoZEJuV1lsR0RBX1FSbE12UkhqM2RuOWtKMi1PVC1VV1BpNEVXVGpueGh3Mk5vaTlnVXUxYXcxZnV4eFozQ2lZNmJlazhVVkw4Yzc2aVNyb0NZM3RGZmI4aFFNUXBRbFM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 

@@ -1343,6 +1343,13 @@
   "impagency": null,
   "total": null
  },
+ "P514937": {
+  "borrower": "Republic of Uganda",
+  "closing": "2031-10-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Works and Transport",
+  "total": 176000000.0
+ },
  "P514972": {
   "borrower": null,
   "closing": null,
