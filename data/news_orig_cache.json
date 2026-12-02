@@ -4967,7 +4967,7 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.paxetv.com/news/articleView.html?idxno=288402",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24610": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -4985,25 +4985,25 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092676",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24613": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161013&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24614": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.nfa.go.kr/nfa/news/pressrelease/press/?boardId=bbs_0000000000000010&mode=view&cntId=3204&category=&pageIdx=&searchCondition=&searchKeyword=",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24615": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1072953&parentSeq=1072953",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -7859,19 +7859,25 @@
   "body": "NZTA와 오클랜드시가 교통운영센터의 사고관리 및 상황인식 기능을 지원할 디지털 솔루션을 공동 조사한다. 대상은 교통운영기관과 TOC 적용 경험을 갖춘 상용 COTS 기반 SaaS 이며, 이번 절차는 시장 솔루션·가정·향후 요구조건을 검증하기 위한 RFI다. 업체 발표는 2027년 1월 20∼29일, 서면 답변 마감은 1월 29일 이다. 공식 공고는 향후 조달을 보장하지 않는 정보수집 절차임을 명시했다. gets.govt.nz 의미: 물리적 TMC 구축보다 사고관리·공통상황도 기능을 SaaS로 도입할 가능성을 탐색한다. NZTA와 오클랜드시가 교통운영센터의 사고관리 및 상황인식 기능을 지원할 디지털 솔루션을 공동 조사한다. 대상은 교통운영기관과 TOC 적용 경험을 갖춘 상용 COTS 기반 SaaS 이며, 이번 절차는 시장 솔루션·가정·향후 요구조건을 검증하기 위한 RFI다. 업체 발표는 2027년 1월 20∼29일, 서면 답변 마감은 1월 29일 이다. 공식 공고는 향후 조달을 보장하지 않는 정보수집 절차임을 명시했다. gets.govt.nz 의미: 물리적 TMC 구축보다 사고관리·공통상황도 기능을 SaaS로 도입할 가능성을 탐색한다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.gets.govt.nz/NZTAHNO/ExternalTenderDetails.htm?id=35736402&utm_source=chatgpt.com",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24616": {
   "body": "[Bolt는 룩셈부르크에서 로봇택시를 출시했습니다. Pony.ai 시스템을 탑재한 Arcfox 차량 5대가 서비스에 들어갈 예정] [Bolt는 룩셈부르크에서 로봇택시를 출시했습니다. Pony.ai 시스템을 탑재한 Arcfox 차량 5대가 서비스에 들어갈 예정] Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.ev-route.com/en/news/bolt-uruchomi-robotaxi-w-luksemburgu-na-start-piec-arcfoxow-z-systemem-ponyai",
+  "tries": 2
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24617": {
+  "body": "[멜버른, 2027년 5월 ISFO 고속도로 및 유료도로 심포지엄 개최 예정] [멜버른, 2027년 5월 ISFO 고속도로 및 유료도로 심포지엄 개최 예정] Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-01",
+  "link": "https://www.traffictechnologytoday.com/news/event-news/melbourne-to-host-isfo-freeway-and-tollway-symposium-in-may-2027.html",
   "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24618": {
   "body": "[ITS 세계 총회 2027에서 영국 프로젝트 지도 단편 영화 제출 마감일을 연장했습니다.] [ITS 세계 총회 2027에서 영국 프로젝트 지도 단편 영화 제출 마감일을 연장했습니다.] Copyright © 2018 ITS Korea. All rights reserved.",
-  "date": null,
+  "date": "2026-12-01",
   "link": "https://www.traffictechnologytoday.com/news/event-news/its-world-congress-2027-extends-deadline-for-uk-project-map-short-films.html",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24619": {
   "body": "Nuro, Lucid Group and Uber Technologies have begun fully-driverless testing on public roads across the San Francisco Bay Area. The collaboration between the three was announced in July last year , and a public launch is expected in the first quarter of 2027...중략.. [Nuro, Lucid 및 Uber가 샌프란시스코 베이 지역에서 자율주행차 테스트를 진행하고 있습니다.] Nuro, Lucid Group 및 Uber Technologies는 샌프란시스코 베이 지역 전역의 공공 도로에서 완전 자율주행 시험 운행을 시작했습니다. 세 회사 간의 협력은 지난해 7월에 발표되었으며 , 2027년 1분기에 공식 출시될 예정입니다. Nuro, Lucid Group and Uber Technologies have begun fully-driverless testing on public roads across the San Francisco Bay Area. The collaboration between the three was announced in July last year , and a public launch is expected in the first quarter of 2027...중략.. [Nuro, Lucid 및 Uber가 샌프란시스코 베이 지역에서 자율주행차 테스트를 진행하고 있습니다.] Nuro, Lucid Group 및 Uber Technologies는 샌프란시스코 베이 지역 전역의 공공 도로에서 완전 자율주행 시험 운행을 시작했습니다. 세 회사 간의 협력은 지난해 7월에 발표되었",
