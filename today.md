@@ -1,4 +1,4 @@
-# ITS 브리핑 2026-12-03
+# ITS 브리핑 2026-12-04
 
 해외 ITS 기사·국내 ITS 기사·해외 발주 공고를 매일 06시에 모은 것입니다.
 이미 게시판에 올린 건, 관련도가 낮은 건, 원문이 오래된 건은 빼고 후보만 남겼습니다.
@@ -48,45 +48,45 @@
    - 분야: 신호·관제 / 게재일: 2026-12-01 / 매체: ITS International
    - 원문: https://www.itsinternational.com/swarco-smart-ai-a-new-era-of-intelligent-traffic-control/
 
-9. [인도네시아] 반다아체, 3개 교차로에 ATCS 도입…교통량 따라 신호시간 조정
-   - 분야: 신호·관제 / 게재일: 2026-11-27 / 매체: ITS Korea
-   - 원문: https://aceh.tribunnews.com/nanggroe/1055524/banda-aceh-hadirkan-atcs-lampu-lalu-lintas-cerdas-beroperasi-di-tiga-persimpangan
-
-10. WSDoT opens new express toll lanes
-   - 분야: 요금·통행료 / 게재일: 2026-11-26 / 매체: ITS International
-   - 원문: https://www.itsinternational.com/wsdot-opens-new-express-toll-lanes/
-
-11. [멕시코] 시우다드후아레스, AI 스마트 신호 설치 막바지…12월 말 시스템 완공 예정
+9. [멕시코] 시우다드후아레스, AI 스마트 신호 설치 막바지…12월 말 시스템 완공 예정
    - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: ITS Korea
    - 원문: https://diario.mx/juarez/2026/nov/27/avanza-semaforizacion-inteligente-en-avenidas-1150730.html
 
-12. [브라질] 홀란지아, 감응식 스마트 신호 설치 착수
+10. [브라질] 홀란지아, 감응식 스마트 신호 설치 착수
    - 분야: 신호·관제 / 게재일: 2026-11-28 / 매체: ITS Korea
    - 원문: https://umjornalregional.com.br/transito/rolandia-comeca-a-instalar-semaforos-inteligentes/2026/11/28/
 
-13. Bringing every work zone crew home
+11. Bringing every work zone crew home
    - 분야: 신호·관제 / 게재일: 2026-12-01 / 매체: ITS International
    - 원문: https://www.itsinternational.com/bringing-every-work-zone-crew-home/
 
-14. [호주] Melbourne to host ISFO freeway and tollway symposium in May 2027
+12. [호주] Melbourne to host ISFO freeway and tollway symposium in May 2027
    - 분야: 요금·통행료 / 게재일: 2026-12-01 / 매체: ITS Korea
    - 원문: https://www.traffictechnologytoday.com/news/event-news/melbourne-to-host-isfo-freeway-and-tollway-symposium-in-may-2027.html
 
-15. Maritime Traffic Management System Market Evolution: Powering Safer, Smarter and Better-Coordinated Waterways
-   - 분야: 신호·관제 / 게재일: 2026-12-02 / 매체: openPR.com
-   - 원문: https://news.google.com/rss/articles/CBMinAFBVV95cUxOOF93YWQ3eWNwM3NlZUZENHRicHFSdERkQVNFVWpUSUU3Q2Q0c0dCa0dXY18taURZTE84eW5fVVY3YnJuTHdkN2lqdDJTNnJYVGdESWpnTV9kN19veDFYU1VuNEhPZXlnWV8wOTdObzE0TFJvQ3pWbG55czc2b01FYzVqakxSYTBDc2JBdHJ3RlFSV213ODdyUUh2c0Y?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+13. [유럽] From pilots to scale: V2X Cluster addresses key barriers to vehicle-to-everything deployment
+   - 분야: C-ITS·V2X / 게재일: 2026-12-03 / 매체: ITS Korea
+   - 원문: https://horizon-ahead.eu/2026/12/01/
 
-16. Dangerous crossing awaits new contract for traffic light repairs
-   - 분야: 신호·관제 / 게재일: 2026-11-27 / 매체: The Citizen
-   - 원문: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTY2eUlPREVnWWszYmNUTXpUY3RNXzBFWThYTTAtTExrYXBLLWxDa2ZLSmp6THhHZTVydGNKbUV0RXpDb2VuOFdDcFk3bmNPMGhCYXhQWHktTEM5MVZlTkVrQ3JfU2g2WXRTRWpWTFZRV1FFaEd3blFWcE4xZTNicW8zS3JIZVcxNnk0NnJIZ1FxZ3VEa0s1WVM3QVY0SHJFa2JaTXFFaVQ3LWFib2EzYVFOaXVzQUc2YmpmS3dqelNRZ28?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+14. Ohio Turnpike recovers $1.1m in unpaid truck tolls
+   - 분야: 요금·통행료 / 게재일: 2026-12-03 / 매체: ITS International
+   - 원문: https://www.itsinternational.com/ohio-turnpike-recovers-1-1m-in-unpaid-truck-tolls/
 
-17. Highway toll fare collection needs to be interoperable between systems before MLFF transition - analyst
-   - 분야: 요금·통행료 / 게재일: 2026-11-27 / 매체: Paul Tan's Automotive News
-   - 원문: https://news.google.com/rss/articles/CBMizAFBVV95cUxQendFVVpvelRtQUkzV19sOWpkalhKVURXWGNjVmJ0YVlSVVRJTVhSc016TW1TV1RSOWZrUDBPWkVSdkZVeDJwVFpSZXFob1hxQlBlYkwtdFpSZUw4VUgta3FTZ0pEV1BqTEpEU2pRY0pzd0pzYVFZZkl5YjdjRXh0OFZfdzNQbDNFTnloVkpnc3c4RTYxakZWc1dFbDM5RVBscHJPd3Y3QXQ1NlBqMEoySHdPdUdib0p3aGJwdjJvRW9QVVhxa3ZMbTE4LU4?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+15. Abu Dhabi deploys 38 autonomous vehicles for F1 Grand Prix
+   - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: Traffic Technology Today
+   - 원문: https://www.traffictechnologytoday.com/news/autonomous-vehicles/abu-dhabi-deploys-38-autonomous-vehicles-for-f1-grand-prix.html
 
-18. Govt to impose penalty of five times user fee for number plate tampering, FASTag evasion at MLFF tolls
+16. Cabinet approves Rs 1,789 crore intelligent traffic management system for Delhi
+   - 분야: 신호·관제 / 게재일: 2026-12-03 / 매체: DD News
+   - 원문: https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzBxT0sxTEdCUnEwTEdybVlFSFB5bU9xaVhwVUxHcjhueWRXM3VLdTRTRjdkUnFxQUlnUXVaVjNleDBuMFQxNE9QclV0N0doVHFxTUkzcmZidjE4SFA2bmU0WHpROWlwVm52bTViY3Y1R2drZzdrMFVRajhGbFd6eDczUm53Y0VLRGxNa0FzeUhnRXczQmprRE9GZ1FnMmlvVTh1WUV5cw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+17. Govt to impose penalty of five times user fee for number plate tampering, FASTag evasion at MLFF tolls
    - 분야: 요금·통행료 / 게재일: 2026-11-27 / 매체: Moneycontrol.com
    - 원문: https://news.google.com/rss/articles/CBMi7wFBVV95cUxPX1U5ZUhuMzdLeVJncmgtOWYyR0Nud2ZkUS1FYzkwMHV0dHVrUGZLRFA5MXhlQzAyR3lnU1dXVnZqdTVwRWFvNHdwbmhjbEpCUk0wSnEycTUwOXdJcHZBeldocTF2OWJpNThIMW1jcnh2d0pGSHdrVnVQU3lBdjRGeXdKUDBaRTh6M0hKVGk5TG9kQ1dxMmpIeFBUQTRpenNsQXY3NjhSaWJHbDR3ZTlMWGRzN2FPMFpzZWk3NkpGNV9XTXhERzFabl95S2c2c0tTY0xqU1VNRnhfeVdWS2psS2F6TWt6TklET291cHV6c9IB9AFBVV95cUxNaW9hZkNiZXhTVGw3MXpveXhxdklpYUFqTmFzOUdjNGU2RHBuUVlFMktPd2J5TW5DdnlZeU5KdzFZMnh4dGJvTTVMekNqU2sybWU2NWlsbXViY1hKZE5iV3ZiRWRqZ2hxVWNtb1pITm9wUUhBaFp2aDNYSUxhQkpKN2xMX3l6cG9uVVVNcXBpd3RxbGFCU3Y0QkdULVdWeU52LU81Y2pIYTR0bzA3MjJaSFpOd2RjSzBIeC1BWDRMV2s1RHJZY04zVUlYWExfeTJDWnh2dE5XY3BEX1QxR1pPeHpYbHdLQ2R3ZG9sYnhlbFh0TlJi?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. Highway toll fare collection needs to be interoperable between systems before MLFF transition - analyst
+   - 분야: 요금·통행료 / 게재일: 2026-11-27 / 매체: Paul Tan's Automotive News
+   - 원문: https://news.google.com/rss/articles/CBMizAFBVV95cUxQendFVVpvelRtQUkzV19sOWpkalhKVURXWGNjVmJ0YVlSVVRJTVhSc016TW1TV1RSOWZrUDBPWkVSdkZVeDJwVFpSZXFob1hxQlBlYkwtdFpSZUw4VUgta3FTZ0pEV1BqTEpEU2pRY0pzd0pzYVFZZkl5YjdjRXh0OFZfdzNQbDNFTnloVkpnc3c4RTYxakZWc1dFbDM5RVBscHJPd3Y3QXQ1NlBqMEoySHdPdUdib0p3aGJwdjJvRW9QVVhxa3ZMbTE4LU4?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 19. Hiding number plates to dodge barrier-free tolls? Prepare to pay 6 times more
    - 분야: 요금·통행료 / 게재일: 2026-11-27 / 매체: India Today
@@ -102,85 +102,85 @@
 
 등록 게시판: ITS국제협력센터 > 소통창구 > 공지사항(영어)
 
-1. [국토부/보도자료] 경남 내륙 동서를 잇는 핵심 교통축, 함양-창녕 고속도로 개통
-   - 분야: 기타 / 게재일: 2026-12-01 / 매체: ITS Korea
-   - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092663
+1. 자율주행버스가 교차로 신호를 실시간으로 읽는다…용인서 국가표준 기술 실증
+   - 분야: 신호·관제 / 게재일: 2026-12-03 / 매체: 미디어원
+   - 원문: https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2xScDdCZW13NXNkQXcxZk1nZFRXTFVjclV3cV91Ry1oV0lYaWZtLWIyS1ZkWlFOWTlZYXlVV2NQZ3BxamZHZFIzaFhVNmxKak1NaVFENG5GRGlfdlBlUUlkdlJ0V0lLTGZJWUJlcVZfV0E1NFFNWXFxV0hFVXNBUmdaUFFNVEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-2. 광주 자율주행 실증도시, '1호 차량' 실제 도로 달린다
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 연합인포맥스
-   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9zaXVULTh5YnNaZUVmcUM5QUw2dlBFZG5RSWFFUDBEU0tpNXNIQVZ2b2ZXSG10Q0g1Z2JGeGRqWlpxNFpmV3JFeFRvRk9zN2MtT1BYYjRxRm8zU2s5SU9xenlubHVNWkVVUzUtRlIweXNwOFJk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-3. [법제처/보도자료] K-City 찾은 법제처, 자율주행자동차 기술 개발 현장 의견 청취
+2. [법제처/보도자료] K-City 찾은 법제처, 자율주행자동차 기술 개발 현장 의견 청취
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: ITS Korea
    - 원문: https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161013&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=
+
+3. [회원사/동향] 퀄컴 AI 반도체, 한국 농기계에 탑재…TYM과 자율주행 트랙터 개발
+   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: ITS Korea
+   - 원문: https://www.wolyo.co.kr/news/articleView.html?idxno=321408
 
 4. 민형배 전남광주시장, 광주 자율주행 실증 '1호차' 점검
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5udjdOM2hLVXVLTGppNzdXODBCcnNHa3o3QVZvYlRxZVVxcDVFMzFFcXR3MjUxS1VndW5JWlBMWW8yVFNwZlpCdHBWY01GZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-5. 김정희 특별시의원, 자율주행·우주항공 연계 모빌리티 거점 구축 제안
-   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 이투데이
-   - 원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MbXZPTVR6alFlSGxvVlF5VUtqX2Q1VlZlWFNRMnJFTWY5MDZFbEw3X3gxd1pzQzh0YzE1SHVTQkVlYXNSZEo4ZFpyU29OdVE4aDE4Wg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+5. 국토부, 광주 자율주행 실증도시 ‘1호 차량’ 투입
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 물류신문
+   - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVWFhQVJpQ2JlNnlGN0ZWa2FPNG52RjdVZTlacHZVYlZLd1pVd1ZxT0xHcGsyVGUwV21GaDlzN2RZQlRiT2V4NENGU3ZnanV4LW16YnFSa3daNHUwN2Jib3ZGMHQyWHh5TWpF?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 6. [스타트업 안테나] SBVA, 노타 재투자…서울로보틱스 인천공항 자율주행 추진, 세미파이브 280억원 수주
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMirwJBVV95cUxOZXplM2NZT1JGaGpZSzJCWFFIUkVnNnUwdUxBSkJSRTRtMkNudXhveVVNUzdmbkpJc05MTkdGOGtwbXZqd1J4MFVURFRpTVd6TndyUnJkWnowZF9ucTRUdTlrdVR3TkZPVENXMXVaaWdVZ3lUb2c2eGwyWHY1NWhORGNoWUl2SXlOaEtkQjdaYUQ4a1FpV3ljMGJtYlRtVU9yd0Nqdi0ta1hrSFdXNDAtdTdiUFY3ZDA4RXBxU0ZhZWVXNWNYdkIwVkF5dVMxUXZOTnNBdzBISFBoNlYyNmlMTTdXUnBEaGNTbmw5UTVrcnZ2RVMyNkdXOEtoSDZMaUhZM3lLSnVVQTYzenk3WGZ2QUtCamFOQVIwTmVwbkZCZzJqcDg3bjhIS0s2SFBpOFU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. 서울로보틱스, 인천공항 지상조업 차량 2000대 무인화 추진…레벨4 자율주행 적용
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 중앙이코노미뉴스
-   - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE93LVZ3a2hSdkxZNmhPQmctNHRtSEZvRktFekhRMFZkR1JEYk8yZlpQSE9wYUVYenF2bnl1NkxFUVRRcV8xbVlQd0RPWlV4UTQ4cHFCaHF2enhNV0kwdW9IZ3Zoc2tobU9VVl9kRm5pMmdXUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+7. 중국, 2030년 C-V2X 국가망 구축 추진…“한국도 범부처 C-ITS 로드맵 필요”
+   - 분야: C-ITS·V2X / 게재일: 2026-12-03 / 매체: e4ds news
+   - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE16M0tiRVVOTmtWN2pjZzNNYVNPM3JRYm9ybXNPTjFxcXpHV0lKYmZLNWR4VE5DcllZblppNEdBYlBEeldKVHUzZnRzX0VuV212TDRpam53?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-8. [특별취재] 광명시 대중교통, 자율주행 셔틀 ‘지엠(GM1)’부터 마을02번까지··· 미래교통 대비!
+8. [회원사/동향] 서울로보틱스, 닛산 물류 자동화·원주 AI 시범도시 이어 인천공항 무인화 수주
+   - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: ITS Korea
+   - 원문: https://www.hellot.net/news/article.html?no=116858
+
+9. [회원사/동향] 카카오모빌리티, 사우디서 주차 플랫폼 본격 운영…첫 해외 진출
+   - 분야: 대중교통·물류 / 게재일: 2026-12-02 / 매체: ITS Korea
+   - 원문: https://www.sentv.co.kr/article/view/sentv202612020235
+
+10. 한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다
+   - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴스1
+   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQkltbEdCRXc1TU5lVXVNNWNDWUo1bDd6bzFHNEt1NzZZTERCTXVKS1o5a2JyMnIxdjV0VUFkV21GaXJLYXRPTzhXUXhxT1JQNy0zdVM1Wm8wdkk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+11. [특별취재] 광명시 대중교통, 자율주행 셔틀 ‘지엠(GM1)’부터 마을02번까지··· 미래교통 대비!
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 경기남부뉴스
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EUWhIRW1GZG51ZTNtM2JZc0huZzI1STlhSHk2R2U0NmJVT2lvZUZQU1F2ZUJ2V01MOHByRmxSUTNkMkJXT044Uk05U2kzZThCUm0wTVFzT1pwdmxJeHJ1eEln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
-   - 분야: 산업·투자 / 게재일: 2026-11-28 / 매체: 동행일보
-   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CVmhaeU9JRWNhcFZQN3ZYX0RNUU9aU055SVdmLVdNNWpxZTAwX2NnYzQ4MHBTQXFQdWJuM1dwc2Zvd0MxUWNPZVRnN2NIU0NMR3lXanNST0RVR1dReFk3a280SFNqRVA3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+12. 시운전하는 자율주행 차량
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vd1htaGZKcnMzS1NBb3pEbjliUUxxOGRmSGN3Q092OF9jUDBadklJVENOUWVuM1VhbEMwaTBQMnQ2b1VuMDVRdm5tTGlTLUg1MzJXNHU2ZEhPMHR4YjR2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 광주 자율주행 '1호차' 30일 도로 투입…연말 120대 앞두고 '허가 인력'부터 늘려
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 조달경제신문
-   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9nNWh4NlJjWHgwenNqeEtPeU1xVUF1emgxUUdadS0yNUVWbTRPODdtdDd6MHZpSkRJQ0dSMkMwVjh1dlFQOE85dnN1QnBuTktsVWNNbVlMTFg2bDZiOUl5Wm9PYUc3MEdSNlozUHV3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+13. 인천공항, 내년 자율주행 화물견인차량 도입
+   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 국토경제
+   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5OODY4ejNEeEF2dWNTY1REdm1tM3A4VllQN24zVXlDemZ1dHFxLUNlVkhsTjFaXzBic0JjQUd6YjdVUlptU1h5RW9BWXJuUTZRU0dLNkQyNl9STWxaN3ZVelFEeEZ5ZUNHbkHSAW5BVV95cUxNcGJtZzFGWV9MNEdBWjBpejJOeDJkREhRTU5URXZjVkVLOHBBbFZpOHV0QURtNm40d2RvVVRVLUhUVlhuYW1nMmJBSHV3ZWltSWZtNHlIZGFJelpjRGUtSXdUbWktVkJaRVE1d1V6dw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. 광주에 1호 자율주행 자동차 투입…연말 120대 투입 목표
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTnN0Qmhyd19zWTBpU3h6Ykp1MEdDZ3ZhWm1RaV80Vk5JSDhIVzZHNU9VLVIwQVl0aHRUYU1WYkFwRVRaR21fa1hsQkpVUnFQeXBtRDczYzRlNTl3VDMtTtIBeEFVX3lxTE84dzUzOHVPZ1J6dmQ2aVppdjM1dlpCRTRrdnhEcjlOS0Npd1loR21RQll3NEFKRHoySjNrRDdubFpOaS1TcnRIaGJiQ25nWS1ZRDJhM1RQUWJ3Vm1DcEt2aWlWa085ZEhvOWl6RUtzOXlwdUl0UlNsTw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-12. 전기차 다음은 자율주행·로보택시…현대모비스·HL만도 투자 포인트는?
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 핀포인트뉴스
-   - 원문: https://news.google.com/rss/articles/CBMid0FVX3lxTE9Hd0pNSTl6aE9TUXhKN3J3M0R5OWs4dWpmZVNzb1ZsQ09PRW9hZHBxVG1CN0dLbm9iVlFNMGtCSlo5YUxWMFRnbFVvdGZ2djR3YjBUMUZfNWpONkc0Y2QyLUlvVkJ4cGx6T0NSdXlSSHJzZ2JZWXB30gF3QVVfeXFMT0d3Sk1JOXpoT1NReEo3cnczRHk5azh1amZlU3NvVmxDT09Fb2FkcHFUbUI3R0tub2JWUU0wa0JKWjlhTFYwVGdsVW90ZnZ2NHdiMFQxRl81ak42RzRjZDItSW9WQnhwbHpPQ1J1eVJIcnNnYllZcHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-13. AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+14. AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: AI타임스
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFAyU2ozbVZnTHQzdUlkUTZOczR0M0doT00yM21IemRSQjRJbGJrcUlyOFNSa3BfX2lTQU5UMGt6STVqT3FlVDRyVmJwVGlkRlZPUWQ3YnZ3bVlPa1lXc3liNE5LcU44eGJLeWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. AMD, 웨이모와 자율주행 컴퓨팅 플랫폼 협력…로보택시 서비스 확장 지원
+15. AMD, 웨이모와 자율주행 컴퓨팅 플랫폼 협력…로보택시 서비스 확장 지원
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: e4ds news
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQSkxHYk5nWG5oc2Zhamx5Q1d3b09iNzEwMU1LNjN3SjQwS2MyZ3ZTLXdVYmpvaG1PbDBpc0FTUXQ0V0N4YncxMVBZWU5xZFA5ZlN5a21n?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
+16. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 디지털투데이
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE15OHN1TEpBeDJrZEptcU5YOEJKQU10d1NTZTJDSXZWdEp5TUY0SEUxZnplUmo3c0pPLVRxVTQ4MUpuSVFfeS1vY2hYSUsyOHZNVjVsTkZiY1o1cXVMSGRHbHIyZ0ZNaE55NEhYVHI0QnRDUWs?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 대전 중구, '원도심 주차난·교통혼잡 해소'... 2027년까지 AI 주차 실증
-   - 분야: 신호·관제 / 게재일: 2026-11-30 / 매체: 뉴스워커
-   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUXBzNjRmOEtqa2s4emJGNDJmOFlHbU9iYkJaMW01NjNYckhPa0NxbTFrVmNKNkRjMzV6SVdZRUVjMVBGdWFzYzFjbkpoR0V0SEM5RHRqNVh2Z1puSjVaQl9jaHJGZWpTcFBMWnNza1nSAXRBVV95cUxNMHhCX1RBaGJFdW1rM2U2NVFtbk9kcXM0UVFFRmZlMURFeHIxTEpQa1Nic0R5c2J1RmR2RHBWMFdIckwwQVdYbGl1X19KTmhrd2hXT2duTjFlQnpxV2JrSkZRYnJnUjZJcHZGM3UwWWR2Vl9RTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+17. AMD(AMD.O), 웨이모 자율주행차에 프로세서 공급…차량용 반도체 확대
+   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 알파경제
+   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTFB2djFfQ3FlVWswLVJ4eGFxSGNuZWR4ZGh4ZkNrQXhmUTlwYXU2alMzUlZ6a1hNNEtpZW5TOVpmWHZQVWpLb3pUOWFNWVdBUWVmLVdzcHpocGg4Y0FaT0wzaHhJMmp5MkFPdHFCOEl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. [지자체] 광명시, AI로 전기차 화재 위험 잡는다… 공공주차장 24시간 감시
-   - 분야: 대중교통·물류 / 게재일: 2026-11-30 / 매체: ITS Korea
-   - 원문: https://dailyn.net/news/article.html?no=116363
+18. [회원사/동향] 한화시스템, 국방 분야 초거대 AI 개발사업 수주…軍 지휘결심체계 지능화 추진
+   - 분야: 산업·투자 / 게재일: 2026-12-01 / 매체: ITS Korea
+   - 원문: https://www.g-enews.com/article/Industry/2026/12/20261201092446652ea14faf6f5_1
 
-18. [지자체] 용인특례시, ‘긴급차량 우선 신호 안내 경광등’ 시범 운영
-   - 분야: 신호·관제 / 게재일: 2026-11-29 / 매체: ITS Korea
-   - 원문: https://www.newsfire.co.kr/news/articleView.html?idxno=2014005
+19. 뱅크샐러드가 던진 '자율주행 금융' 질문…AI, 어디까지 맡길까
+   - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 전자신문
+   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VjYwYXAyb0tyclVXZVlYT2lpNlhpbEFxc09ORGpmSl9Eb1dtN2hLZ1hvdGtOQW5KUmI1dGJXby02RUg2OUg4RzNYSWZ0QQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. [회원사/동향] 쿠도커뮤니케이션, 교정·요양시설 AI CCTV 위험 탐지 사업 수주
-   - 분야: 산업·투자 / 게재일: 2026-11-30 / 매체: ITS Korea
-   - 원문: https://www.dailysecu.com/news/articleView.html?idxno=209849
-
-20. [회원사/동향] 롯데이노베이트, 주차 안내에 휴머노이드 투입…로봇 사업 확대
-   - 분야: 대중교통·물류 / 게재일: 2026-11-30 / 매체: ITS Korea
-   - 원문: https://zdnet.co.kr/view/?no=20261130171827
+20. 용인시, 11억 들여 지능형교통체계(ITS) 확충
+   - 분야: 기타 / 게재일: 2026-11-29 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vMzFQcHZLc2JaSmRXekVzYWNZQWNmNl9vT3RiV2NZRWRSVG1OWE0tM216Rm1HVkxELTVKOU5OalVGaEV4cV9rMk1PNFMwT0p0dmdrTTlNWnVjTF85QlA4a9IBeEFVX3lxTFA1Z0pibEgwa0EtdUlwb3NheU56N0dabmx1Z3BISHpSblFWdUFuaVJDUE5ZZUdUSE9Oa3U0STVsSi1wdDRndGV4WjViY1drRkJteGFkYThQel9ubGtmQzBydWRBcG5DbXdJQi1YVGpSa0M0cmcxZktwYg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -190,9 +190,17 @@
   - 마감 2026-12-04 / 발주처 Landeshauptstadt München, Baureferat
   - 원문: https://ted.europa.eu/en/notice/-/detail/825210-2026
 
+- [스웨덴] Sweden – Road traffic-control equipment – Ramavtal Trafiksignalmaterial
+  - 마감 2026-12-07 / 발주처 Uppsala kommun
+  - 원문: https://ted.europa.eu/en/notice/-/detail/839935-2026
+
 - [헝가리] Hungary – Road traffic-control equipment – Kisoroló VJT/VJRT csere
   - 마감 2026-12-07 / 발주처 Magyar Közút Nonprofit Zártkörűen Működő Részvénytársaság
   - 원문: https://ted.europa.eu/en/notice/-/detail/823784-2026
+
+- [스페인] Spain – Traffic lights – Suministro e instalacion de la nueva señalizacion semaforica y centro de control de trafico en la ciudad de San Fernando (Cádiz)
+  - 마감 2026-12-09 / 발주처 Alcaldia del Ayuntamiento de San Fernando
+  - 원문: https://ted.europa.eu/en/notice/-/detail/841192-2026
 
 - [브라질] Contratacao de transporte fluvial com embarcacao e tripulacao para deslocamento e permanencia a bordo dos participantes da Expedicao de Campo a RESEX do Medio Jurua, no trajeto Tefe, Jurua e Carauari/AM (ICMBio/NGI Tefe).
   - 마감 2026-12-09 / 발주처 Getulio Vargas Foundation
@@ -218,6 +226,10 @@
   - 마감 2026-12-15 / 발주처 Ministry of Infrastructure and Public Utilities
   - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484799
 
+- [스리랑카] Selection of an Individual Consultant (Maritime Specialist) to Assess the Market Potential and Recommend a Development Framework for Logistics-Related Developments at the Port of Colombo.
+  - 마감 2026-12-16 / 발주처 Sri Lanka Ports Authority
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485106
+
 - [덴마크] Denmark – Car park control equipment – Parkeringssystem
   - 마감 2026-12-17 / 발주처 Danmarks Tekniske Universitet - DTU
   - 원문: https://ted.europa.eu/en/notice/-/detail/823375-2026
@@ -226,22 +238,10 @@
   - 마감 2026-12-17 / 발주처 Secretariat for Infrastructure and Mobility of the State of Santa Catarina
   - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483249
 
+- [독일] Germany – Control, safety or signalling equipment for parking facilities – Realisierung eines dynamischen Parkleitsystems in der Gemeinde Grömitz
+  - 마감 2026-12-18 / 발주처 Gemeinde Grömitz -Der Bürgermeister-
+  - 원문: https://ted.europa.eu/en/notice/-/detail/841016-2026
+
 - [아르헨티나] Intervención en Subestaciones Rectificadoras de Coghlan, San Martín, José L. Suárez y Florida - Línea Mitre
   - 마감 2026-12-18 / 발주처 ADIF S.A.
   - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480956
-
-- [방글라데시] Study and Transaction Advisory Services to Appoint Private Operators for Selected Cargo and Passenger Terminals.
-  - 마감 2026-12-21 / 발주처 Bangladesh Inland Water Transport Authority
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484524
-
-- [네덜란드] Netherlands – Security services – Crowdmanagement en dienstverlening recreatiegebieden 2027-2028
-  - 마감 2026-12-21 / 발주처 Gemeente Breda
-  - 원문: https://ted.europa.eu/en/notice/-/detail/828299-2026
-
-- [방글라데시] Feasibility Study,  Detailed Design Review, and PPP Transaction Advisory Services for Ashuganj Container Terminal
-  - 마감 2026-12-21 / 발주처 Bangladesh Inland Water Transport Authority
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484529
-
-- [에티오피아] Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)
-  - 마감 2026-12-21 / 발주처 Diredawa RPCU
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013

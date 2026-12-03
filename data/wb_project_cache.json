@@ -300,6 +300,13 @@
   "impagency": "Local Government Engineering Department (LGED),Roads and Highways Department (RHD)",
   "total": 758200000.0
  },
+ "P169930": {
+  "borrower": "Kingdom of Cambodia",
+  "closing": "2029-05-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Public Works and Transport,Ministry of Rural Development",
+  "total": 100000000.0
+ },
  "P169954": {
   "borrower": "Socialist Republic of Viet Nam",
   "closing": "2030-09-24",
@@ -369,6 +376,13 @@
   "funder": "IBRD (세계은행)",
   "impagency": "Department of Public Works and Highways",
   "total": 309500000.0
+ },
+ "P171658": {
+  "borrower": "Republic of Mali",
+  "closing": "2028-12-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Urban, Housing, Land, Territorial Administration and Population",
+  "total": 250000000.0
  },
  "P171700": {
   "borrower": "Socialist Republic of Vietnam",
@@ -951,6 +965,13 @@
   "impagency": "Ministry of Mines, Energy and Rural Electrification,Solomon Islands Electricity Authority",
   "total": 5000000.0
  },
+ "P180228": {
+  "borrower": "Republic of Rwanda",
+  "closing": "2030-09-30",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Infrastructure (MININFRA),Ministry of Trade and Industry (MINICOM),Rwanda Transport Development Agency (RTDA)",
+  "total": 113600000.0
+ },
  "P180266": {
   "borrower": "Republic of Mauritius",
   "closing": "2030-12-31",
@@ -1336,6 +1357,13 @@
   "impagency": "JSC Georgian Railway ,Roads Department of Georgia of the Ministry of Infrastructure",
   "total": 655671810.0
  },
+ "P514086": {
+  "borrower": null,
+  "closing": null,
+  "funder": null,
+  "impagency": null,
+  "total": null
+ },
  "P514903": {
   "borrower": null,
   "closing": null,
@@ -1435,6 +1463,13 @@
   "total": null
  },
  "P519954": {
+  "borrower": null,
+  "closing": null,
+  "funder": null,
+  "impagency": null,
+  "total": null
+ },
+ "P520321": {
   "borrower": null,
   "closing": null,
   "funder": null,
