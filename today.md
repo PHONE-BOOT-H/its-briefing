@@ -106,81 +106,81 @@
    - 분야: 신호·관제 / 게재일: 2026-12-03 / 매체: 미디어원
    - 원문: https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2xScDdCZW13NXNkQXcxZk1nZFRXTFVjclV3cV91Ry1oV0lYaWZtLWIyS1ZkWlFOWTlZYXlVV2NQZ3BxamZHZFIzaFhVNmxKak1NaVFENG5GRGlfdlBlUUlkdlJ0V0lLTGZJWUJlcVZfV0E1NFFNWXFxV0hFVXNBUmdaUFFNVEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-2. [법제처/보도자료] K-City 찾은 법제처, 자율주행자동차 기술 개발 현장 의견 청취
+2. 광주 자율주행 실증도시, '1호 차량' 실제 도로 달린다
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 연합인포맥스
+   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9zaXVULTh5YnNaZUVmcUM5QUw2dlBFZG5RSWFFUDBEU0tpNXNIQVZ2b2ZXSG10Q0g1Z2JGeGRqWlpxNFpmV3JFeFRvRk9zN2MtT1BYYjRxRm8zU2s5SU9xenlubHVNWkVVUzUtRlIweXNwOFJk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+3. [법제처/보도자료] K-City 찾은 법제처, 자율주행자동차 기술 개발 현장 의견 청취
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: ITS Korea
    - 원문: https://www.moleg.go.kr/board.es?mid=a10501000000&bid=0048&act=view&list_no=161013&tag=&pageCntBySelf=10&nPage=1&keyField=&keyWord=&cg_code=
 
-3. [회원사/동향] 퀄컴 AI 반도체, 한국 농기계에 탑재…TYM과 자율주행 트랙터 개발
+4. [회원사/동향] 퀄컴 AI 반도체, 한국 농기계에 탑재…TYM과 자율주행 트랙터 개발
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: ITS Korea
    - 원문: https://www.wolyo.co.kr/news/articleView.html?idxno=321408
 
-4. 민형배 전남광주시장, 광주 자율주행 실증 '1호차' 점검
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 전자신문
-   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5udjdOM2hLVXVLTGppNzdXODBCcnNHa3o3QVZvYlRxZVVxcDVFMzFFcXR3MjUxS1VndW5JWlBMWW8yVFNwZlpCdHBWY01GZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+5. 광주 자율주행 실증 1호차, 30일 첫 도심 운행
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WMk1yYklYMUQ5V09KZXJrV0p5YTA5R3BLMnMtQVZjRUVaci0yYS1FSHU5aE1halY3RHN3Xy05OHpaQUFRYnZGa0N5YzJybnF2ZWdmODdSQmp5TUMzMFhWadIBeEFVX3lxTE1KVXlkY0dBeXllN1ltZkxyWkdxR3JKbUxqNE4zNzFBQ3EyOXlmV2VuLTJFQkZOYzVISEJVTFB5QXl6b3VEYXhEdzZadC1VN0R5eXZYUWFzQWJTWmxSdmszanJpdFc5Y3I2b0plaVdQcWREc01TNnRJUA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-5. 국토부, 광주 자율주행 실증도시 ‘1호 차량’ 투입
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 물류신문
-   - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVWFhQVJpQ2JlNnlGN0ZWa2FPNG52RjdVZTlacHZVYlZLd1pVd1ZxT0xHcGsyVGUwV21GaDlzN2RZQlRiT2V4NENGU3ZnanV4LW16YnFSa3daNHUwN2Jib3ZGMHQyWHh5TWpF?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+6. [사진뉴스] 민형배 전남광주통합특별시장, 광주 자율주행 실증 ‘1호차’ 점검
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 대동N뉴스
+   - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2RDZNTDBzcDd0eC1FazY0V3dCT3RzbHh1bnFDWTJiWHdIdFRRLTM3dzJSQ0N2VWxxXzI3dUI0eEpmdzhWZXZjREg5RXZWd1dNbWxhb3o4WmhHd2U0Zlp0cmZub3k1d0U?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. [스타트업 안테나] SBVA, 노타 재투자…서울로보틱스 인천공항 자율주행 추진, 세미파이브 280억원 수주
+7. 자율주행 실증 시작…내년 1월까지 200대 달린다
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: KBS 뉴스
+   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQ0hZbFAxdm01b2dxVmloTXFPM0Nad244VFgwR1dlT2ZtODVrc0UtXzhYaFFYMG81TjNidTVpZ001U1ZpQ05va1AwajcwUjloZ29PVXRvVjBGWGc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+8. 김정희 특별시의원, 자율주행·우주항공 연계 모빌리티 거점 구축 제안
+   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 이투데이
+   - 원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MbXZPTVR6alFlSGxvVlF5VUtqX2Q1VlZlWFNRMnJFTWY5MDZFbEw3X3gxd1pzQzh0YzE1SHVTQkVlYXNSZEo4ZFpyU29OdVE4aDE4Wg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+9. [스타트업 안테나] SBVA, 노타 재투자…서울로보틱스 인천공항 자율주행 추진, 세미파이브 280억원 수주
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMirwJBVV95cUxOZXplM2NZT1JGaGpZSzJCWFFIUkVnNnUwdUxBSkJSRTRtMkNudXhveVVNUzdmbkpJc05MTkdGOGtwbXZqd1J4MFVURFRpTVd6TndyUnJkWnowZF9ucTRUdTlrdVR3TkZPVENXMXVaaWdVZ3lUb2c2eGwyWHY1NWhORGNoWUl2SXlOaEtkQjdaYUQ4a1FpV3ljMGJtYlRtVU9yd0Nqdi0ta1hrSFdXNDAtdTdiUFY3ZDA4RXBxU0ZhZWVXNWNYdkIwVkF5dVMxUXZOTnNBdzBISFBoNlYyNmlMTTdXUnBEaGNTbmw5UTVrcnZ2RVMyNkdXOEtoSDZMaUhZM3lLSnVVQTYzenk3WGZ2QUtCamFOQVIwTmVwbkZCZzJqcDg3bjhIS0s2SFBpOFU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. 중국, 2030년 C-V2X 국가망 구축 추진…“한국도 범부처 C-ITS 로드맵 필요”
+10. M&A or 자율주행?…모빌리티, 성장 배팅 어디로 [카카오, 잃어버린 3년④]
+   - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 디지털데일리
+   - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQdzRPUnR0Uko5LXhJaFllR3ZaSmx2WGV5ZGY1eU9YdHNmbDRpcnhMaVNET2NJdTF2cjAtNXdTYjY2Ri03djhiellWNEk2U1E1WXloNHA4dDFRcGZCQS1kYkd3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+11. 중국, 2030년 C-V2X 국가망 구축 추진…“한국도 범부처 C-ITS 로드맵 필요”
    - 분야: C-ITS·V2X / 게재일: 2026-12-03 / 매체: e4ds news
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE16M0tiRVVOTmtWN2pjZzNNYVNPM3JRYm9ybXNPTjFxcXpHV0lKYmZLNWR4VE5DcllZblppNEdBYlBEeldKVHUzZnRzX0VuV212TDRpam53?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-8. [회원사/동향] 서울로보틱스, 닛산 물류 자동화·원주 AI 시범도시 이어 인천공항 무인화 수주
+12. [회원사/동향] 서울로보틱스, 닛산 물류 자동화·원주 AI 시범도시 이어 인천공항 무인화 수주
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: ITS Korea
    - 원문: https://www.hellot.net/news/article.html?no=116858
 
-9. [회원사/동향] 카카오모빌리티, 사우디서 주차 플랫폼 본격 운영…첫 해외 진출
+13. [회원사/동향] 카카오모빌리티, 사우디서 주차 플랫폼 본격 운영…첫 해외 진출
    - 분야: 대중교통·물류 / 게재일: 2026-12-02 / 매체: ITS Korea
    - 원문: https://www.sentv.co.kr/article/view/sentv202612020235
 
-10. 한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다
+14. 한성대, 교통약자 맞춤형 자율주행택시 서비스 표준모델 구축 추진
+   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 아시아투데이
+   - 원문: https://news.google.com/rss/articles/CBMibEFVX3lxTE80b2ZPS05vaEFWWUNlUWhCbk0yeXIyYWRrWTduMWZwMkNxWFV6SnkxR2dreHdwVGhqLURwVWI5ZmMtNXhxdHpFY1VtZlBWWW1uTHd3UjI0Vl82S2RFLVlUTEdHYWQyeXRiVjcxOA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+15. 한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴스1
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQkltbEdCRXc1TU5lVXVNNWNDWUo1bDd6bzFHNEt1NzZZTERCTXVKS1o5a2JyMnIxdjV0VUFkV21GaXJLYXRPTzhXUXhxT1JQNy0zdVM1Wm8wdkk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. [특별취재] 광명시 대중교통, 자율주행 셔틀 ‘지엠(GM1)’부터 마을02번까지··· 미래교통 대비!
+16. [특별취재] 광명시 대중교통, 자율주행 셔틀 ‘지엠(GM1)’부터 마을02번까지··· 미래교통 대비!
    - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 경기남부뉴스
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EUWhIRW1GZG51ZTNtM2JZc0huZzI1STlhSHk2R2U0NmJVT2lvZUZQU1F2ZUJ2V01MOHByRmxSUTNkMkJXT044Uk05U2kzZThCUm0wTVFzT1pwdmxJeHJ1eEln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 시운전하는 자율주행 차량
+17. 자율주행 스타트업, 도로 버리고 조선소로…웨어러블에이아이 30억 투자 유치
+   - 분야: 산업·투자 / 게재일: 2026-11-28 / 매체: 동행일보
+   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CVmhaeU9JRWNhcFZQN3ZYX0RNUU9aU055SVdmLVdNNWpxZTAwX2NnYzQ4MHBTQXFQdWJuM1dwc2Zvd0MxUWNPZVRnN2NIU0NMR3lXanNST0RVR1dReFk3a280SFNqRVA3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 광주에 1호 자율주행 자동차 투입…연말 120대 투입 목표
+   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTnN0Qmhyd19zWTBpU3h6Ykp1MEdDZ3ZhWm1RaV80Vk5JSDhIVzZHNU9VLVIwQVl0aHRUYU1WYkFwRVRaR21fa1hsQkpVUnFQeXBtRDczYzRlNTl3VDMtTtIBeEFVX3lxTE84dzUzOHVPZ1J6dmQ2aVppdjM1dlpCRTRrdnhEcjlOS0Npd1loR21RQll3NEFKRHoySjNrRDdubFpOaS1TcnRIaGJiQ25nWS1ZRDJhM1RQUWJ3Vm1DcEt2aWlWa085ZEhvOWl6RUtzOXlwdUl0UlNsTw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 시운전하는 자율주행 차량
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vd1htaGZKcnMzS1NBb3pEbjliUUxxOGRmSGN3Q092OF9jUDBadklJVENOUWVuM1VhbEMwaTBQMnQ2b1VuMDVRdm5tTGlTLUg1MzJXNHU2ZEhPMHR4YjR2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 인천공항, 내년 자율주행 화물견인차량 도입
+20. 인천공항, 내년 자율주행 화물견인차량 도입
    - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 국토경제
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5OODY4ejNEeEF2dWNTY1REdm1tM3A4VllQN24zVXlDemZ1dHFxLUNlVkhsTjFaXzBic0JjQUd6YjdVUlptU1h5RW9BWXJuUTZRU0dLNkQyNl9STWxaN3ZVelFEeEZ5ZUNHbkHSAW5BVV95cUxNcGJtZzFGWV9MNEdBWjBpejJOeDJkREhRTU5URXZjVkVLOHBBbFZpOHV0QURtNm40d2RvVVRVLUhUVlhuYW1nMmJBSHV3ZWltSWZtNHlIZGFJelpjRGUtSXdUbWktVkJaRVE1d1V6dw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: AI타임스
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFAyU2ozbVZnTHQzdUlkUTZOczR0M0doT00yM21IemRSQjRJbGJrcUlyOFNSa3BfX2lTQU5UMGt6STVqT3FlVDRyVmJwVGlkRlZPUWQ3YnZ3bVlPa1lXc3liNE5LcU44eGJLeWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-15. AMD, 웨이모와 자율주행 컴퓨팅 플랫폼 협력…로보택시 서비스 확장 지원
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: e4ds news
-   - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQSkxHYk5nWG5oc2Zhamx5Q1d3b09iNzEwMU1LNjN3SjQwS2MyZ3ZTLXdVYmpvaG1PbDBpc0FTUXQ0V0N4YncxMVBZWU5xZFA5ZlN5a21n?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-16. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 디지털투데이
-   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE15OHN1TEpBeDJrZEptcU5YOEJKQU10d1NTZTJDSXZWdEp5TUY0SEUxZnplUmo3c0pPLVRxVTQ4MUpuSVFfeS1vY2hYSUsyOHZNVjVsTkZiY1o1cXVMSGRHbHIyZ0ZNaE55NEhYVHI0QnRDUWs?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. AMD(AMD.O), 웨이모 자율주행차에 프로세서 공급…차량용 반도체 확대
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 알파경제
-   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTFB2djFfQ3FlVWswLVJ4eGFxSGNuZWR4ZGh4ZkNrQXhmUTlwYXU2alMzUlZ6a1hNNEtpZW5TOVpmWHZQVWpLb3pUOWFNWVdBUWVmLVdzcHpocGg4Y0FaT0wzaHhJMmp5MkFPdHFCOEl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-18. [회원사/동향] 한화시스템, 국방 분야 초거대 AI 개발사업 수주…軍 지휘결심체계 지능화 추진
-   - 분야: 산업·투자 / 게재일: 2026-12-01 / 매체: ITS Korea
-   - 원문: https://www.g-enews.com/article/Industry/2026/12/20261201092446652ea14faf6f5_1
-
-19. 뱅크샐러드가 던진 '자율주행 금융' 질문…AI, 어디까지 맡길까
-   - 분야: 자율주행 / 게재일: 2026-11-27 / 매체: 전자신문
-   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VjYwYXAyb0tyclVXZVlYT2lpNlhpbEFxc09ORGpmSl9Eb1dtN2hLZ1hvdGtOQW5KUmI1dGJXby02RUg2OUg4RzNYSWZ0QQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 용인시, 11억 들여 지능형교통체계(ITS) 확충
-   - 분야: 기타 / 게재일: 2026-11-29 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vMzFQcHZLc2JaSmRXekVzYWNZQWNmNl9vT3RiV2NZRWRSVG1OWE0tM216Rm1HVkxELTVKOU5OalVGaEV4cV9rMk1PNFMwT0p0dmdrTTlNWnVjTF85QlA4a9IBeEFVX3lxTFA1Z0pibEgwa0EtdUlwb3NheU56N0dabmx1Z3BISHpSblFWdUFuaVJDUE5ZZUdUSE9Oa3U0STVsSi1wdDRndGV4WjViY1drRkJteGFkYThQel9ubGtmQzBydWRBcG5DbXdJQi1YVGpSa0M0cmcxZktwYg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
