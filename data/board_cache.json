@@ -1002,5 +1002,74 @@
   ],
   "title": "[스페인] 마드리드, 교통량 측정소 50곳 추가·통합 이동데이터 플랫폼 구축 추진",
   "tokens": []
+ },
+ "m16261": {
+  "date": "2026-12-04",
+  "links": [
+   "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+  ],
+  "title": "[미국] 모셔널·우버, 라스베이거스서 완전 무인 로보택시 상용서비스 개시",
+  "tokens": []
+ },
+ "m16262": {
+  "date": "2026-12-04",
+  "links": [
+   "https://www.ville-rail-transports.com/politique-transports/les-navettes-autonomes-font-leur-entree-a-chateauroux/"
+  ],
+  "title": "[프랑스] 샤토루, 대중교통망 연계 자율주행 셔틀 승객 운송 개시",
+  "tokens": [
+   "balsaneo",
+   "horizon",
+   "keolis"
+  ]
+ },
+ "m16263": {
+  "date": "2026-12-04",
+  "links": [
+   "https://th.bing.com/th?id=OIF.IjwR9JBCfX2217JvNU%2bBwQ&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+   "https://www.terra.com.br/noticias/ir-e-voltar-da-praia-fica-bem-mais-rapido-com-free-flow-na-anchieta-e-na-imigrantes,780267881b77deecaae404c96c62faebpkfvbaj8.html"
+  ],
+  "title": "[브라질] 안시에타–이미그란치스 고속도로, 무정차 통행료 징수 개시",
+  "tokens": []
+ },
+ "m16264": {
+  "date": "2026-12-04",
+  "links": [
+   "https://en.yna.co.kr/view/AEN20261202005000320"
+  ],
+  "title": "[사우디아라비아] 디리야, 카카오모빌리티 공동 개발 스마트 주차 앱 서비스 개시",
+  "tokens": [
+   "diriyah"
+  ]
+ },
+ "m16265": {
+  "date": "2026-12-04",
+  "links": [
+   "https://yucatanmagazine.com/new-ai-speed-cameras-go-live-on-meridas-worst-highways/"
+  ],
+  "title": "[멕시코] 메리다 외곽순환도로, AI 과속 감지 카메라 운영 개시",
+  "tokens": []
+ },
+ "m16266": {
+  "date": "2026-12-04",
+  "links": [
+   "https://www.traffictechnologytoday.com/news/traffic-management/kapsch-upgrades-national-highways-atms-for-digital-cctv-cameras.html"
+  ],
+  "title": "[영국] 캅쉬, 잉글랜드 7개 권역 교통관리시스템에 디지털 CCTV 연계 기능 도입",
+  "tokens": [
+   "highways",
+   "onvif"
+  ]
+ },
+ "m16267": {
+  "date": "2026-12-04",
+  "links": [
+   "https://www.itsinternational.com/nashville-trials-iss-pedestrian-safety-tech/"
+  ],
+  "title": "[미국] 내슈빌, 보행자 움직임 따라 횡단보도 비추는 스마트 조명 실증",
+  "tokens": [
+   "securos",
+   "soffit"
+  ]
  }
 }
