@@ -26,7 +26,7 @@
 
 3. [미국] NHTSA, 운전장치 없는 자율주행차 안전기준 개정 및 성능평가 기준 마련 추진
    - 분야: 자율주행 / 게재일: 2026-12-04 / 매체: ITS Korea
-   - 원문: https://www.nhtsa.gov/speeches-presentations/ads-workshop?utm_source=chatgpt.com
+   - 원문: https://itskorea.kr/boardDetail.do?type=9&idx=24681
 
 4. 미국 자율주행 기술, 도로 넘어 농장·건설현장으로 확대
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: ITS Korea
