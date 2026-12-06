@@ -106,9 +106,9 @@
    - 분야: 신호·관제 / 게재일: 2026-12-03 / 매체: 미디어원
    - 원문: https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2xScDdCZW13NXNkQXcxZk1nZFRXTFVjclV3cV91Ry1oV0lYaWZtLWIyS1ZkWlFOWTlZYXlVV2NQZ3BxamZHZFIzaFhVNmxKak1NaVFENG5GRGlfdlBlUUlkdlJ0V0lLTGZJWUJlcVZfV0E1NFFNWXFxV0hFVXNBUmdaUFFNVEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-2. 광주 자율주행 실증 1호차, 30일 첫 도심 운행
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WMk1yYklYMUQ5V09KZXJrV0p5YTA5R3BLMnMtQVZjRUVaci0yYS1FSHU5aE1halY3RHN3Xy05OHpaQUFRYnZGa0N5YzJybnF2ZWdmODdSQmp5TUMzMFhWadIBeEFVX3lxTE1KVXlkY0dBeXllN1ltZkxyWkdxR3JKbUxqNE4zNzFBQ3EyOXlmV2VuLTJFQkZOYzVISEJVTFB5QXl6b3VEYXhEdzZadC1VN0R5eXZYUWFzQWJTWmxSdmszanJpdFc5Y3I2b0plaVdQcWREc01TNnRJUA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+2. 완전자율주행 실증…운전대서 손 뗀 채 광주 도심 달린다
+   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE82ZWU4dXhaU3VJbTRRWjFfVlRhZ2ZvcEhHUFBDZGxuOFdQQUlBUFdCMzAzRXpfNUJuVlZ6c00zeXo3dUgya3hQV0JOQTk3S0RwNEZkM1dibVVmekdkN24wYdIBeEFVX3lxTE1HZnd6QW5pcGotNGJES2ZkVnhNYTluUUl5SU1rd1JqT2gzY3FNVVh2eDFVTmh5c0Q2a0hWT0ZkTi1KU2FFQUVIZUdzM19kWE1mQjdqaU84MkFHUzJLeFpsX0g0VU1ubl9QZjdRbS1BYi1nTXBKWWQzRA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 3. [사진뉴스] 민형배 전남광주통합특별시장, 광주 자율주행 실증 ‘1호차’ 점검
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 대동N뉴스
@@ -130,57 +130,57 @@
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴스1
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQkltbEdCRXc1TU5lVXVNNWNDWUo1bDd6bzFHNEt1NzZZTERCTXVKS1o5a2JyMnIxdjV0VUFkV21GaXJLYXRPTzhXUXhxT1JQNy0zdVM1Wm8wdkk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-8. 광주에 1호 자율주행 자동차 투입…연말 120대 투입 목표
-   - 분야: 자율주행 / 게재일: 2026-11-29 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QTnN0Qmhyd19zWTBpU3h6Ykp1MEdDZ3ZhWm1RaV80Vk5JSDhIVzZHNU9VLVIwQVl0aHRUYU1WYkFwRVRaR21fa1hsQkpVUnFQeXBtRDczYzRlNTl3VDMtTtIBeEFVX3lxTE84dzUzOHVPZ1J6dmQ2aVppdjM1dlpCRTRrdnhEcjlOS0Npd1loR21RQll3NEFKRHoySjNrRDdubFpOaS1TcnRIaGJiQ25nWS1ZRDJhM1RQUWJ3Vm1DcEt2aWlWa085ZEhvOWl6RUtzOXlwdUl0UlNsTw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-9. 시운전하는 자율주행 차량
+8. 시운전하는 자율주행 차량
    - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vd1htaGZKcnMzS1NBb3pEbjliUUxxOGRmSGN3Q092OF9jUDBadklJVENOUWVuM1VhbEMwaTBQMnQ2b1VuMDVRdm5tTGlTLUg1MzJXNHU2ZEhPMHR4YjR2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 내년부터 인천공항에 자율주행 화물견인차 운행…업무협약 체결
+9. 내년부터 인천공항에 자율주행 화물견인차 운행…업무협약 체결
    - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kcVg1ZG5naVV2V2NxYmhlVDV2V2JXSXVTS1FRcFEwQi1CUzF6S3V3Z1oxUFZkZHRQcVEyU0JNVGo3Rzc2SzFGRllhNVFyY19yb2h6RUN6bW9XOFdMVDRnY9IBeEFVX3lxTFBtYW9xTUJ5ZDFsck9vR1VtanNOWUVwZWVpNjZPTTVvVVVhN1NCRlZSMzZzQzgyUnFzcV85N2luUDV3LV9aYTZGdHMtZDZYUmRGbnBoeWQxc1lTcllyV1ZKdWFnVWtobHlPTVpfdmJpMTNVRF9MbDluVg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
+10. AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: AI타임스
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFAyU2ozbVZnTHQzdUlkUTZOczR0M0doT00yM21IemRSQjRJbGJrcUlyOFNSa3BfX2lTQU5UMGt6STVqT3FlVDRyVmJwVGlkRlZPUWQ3YnZ3bVlPa1lXc3liNE5LcU44eGJLeWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. AMD, 웨이모와 자율주행 컴퓨팅 플랫폼 협력…로보택시 서비스 확장 지원
-   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: e4ds news
-   - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQSkxHYk5nWG5oc2Zhamx5Q1d3b09iNzEwMU1LNjN3SjQwS2MyZ3ZTLXdVYmpvaG1PbDBpc0FTUXQ0V0N4YncxMVBZWU5xZFA5ZlN5a21n?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-13. 자율주행 택시 1등 웨이모는 왜 AMD와 손잡았나…테슬라 로보택시와 한판승부
+11. 자율주행 택시 1등 웨이모는 왜 AMD와 손잡았나…테슬라 로보택시와 한판승부
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 머니네버슬립
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE1kS1c4YUxxb0NKX0RDSy1rdzQ2RzhOOUNWeVhPWm1kTWVCNjMyVE1hUEo2bmk3dmVxWC1iNGIyVWpfcHJHWm42WTNhS3N3Wlp6S0RTdHFCUEFqSkxMWTFGa2Noay0xbk1mRTQwWFFKYnhEeDTSAXdBVV95cUxNdEJlM1VXM1BRZC0xVGhhV2Q5ME9acmNmal9SNk1GWDBQNUkyRjdTNTNZaXU2MHZsMlVPUmdITEZFZmRzM2MxZnJZMTdFWXlVZlNzNmtXak43TnpHWEpfRldSMFE4UlRnWnhValVSTWhBRFk0dFFWQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 현대차 모셔널, 우버와 손잡고 '자율주행 택시 격전지' 라스베이거스에서 로보택시 운행
+12. 현대차 모셔널, 우버와 손잡고 '자율주행 택시 격전지' 라스베이거스에서 로보택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: YTN
    - 원문: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QYWNyT1dhOTdFaUJwazlsRURqSVpkU19ubUt5OVcxUHoxN21VSGhXMlZzVGxaNEU3bkxGRElGQXdzUWdwQ0x2eHFlRGhrNkxBV1VKSkdnV2dsSzZuSUE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 대전 중구, '원도심 주차난·교통혼잡 해소'... 2027년까지 AI 주차 실증
+13. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
+   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 디지털투데이
+   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE15OHN1TEpBeDJrZEptcU5YOEJKQU10d1NTZTJDSXZWdEp5TUY0SEUxZnplUmo3c0pPLVRxVTQ4MUpuSVFfeS1vY2hYSUsyOHZNVjVsTkZiY1o1cXVMSGRHbHIyZ0ZNaE55NEhYVHI0QnRDUWs?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+14. 대전 중구, '원도심 주차난·교통혼잡 해소'... 2027년까지 AI 주차 실증
    - 분야: 신호·관제 / 게재일: 2026-11-30 / 매체: 뉴스워커
    - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUXBzNjRmOEtqa2s4emJGNDJmOFlHbU9iYkJaMW01NjNYckhPa0NxbTFrVmNKNkRjMzV6SVdZRUVjMVBGdWFzYzFjbkpoR0V0SEM5RHRqNVh2Z1puSjVaQl9jaHJGZWpTcFBMWnNza1nSAXRBVV95cUxNMHhCX1RBaGJFdW1rM2U2NVFtbk9kcXM0UVFFRmZlMURFeHIxTEpQa1Nic0R5c2J1RmR2RHBWMFdIckwwQVdYbGl1X19KTmhrd2hXT2duTjFlQnpxV2JrSkZRYnJnUjZJcHZGM3UwWWR2Vl9RTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 용인시, 11억 들여 지능형교통체계(ITS) 확충
-   - 분야: 기타 / 게재일: 2026-11-29 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMieEFVX3lxTFA1Z0pibEgwa0EtdUlwb3NheU56N0dabmx1Z3BISHpSblFWdUFuaVJDUE5ZZUdUSE9Oa3U0STVsSi1wdDRndGV4WjViY1drRkJteGFkYThQel9ubGtmQzBydWRBcG5DbXdJQi1YVGpSa0M0cmcxZktwYtIBeEFVX3lxTFA1Z0pibEgwa0EtdUlwb3NheU56N0dabmx1Z3BISHpSblFWdUFuaVJDUE5ZZUdUSE9Oa3U0STVsSi1wdDRndGV4WjViY1drRkJteGFkYThQel9ubGtmQzBydWRBcG5DbXdJQi1YVGpSa0M0cmcxZktwYg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. 자율주행 차량 스펙 밝히는 관계자
-   - 분야: 자율주행 / 게재일: 2026-11-30 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZXloa2pHQVZKWEtCcjRqeWtWNlY3SzNLRmotazVOb1dBdGhTY1Jid3BrWk5uMzFyeGtMb0xBQnNDeEJ5SmtodzlnTTVKc0o3NGpQUnFIdUE2cU0xRmduOA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-18. [분석] 美와 13.6개월 자율주행 격차…'전기차 대책'으로 좁혀질까
+15. [분석] 美와 13.6개월 자율주행 격차…'전기차 대책'으로 좁혀질까
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9uOVNhZDRWNHd1Q0pkcGhNRlZ2dTFPTW1ORjFwVzluTmVVYno2eEsyRktwUjkzcHlXS2dmXzhXOUhjaWtld1U3ZTNRWmhHc05rakZoV3ZWcUp0U2E3a3g1YV9oVENTWjhFb1AwS2pB?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. [현장] 정의선 "세액공제 혜택으로 소비자 부담 덜 것…자율주행, 2년 후 경쟁사 수준"
+16. [현장] 정의선 "세액공제 혜택으로 소비자 부담 덜 것…자율주행, 2년 후 경쟁사 수준"
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qNk1CMGl0cFR2TFhrdUQ0YXd6dm5lRlFHWkUtaEEtRXNEak5aWHFOcW9WNEdBV25pNV9hOTZidHNja1B0SW1xam5zbV9OUnZaeVE4b1htZldGOW9CS2UyLdIBeEFVX3lxTE91TkNSME8xR19INnZxbjJHSE9hRF83S3dDUGtOamV6RE9STmkyU3ZNZ3VRUjAxQ1JYdTVrSHlqaEdhLUl5WG5JRWxhZVREY3pVYkd0MU9kWm1rQWJMR1F4S3ROOEQwNnpjS2dHV3BoekZBZ2NGQ0thQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. [시리즈 199] 용인시 지능형교통체계 확충에 11억 원대 투입…유지관리 12억 원대 긴급 재공고, 예산과 운영성과는?
+17. [시리즈 199] 용인시 지능형교통체계 확충에 11억 원대 투입…유지관리 12억 원대 긴급 재공고, 예산과 운영성과는?
    - 분야: 기타 / 게재일: 2026-12-04 / 매체: 경기남부저널
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yXzBlekxyOE9SUG1KOU9UMHhaNU5oamdHS2NpU3BQR1BsQmpNRGdtV2NycW42a1dVaDdDbHdaMW9rMWpjdW5Cd241cUNMeWEzMHMzUl9RajN6Q1RrOTVHRnh1aUJuSmxi0gFrQVVfeXFMUFZDUy1zSm9nM0lNTHhxckVVdFJwbE1DSTVmVkZuRU9VSWl4cFFiOWZCQkVNM1RzYldQaU5ia0lHb1M4TWhqeU10SzFTbEFONWJLdjBMekJfMHdMMzRBYUxGYTNtNEstSVJBSmM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력
+   - 분야: 자율주행 / 게재일: 2026-12-04 / 매체: https://www.autoelectronics.co.kr/
+   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 증평 창의파크 공립도서관 AI 로봇 도입…자율주행 안내
+   - 분야: 자율주행 / 게재일: 2026-12-04 / 매체: 뉴스1
+   - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BbTgyVHRodk9lMnJtQjhsZG9WdHdGSWZhZ3p5YXo0aFJUN3BtU3hJdENmUE5td0ZUR3ZBV3pQcEdIanZBOExIY0RBemE4WERZNDdwbTMyNjZvb3Rja0Jr?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 테슬라, 자율주행칩 'AI4.5' 접었다···저전력 D램에 발목
+   - 분야: 자율주행 / 게재일: 2026-12-04 / 매체: 서울파이낸스
+   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE9ISTJOdHR1d0RDNWtLY3RmZW1ybzdjSzFPeUNvNURXX1l2M2drX2lqZXN2YXBTbHdoUkpvSDFBTHl4aDJvYUs2QzVpRU00bWoyTVc4U0tfNUZ4VTlScDVnM3piVXNTaU5SMlE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
