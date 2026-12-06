@@ -1273,6 +1273,13 @@
   "impagency": "MW CERP PIU - National Local Government Finance Commission",
   "total": null
  },
+ "P508939": {
+  "borrower": "Republic of Togo",
+  "closing": "2031-06-30",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Transport",
+  "total": 385000000.0
+ },
  "P509487": {
   "borrower": "Ministry of Economy and Finance",
   "closing": "2031-12-31",
