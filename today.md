@@ -76,25 +76,25 @@
    - 분야: 대중교통·물류 / 게재일: 2026-12-07 / 매체: ITS Korea
    - 원문: https://ertico.com/partner-in-the-spotlight-european-parking-association-rethinking-parking-for-the-future-of-urban
 
-16. Tucson Council Rejects Photo Enforcement Contract
-   - 분야: 단속·집행 / 게재일: 2026-12-02 / 매체: Wisevoter
-   - 원문: https://news.google.com/rss/articles/CBMiowFBVV95cUxQekk1aWFydDlURFBSTm01ZlZVMU9lVGNHcjJfblRkTm1ZM2gzUkZYcFVwcnZ3cS1scktVZTNIbE5kYXZ1bmJPQllwQXZKRjBkQ0tBRks3a21MWlV3dl96Z3Mtd3ZWNVVJeC1CaFYybDI2TVA3YzlqMjFRQXUzaTlubzlaMlYzeXB5SFltT25ud2UxYmxLbEQ2d2N6UlB3YzVzVG5B?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. ACCIONA awarded contract for Toronto’s Ontario Line subway for C$3.00 billion
+16. ACCIONA awarded contract for Toronto’s Ontario Line subway for C$3.00 billion
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: WebWire
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxY0NFbWF6V2M1REhIU3Y2aWRtZGpJYmIzU1BSekZ5UzBBV1NNYklvUE96ZmxyZjE2VTA2THBvN1BSN0dGc2tlR3ZfT0dxX2xfbjFQX3RZUGlvWFRUaTNVSA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Railcare awarded contract to overhaul Traxx locomotives for Real Rail Sweden
+17. Railcare awarded contract to overhaul Traxx locomotives for Real Rail Sweden
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: https://megaproject.com/
    - 원문: https://news.google.com/rss/articles/CBMiswFBVV95cUxOekJqQXE3NEZuRnAwMC16ZDI2ZE4yMzJzaDF6Q1JaRUdqWlVKbk9qOTlBN2tjLXF6SmdpNmtsZFFOSFFneEJ6YzVOcnFyYmJhb2Z5c0RINVVESWJ6RTFJUDY4SE4wcGpORE9hQWNlVTF5UWtmRHFqcVpPZW5zbmtHdXBQenhaUERmNzZMVGhJTHpobFZsellja2hNVnkzRHAtSDRXX2dMYWoxMkR5UzRYaG5VMA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. L&T Wins Contract For Phase II Expansion Of Terminal 2 At Bengaluru Airport
+18. L&T Wins Contract For Phase II Expansion Of Terminal 2 At Bengaluru Airport
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: Swarajya
    - 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxQODB0RF9CU1pGU1FmMy1OcHpvSjkxeTItaEMxNVZqbTdiSV9JUERGUHZFbmVuZUh4bVFmUk5OZEVPelRuVUFReFpDVWZRNUs0MldSREJ3M0F4UnROUTQ0TlUySDJsbmFrVEpBdkNEdXRuUEI0QTFKa3NaXzBOR092enEyUGhJT01CYVNwWnAyQnJLbjd3bElVSjV6QjNGQXRwQ3dXdE1lNmRaZmlnLUHSAb4BQVVfeXFMTjhpLUQyM1hDaWVOb0hTN3RUYWFmeHMxQk80Z1gtSUk2eDNHa01aNGJwTVJ2S3pnNzJZVEJsU3NjS3FFWUxnZmM4VVhESlF0Y21XZDlaZXM5UW5IRi02SmY4UFRHM3h0RldKUTV2T296aHl3OEFxUkl5RTRNU0lCaGpDT2VLeXItbGhwb29DS2dibFlUbG9qcG5XMVdOU2hqVU9fRU5BcllFclpQdlZBZnlRQ1ZNOW9kcXVhM01rQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. CRCC Subsidiary Wins Contract for 1,350-km Railway Connecting the Central African Republic to Cameroon’s Kribi Port
+19. CRCC Subsidiary Wins Contract for 1,350-km Railway Connecting the Central African Republic to Cameroon’s Kribi Port
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: Business in Cameroon
    - 원문: https://news.google.com/rss/articles/CBMihAJBVV95cUxQOG5RVXVRZDlkOGpsSzlocHpzUXNEeTdiY2hablZEZm5teEQtUHIwM09QOFJ1T1JYRnBpQjAyTEF2SE9rSlUzNk1YNkJtU0dxU3FFcjBxVWdjVnVDb0lHR3BYXzh5Z3pGeUdXNnU1U2w0VTdSU3JnOVNUMU5UQWk3cy1SbEYteHRRQmh0eHNNM0JWbmVkQ2s5REkxZm1TV3RoVTFIcGpweTVjSWpvbzhuemRIYTY1NFk0VmVralFYUGtyalYwQ19IRDY4Tmd5Ql92YmJ1MzhYRmdXUEtld1FaaUdySEtSRnJnOV8yZTh3VDJwdHEwZC1YZFFZWHhOcFBDLTgwNQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. Sensys Gatso wins contract worth SEK 27m in New York state
+   - 분야: 산업·투자 / 게재일: 2026-12-03 / 매체: www.marketscreener.com
+   - 원문: https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHpVSVMyaFA1OVo3VTF2dU9QYzFMWWsyQ25SeFg5UUVMY1NBNlk5b29WbmhTUWVZbjNNZVhtZGRtdV9UbnZDUHRTN1Q5cDgxQzBWWUVMM3IwVnNmSlNOVmdrVm1KSGU5Mk1DdVIwaVMzN2dJWENhRFU3TDJjWEwwcG0zcjdYWVRSOGJ1ZURIeE9KdVd0c3hId0lDQUF5YjEyNUJyZzJDZWtoZnVDV1JsUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -106,45 +106,45 @@
    - 분야: 신호·관제 / 게재일: 2026-12-03 / 매체: 미디어원
    - 원문: https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2xScDdCZW13NXNkQXcxZk1nZFRXTFVjclV3cV91Ry1oV0lYaWZtLWIyS1ZkWlFOWTlZYXlVV2NQZ3BxamZHZFIzaFhVNmxKak1NaVFENG5GRGlfdlBlUUlkdlJ0V0lLTGZJWUJlcVZfV0E1NFFNWXFxV0hFVXNBUmdaUFFNVEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-2. 인천공항공사, 화물견인차량 자율주행기술 실증 업무협약
-   - 분야: 자율주행 / 게재일: 2026-12-01 / 매체: 기호일보
-   - 원문: https://news.google.com/rss/articles/CBMib0FVX3lxTE1LNGlnNFp1UDdrT2RKY3ROUm1DY002NjF1SkRZbl9nYnBRdGM3UlpsbEtJNFBSUXVFaEdnTGJ0NUxkSUpRWUZnSkVUMnROYTMwZ3AxcF9OaUpaYnpfY0dVMWR6a29DQkkwd0EtYVNESQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-3. [지자체] 전국 최초 '수소트랙터' 실증, 물류 현장서 1년 11만㎞…'탈탄소 도로' 열다
+2. [지자체] 전국 최초 '수소트랙터' 실증, 물류 현장서 1년 11만㎞…'탈탄소 도로' 열다
    - 분야: 대중교통·물류 / 게재일: 2026-12-06 / 매체: ITS Korea
    - 원문: https://www.localnewsroom.co.kr/news/articleView.html?idxno=9350
 
-4. [스타트업 안테나] SBVA, 노타 재투자…서울로보틱스 인천공항 자율주행 추진, 세미파이브 280억원 수주
+3. [스타트업 안테나] SBVA, 노타 재투자…서울로보틱스 인천공항 자율주행 추진, 세미파이브 280억원 수주
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMirwJBVV95cUxOZXplM2NZT1JGaGpZSzJCWFFIUkVnNnUwdUxBSkJSRTRtMkNudXhveVVNUzdmbkpJc05MTkdGOGtwbXZqd1J4MFVURFRpTVd6TndyUnJkWnowZF9ucTRUdTlrdVR3TkZPVENXMXVaaWdVZ3lUb2c2eGwyWHY1NWhORGNoWUl2SXlOaEtkQjdaYUQ4a1FpV3ljMGJtYlRtVU9yd0Nqdi0ta1hrSFdXNDAtdTdiUFY3ZDA4RXBxU0ZhZWVXNWNYdkIwVkF5dVMxUXZOTnNBdzBISFBoNlYyNmlMTTdXUnBEaGNTbmw5UTVrcnZ2RVMyNkdXOEtoSDZMaUhZM3lLSnVVQTYzenk3WGZ2QUtCamFOQVIwTmVwbkZCZzJqcDg3bjhIS0s2SFBpOFU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-5. 현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나
+4. 현대차도 막힌 실증 문턱···라이드플럭스, 자율주행 주도권 잡나
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 시사저널e
    - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTFB5NDhCQUtyRzNCODNhREIyU2l3bUJGYmIyblJSVXVTRG5WaFhhQlppQkI4bzAxTTM0cUdPSXVMc1NfZTFFVHhndllJbkRvUUxweHRSYm1qVlZLbUFRUVI4dGJLTlVfbnpkcEFVTHFLVUVVZ9IBdkFVX3lxTE5qdXZnZnNMMVVNczNRT25LSlR4LVJKYVY0TVlGaGVsdWxweHNTcUdDOWpIbS15Q0FsR0RnS1JVVjZ5V01JXzd2eTUxNl9odlJ6LU9GMkg1X2l5UzV0R2IxeWtrcUkxZ3VxY0JNWmpNZFItQWdpaUE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. 대동, 과수농업 자율주행로봇·드론 현장 실증
+5. 대동, 과수농업 자율주행로봇·드론 현장 실증
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 지디넷코리아
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vRDRBUDRubkFDUDJXSnUtRG1aSjRDVW43TktjcVpNR2ViMFphbXBRdG45aGplcF9ISi03NGF6eWRITmdNTy1UM2dQVnRnSjc3cHZ2a01B?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. [회원사/동향] 라이드플럭스, 331억 원 과제 안고 광주서 현대차와 자율주행 경쟁
+6. [회원사/동향] 라이드플럭스, 331억 원 과제 안고 광주서 현대차와 자율주행 경쟁
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: ITS Korea
    - 원문: https://www.startuptoday.kr/news/articleView.html?idxno=53636
 
-8. [지자체] 판교 '미래의 길'…경기 자율주행 시대 앞당긴다
+7. [지자체] 판교 '미래의 길'…경기 자율주행 시대 앞당긴다
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: ITS Korea
    - 원문: https://www.incheonilbo.com/news/articleView.html?idxno=1338789
 
-9. [회원사/동향] 딥엑스, 수출 1년 만에 6배 성장…국내 NPU 전문기업 최초 ‘200만불 수출의 탑’
+8. [회원사/동향] 딥엑스, 수출 1년 만에 6배 성장…국내 NPU 전문기업 최초 ‘200만불 수출의 탑’
    - 분야: 기타 / 게재일: 2026-12-05 / 매체: ITS Korea
    - 원문: https://www.newstap.co.kr/news/articleView.html?idxno=339074
 
-10. 한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다
+9. 한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴스1
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CQkltbEdCRXc1TU5lVXVNNWNDWUo1bDd6bzFHNEt1NzZZTERCTXVKS1o5a2JyMnIxdjV0VUFkV21GaXJLYXRPTzhXUXhxT1JQNy0zdVM1Wm8wdkk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
+10. 웨이모, 자율주행 두뇌에 AMD 칩 탑재…로보택시 2만대 확대 속도
    - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 디지털투데이
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE15OHN1TEpBeDJrZEptcU5YOEJKQU10d1NTZTJDSXZWdEp5TUY0SEUxZnplUmo3c0pPLVRxVTQ4MUpuSVFfeS1vY2hYSUsyOHZNVjVsTkZiY1o1cXVMSGRHbHIyZ0ZNaE55NEhYVHI0QnRDUWs?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+11. AMD(AMD.O), 웨이모 자율주행차에 프로세서 공급…차량용 반도체 확대
+   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 메디컬투데이
+   - 원문: https://news.google.com/rss/articles/CBMibEFVX3lxTE4yaFBqNndWaWhtaGI3bDFTeUh1V2JldEtuWkhlZ3lDeUVIRjNNeTJ6bXpzNll0TGxKV3JjbUVydlk0WDJvTXpmY3FiTUE5S3ktajdNaGk4U1JCV0hSTXlNa1lXVG9ZQi1vTUo1bQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 12. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 글로벌이코노믹
@@ -154,33 +154,33 @@
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 와우테일
    - 원문: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tcnlsa2RULWQ0cmhiY005UzhQOGtFelRBVExpendHb2J4WmlIUWdMU1BXbTdQVmxiXzJQWHBtY2M0clFRQ1QtQnVYOC1TXzA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 경총, 정부에 규제 개선 169건 건의…"자율주행 화물 운송 신속 승인제 도입"
+14. 한국자동차연구원, 건국대와 미래車 기술 공동 개발… 자율주행·로봇 협력
+   - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: Chosunbiz
+   - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnI4TmJlWl9FaEwyUEt3R2VORE41a3I0ZHJMMzJ4Y2xyY3VNM1YzQklZS0ZvOG50TlptbzluRFR1LVI2d0MtaUtVUDB1MWdnSVJUcFVJMkZ3ODdHbklkTTl1SlRnY213S0ZqLWZNTE9pV1c5WFRCTnI2RlZGUXY4b2N2OHg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+15. 경총, 정부에 규제 개선 169건 건의…"자율주행 화물 운송 신속 승인제 도입"
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MQXBZajJldEQydkZaME50ZUFsWl8zTkFLQ21YZ0RFWlk3TEVrdGVnNUMwanVvaVA4dWNYT0xKR0Q4VElhVENNNVNFRDBTQV9kbHpCWFMtaEdsVUJsRUVuZdIBeEFVX3lxTE9vc0kzeWJxdndZRXJiaWpZajBpMkVhTHJKdUlaTnpueGpnbFdsZGc0d2pwazhJc0pQa1QycVQ4b2M1b3JKQ1VieGdwdWlva1pEeThxTXBWSlRpMmljSjI3Z05XRWsyc2h5Y0dnajJEaHJDMzhNNHBoTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. [지자체] 울산시, 1803곳 우선신호…보행자의 초록불은 충분할까
+16. [지자체] 울산시, 1803곳 우선신호…보행자의 초록불은 충분할까
    - 분야: 신호·관제 / 게재일: 2026-12-08 / 매체: ITS Korea
    - 원문: https://www.usjournal.kr/news/newsview.php?ncode=1065620741130078
 
-16. [분석] 美와 13.6개월 자율주행 격차…'전기차 대책'으로 좁혀질까
+17. 레벨 4 자율주행차 도입 대비, 사고 유형별 보험 보상 체계 정비 필요
+   - 분야: 자율주행 / 게재일: 2026-12-02 / 매체: 서남투데이
+   - 원문: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3BGSi1GbFlyc2EwVzJvV19ZUzBFbkp3Q19UTmtwdHZnTGtlMUVMbUFnaGw3a01hWDIzTGFvajBfWC1qSnJIU3VlZXFjWVV4YXRDQjVPQjZ0QjVJZ3ZwQThPWTN0cWJUMDVyUDRmdlBrN1VYMklWdVI0X1YyVDU5X2FpWlZMTV9kZVJV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. [분석] 美와 13.6개월 자율주행 격차…'전기차 대책'으로 좁혀질까
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9uOVNhZDRWNHd1Q0pkcGhNRlZ2dTFPTW1ORjFwVzluTmVVYno2eEsyRktwUjkzcHlXS2dmXzhXOUhjaWtld1U3ZTNRWmhHc05rakZoV3ZWcUp0U2E3a3g1YV9oVENTWjhFb1AwS2pB?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 울산시, 현대차에 자율주행 등 4대 분야 공동 협력 제안
+19. 울산시, 현대차에 자율주행 등 4대 분야 공동 협력 제안
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5acmFoZzFyNzFGRnFWaHpTUm5FWHhSMkFEQ0RhdWVDMHF6dVJXdWE0NngwdklQU21Zd0xlUi02SDE4OEYzYkJORmstUGRMUUlPSHU4cjljOG00MkduM0M3NdIBeEFVX3lxTE5fTE5ZZGJMNTdPRjROQVk4R0Z1c1I0S0VJSHFST0VtS3FNazkwX3B0cmo3cnR0QkxTOTdWUWpocHRNUktxb1lMN0xCSG1NS0VZVkxLdEd6ZWRBNjJ6MVBJQ0UwRTAxZVVfdXcxbGRXeVN5ZU5scngwOQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. [현장] 정의선 현대차그룹 회장 "자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것"
+20. [현장] 정의선 현대차그룹 회장 "자율주행, 테슬라·중국車보다 늦은 건 사실…2년 후면 될 것"
    - 분야: 자율주행 / 게재일: 2026-12-03 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFTnRoZVNyTjJxX3EyT3V6eDJjUDlxYzlwMFNHQlJNTTR3bV9ab0REcE16enhUdEM3YjB2UEt3aFRFRnI5SzJuZzhZY2xkTG9CZGdhb3VGelU3VHVTdENxRNIBeEFVX3lxTFBmcTM3YkxnVEZDU25WblpLWnZzUzhLQ3l3UzVqT3NPa2ZJN2ItbU5QVFBTajZfaEFaYm5PQ0Z0SWJqNEEwVklhZmtzYmdmdFJ1RHM2N2hQWlNhcV80eHg4anl5ZTlHd2prcUxWY25PY3QyZmgxd0hhag?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. [시리즈 199] 용인시 지능형교통체계 확충에 11억 원대 투입…유지관리 12억 원대 긴급 재공고, 예산과 운영성과는?
-   - 분야: 기타 / 게재일: 2026-12-04 / 매체: 경기남부저널
-   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yXzBlekxyOE9SUG1KOU9UMHhaNU5oamdHS2NpU3BQR1BsQmpNRGdtV2NycW42a1dVaDdDbHdaMW9rMWpjdW5Cd241cUNMeWEzMHMzUl9RajN6Q1RrOTVHRnh1aUJuSmxi0gFrQVVfeXFMUFZDUy1zSm9nM0lNTHhxckVVdFJwbE1DSTVmVkZuRU9VSWl4cFFiOWZCQkVNM1RzYldQaU5ia0lHb1M4TWhqeU10SzFTbEFONWJLdjBMekJfMHdMMzRBYUxGYTNtNEstSVJBSmM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. PlusAI, 일본 T2와 레벨 4 자율주행 트럭 개발 협력
-   - 분야: 자율주행 / 게재일: 2026-12-04 / 매체: https://www.autoelectronics.co.kr/
-   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTFBrRUVBZjZXRGQxeXM5dG9uREVzYXNzbWkyUUQ4U04zYlZZeEV0VFZDeVFvajU5QXdESkNHWEtvb1MzbE5abUpJN205eXJJOG5NUGdnSE5XSWxzdl9VQ3MtdWRRZ0ZSNG5aUzNObkFvRHczMWRQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 

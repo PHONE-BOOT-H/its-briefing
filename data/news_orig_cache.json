@@ -5255,7 +5255,7 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.kbsm.net/news/view.php?idx=544526",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24702": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -5273,37 +5273,43 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://naacc.go.kr/WEB/contents/N3050100000.do?schM=view&page=1&viewCount=10&id=79983&schBdcode=&schGroupCode=",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24705": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092701",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24706": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172506/view?mno=&pageIndex=1",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24707": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131514",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24708": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/viewer/skin/doc.html?fn=0450482129f98b35b59a70d71c3d47ed&rs=/viewer/result/20261205",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24709": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131517",
-  "tries": 2
+  "tries": 3
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24723": {
+  "body": "- 실제 서비스 개시를 위한 ‘Neo K-UAM 그랜드챌린지’ 공식 출범 □ 국토교통부(장관 홍지선)는 2028년 도심항공교통(UAM) 초기 서비스 개시를 목표로 운영체계를 마련하고, 지방정부와 기업이 함께 참여하는 실증사업과 상용화 지원사업을 본격 추진한다. ㅇ이를 위해 12월 8일 서울 강서구 코엑스마곡에서 제10차 UAM Team Korea(UTK) 본협의체를 개최하고, UAM 초기 시범운용모델과 Neo K-UAM 그랜드챌린지(Neo GC) 추진계획 등을 심의한다. □ 이번에 마련한 ‘UAM 초기 시범운용모델 운영기준’은 초기 서비스 운영체계의 종합설계도로, 서비스 유형과 운항조건, 종사자 자격, 교통관리, 기반시설 등 실제 서비스 도입에 필요한 구체적인 운영기준을 담고 있다. ㅇ 공공서비스·지역연계·공항연계·관광 등 초기 서비스 유형과 조종사 탑승 및 주간 시계비행을 기본으로 하는 운항조건, 지정된 회랑과 버티포트 이용, 기존 항공교통관제체계와의 연계 방안 등을 담고 있다. ㅇ 국토교통부는 시범운용모델을 토대로 관련 제도를 정비하고, 시범운용구역 지정, 인프라 구축, 기체 도입 및 전문 인력 양성 등 상용화에 필요한 사업을 체계적으로 추진할 계획이다. □ 이와 함께, 기존 기술검증 중심의 실증 체계를 실제 서비스 개시로 이어질 수 있도록 개편한 ‘Neo K-UAM 그랜드챌린지(Neo GC)’를 공식 출범한다. ㅇ 지방정부는 지역 수요에 맞는 서비스와 사업대상지를 검토하고, 기업은 기체 운항과 시설 운영에 필요한 인력과 기술 등을 확보하여 컨소시엄을 구성하고 실제 사업 예정지에서 서비스 운영 가능성을 검증한다. ㅇ 이를 위해 이날 관계기관*과 함께 Neo GC 출범식을 열고 공동비전을 선포**한다. 아울러, 지방정부와 기업이 사업 구상과 보유 역량을 공유하고 협력할 기관·기업을 ",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092707",
+  "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24729": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -5331,9 +5337,9 @@
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24733": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
-  "date": null,
+  "date": "2026-12-07",
   "link": "https://www.etnews.com/20261207000427",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24734": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -8399,7 +8405,7 @@
   "body": "AI 화물 매칭부터 해저 고속철도 터널, 신에너지 운송 장비까지 중국 교통운수 분야의 기술 혁신이 산업 구조와 지역 발전 지형을 바꾸고 있다. 화물차 기사 천(陳) 씨가 휴대전화로 푸유(福佑)트럭 플랫폼 앱에 접속해 화물 매칭을 요청하자 화물운송 인공지능(AI) 에이전트가 곧바로 노선·화물 유형·적재 중량·운송 기한을 대조하기 시작했다...중략... AI 화물 매칭부터 해저 고속철도 터널, 신에너지 운송 장비까지 중국 교통운수 분야의 기술 혁신이 산업 구조와 지역 발전 지형을 바꾸고 있다. 화물차 기사 천(陳) 씨가 휴대전화로 푸유(福佑)트럭 플랫폼 앱에 접속해 화물 매칭을 요청하자 화물운송 인공지능(AI) 에이전트가 곧바로 노선·화물 유형·적재 중량·운송 기한을 대조하기 시작했다...중략... Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://kr.news.cn/20261207/723f54ee27ff4fa1acc7357f0821e61e/c.html",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24727": {
   "body": "Tesla has once again expanded its Robotaxi service area in Miami , more than doubling its coverage and giving riders the ability to travel across Biscayne Bay to Miami Beach. In a post on X on Monday, Tesla’s official Robotaxi account shared a map comparing the old and new boundaries of its service area...중략... 테슬라는 마이애미에서 로보택시 서비스 지역을 다시 한번 확장하여 서비스 범위를 두 배 이상 늘렸으며, 이용객들은 비스케인 만을 건너 마이애미 비치까지 이동할 수 있게 되었습니다. 테슬라의 공식 로보택시 계정은 월요일 X에 게시한 글 에서 기존 서비스 지역 경계와 새로운 서비스 지역 경계를 비교하는 지도를 공유했습니다. Tesla has once again expanded its Robotaxi service area in Miami , more than doubling its coverage and giving riders the ability to travel across Biscayne Bay to Miami Beach. In a post on X on Monday, Tesla’s official Robotaxi account shared a map comparing the old and new boundaries of its service area...중략... 테슬라는 마이애미에서 로보택시 서비스 지역을 다시 한번 확장하여 서비스 범위를 두 배 이상 늘렸으며, 이용객들은 비스케인 만을 건너 마이애미 비치까지 이동할 수 있게 되었",
@@ -8423,18 +8429,18 @@
   "body": "케냐항만청(KPA)은 몸바사항의 화물 처리 지연과 화물자동차 진출입 혼잡을 개선하기 위해 스마트 게이트 시스템을 구축하고 있다. 화물차, 컨테이너 및 운전자 관련 정보를 전산시스템과 연계하여 확인 절차를 자동화하고, 화물 통관 및 관세 납부 관련 업무도 통합할 계획이다. 이를 통해 현재 평균 8시간 수준인 화물차의 항만 반출 소요시간을 30분 미만으로 단축하는 것을 목표로 한다. 사업은 총 3단계로 추진되며, 1단계에서는 4개 게이트를 대상으로 시스템을 구축한다. 향후 나이로비, 나이바샤 및 라무 등 다른 항만과 내륙 컨테이너 시설로 확대하는 방안도 제시됐다. Kenya News Agency 아프리카 항만 및 물류시설의 디지털 전환은 차량인식, 화물차 교통관리, 전자결제 및 통합관제 분야의 사업 기회로 이어질 수 있다. 특히 국내 ITS 기업의 아프리카 스마트물류 및 국제개발협력 사업 발굴에 참고할 만하다. 케냐항만청(KPA)은 몸바사항의 화물 처리 지연과 화물자동차 진출입 혼잡을 개선하기 위해 스마트 게이트 시스템을 구축하고 있다. 화물차, 컨테이너 및 운전자 관련 정보를 전산시스템과 연계하여 확인 절차를 자동화하고, 화물 통관 및 관세 납부 관련 업무도 통합할 계획이다. 이를 통해 현재 평균 8시간 수준인 화물차의 항만 반출 소요시간을 30분 미만으로 단축하는 것을 목표로 한다. 사업은 총 3단계로 추진되며, 1단계에서는 4개 게이트를 대상으로 시스템을 구축한다. 향후 나이로비, 나이바샤 및 라무 등 다른 항만과 내륙 컨테이너 시설로 확대하는 방안도 제시됐다. Kenya News Agency 아프리카 항만 및 물류시설의 디지털 전환은 차량인식, 화물차 교통관리, 전자결제 및 통합관제 분야의 사업 기회로 이어질 수 있다. 특히 국내 ITS 기업의 아프리카 스마트물류 및 국제개발협력 ",
   "date": null,
   "link": "https://www.kenyanews.go.ke/kpas-sh350-million-smart-gate-to-cut-cargo-delays/?utm_source=chatgpt.com",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24744": {
   "body": "중국 교통운수부, 인력자원사회보장부 등은 저장성 닝보에서 커넥티드 자율주행차 시험 전문인력의 직무능력을 평가하는 국가 단위 기능경진대회를 개최했다. 환경인지, 주행판단, 차량제어, 시스템 통합 및 시뮬레이션 기반 자율주행 성능검증 등을 주요 평가 대상으로 설정했다. 산업체 재직자와 학생을 구분해 평가하며, 이론평가 20%, 실무평가 80%의 비중을 적용한다. 실무평가는 커넥티드 자율주행차 설치·시험과 지능형주행시스템 시험으로 구성하고, 시스템 통합 및 고장진단, 비상상황 대응 능력을 종합적으로 검증한다. 중국 교통운수부, 인력자원사회보장부 등은 저장성 닝보에서 커넥티드 자율주행차 시험 전문인력의 직무능력을 평가하는 국가 단위 기능경진대회를 개최했다. 환경인지, 주행판단, 차량제어, 시스템 통합 및 시뮬레이션 기반 자율주행 성능검증 등을 주요 평가 대상으로 설정했다. 산업체 재직자와 학생을 구분해 평가하며, 이론평가 20%, 실무평가 80%의 비중을 적용한다. 실무평가는 커넥티드 자율주행차 설치·시험과 지능형주행시스템 시험으로 구성하고, 시스템 통합 및 고장진단, 비상상황 대응 능력을 종합적으로 검증한다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202612/t20261207_4229394.html?utm_source=chatgpt.com",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24745": {
   "body": "The U.S. Transportation Department has selected five finalists in the “DOT Bots Challenge” —a first-of-its-kind competition inviting Americans to submit ideas on how robotics can transform our transportation networks. The Trump Administration is empowering Americans to develop bold, transformative solutions to modernize our nation’s infrastructure, enhance safety, and cut costs for families...중략... [트럼프 행정부의 교통부가 100만 달러 규모의 첫 번째 \"DOT 봇 챌린지\" 최종 후보를 발표했습니다.] 미국 교통부는 로봇 기술을 활용해 교통망을 혁신할 아이디어를 공모하는 최초의 ‘DOT 봇 챌린지’ 최종 후보 5팀을 선정했습니다. 트럼프 행정부는 미국 국민들이 국가 기반 시설을 현대화하고, 안전을 강화하며, 가계 부담을 줄일 수 있는 혁신적인 솔루션을 개발하도록 장려하고 있습니다. The U.S. Transportation Department has selected five finalists in the “DOT Bots Challenge” —a first-of-its-kind competition inviting Americans to submit ideas on how robotics can transform our transportation networks. The Trump Administration is empowering Americans to develop b",
   "date": null,
   "link": "https://www.transportation.gov/briefing-room/trumps-transportation-department-announces-finalists-1-million-inaugural-dot-bots",
-  "tries": 1
+  "tries": 2
  }
 }
