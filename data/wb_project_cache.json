@@ -244,6 +244,13 @@
   "impagency": "Ministry of Infrastructure and Accessibility, Burkina Faso,Ministry of Public Works and Infrastructure, Togo,Ministry of Transport and Equipment, Niger",
   "total": 470000000.0
  },
+ "P168633": {
+  "borrower": "India",
+  "closing": "2027-06-30",
+  "funder": "IBRD (세계은행)",
+  "impagency": "Local Self Government Department, Government of Kerala",
+  "total": 300000000.0
+ },
  "P168862": {
   "borrower": "Bosnia and Herzegovina Ministry of Finance,Republic of Serbia Ministry of Finance",
   "closing": "2027-11-30",
@@ -867,6 +874,13 @@
   "impagency": "Ministry of Finance,Ministry of Infrastructures, Territorial Planning, and Housing (MIOTH),Special Projects management Unit (Unidade de Gestão de Projetos Especiais, UGPE) ",
   "total": 35000000.0
  },
+ "P178683": {
+  "borrower": "Republic of Sierra Leone",
+  "closing": "2029-12-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Transport and Aviation ",
+  "total": 41000000.0
+ },
  "P178701": {
   "borrower": "Republic of Madagascar",
   "closing": "2028-03-31",
@@ -1106,6 +1120,13 @@
   "total": null
  },
  "P182034": {
+  "borrower": null,
+  "closing": null,
+  "funder": null,
+  "impagency": null,
+  "total": null
+ },
+ "P182041": {
   "borrower": null,
   "closing": null,
   "funder": null,
