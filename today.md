@@ -84,17 +84,17 @@
    - 분야: 대중교통·물류 / 게재일: 2026-12-07 / 매체: ITS Korea
    - 원문: https://ertico.com/partner-in-the-spotlight-european-parking-association-rethinking-parking-for-the-future-of-urban
 
-18. How does the smart traffic control in Mexico work?
-   - 분야: 신호·관제 / 게재일: 2026-12-06 / 매체: Modern Ghana
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KNUxKSml2U0xsOUJ2cDFWaHhPd284b3VEOTZNZ3VxdGEwX3hPeW5PZXpXNUt6NXJxZEVlSDBLYUoyQTlfMmpWYXJRMVR0d244V0Rxa1VGdE43bjNpMDA0X9IBXEFVX3lxTE1rTFFuV0pfR3ZkR0FaRDk2dGplME9VV3lhZjNXOVFEM3UzczlQQ2RzWnBvUUlCaGxNOVZWNFA2MkFpekdwVDdHblg2bXBNdEJsSmxmcDRYWlZyNmxK?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. ACCIONA awarded contract for Toronto’s Ontario Line subway for C$3.00 billion
+18. ACCIONA awarded contract for Toronto’s Ontario Line subway for C$3.00 billion
    - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: WebWire
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxY0NFbWF6V2M1REhIU3Y2aWRtZGpJYmIzU1BSekZ5UzBBV1NNYklvUE96ZmxyZjE2VTA2THBvN1BSN0dGc2tlR3ZfT0dxX2xfbjFQX3RZUGlvWFRUaTNVSA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Railcare awarded contract to overhaul Traxx locomotives for Real Rail Sweden
-   - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: https://megaproject.com/
-   - 원문: https://news.google.com/rss/articles/CBMiswFBVV95cUxOekJqQXE3NEZuRnAwMC16ZDI2ZE4yMzJzaDF6Q1JaRUdqWlVKbk9qOTlBN2tjLXF6SmdpNmtsZFFOSFFneEJ6YzVOcnFyYmJhb2Z5c0RINVVESWJ6RTFJUDY4SE4wcGpORE9hQWNlVTF5UWtmRHFqcVpPZW5zbmtHdXBQenhaUERmNzZMVGhJTHpobFZsellja2hNVnkzRHAtSDRXX2dMYWoxMkR5UzRYaG5VMA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+19. L&T Wins Contract For Phase II Expansion Of Terminal 2 At Bengaluru Airport
+   - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: Swarajya
+   - 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxQODB0RF9CU1pGU1FmMy1OcHpvSjkxeTItaEMxNVZqbTdiSV9JUERGUHZFbmVuZUh4bVFmUk5OZEVPelRuVUFReFpDVWZRNUs0MldSREJ3M0F4UnROUTQ0TlUySDJsbmFrVEpBdkNEdXRuUEI0QTFKa3NaXzBOR092enEyUGhJT01CYVNwWnAyQnJLbjd3bElVSjV6QjNGQXRwQ3dXdE1lNmRaZmlnLUHSAb4BQVVfeXFMTjhpLUQyM1hDaWVOb0hTN3RUYWFmeHMxQk80Z1gtSUk2eDNHa01aNGJwTVJ2S3pnNzJZVEJsU3NjS3FFWUxnZmM4VVhESlF0Y21XZDlaZXM5UW5IRi02SmY4UFRHM3h0RldKUTV2T296aHl3OEFxUkl5RTRNU0lCaGpDT2VLeXItbGhwb29DS2dibFlUbG9qcG5XMVdOU2hqVU9fRU5BcllFclpQdlZBZnlRQ1ZNOW9kcXVhM01rQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. CRCC Subsidiary Wins Contract for 1,350-km Railway Connecting the Central African Republic to Cameroon’s Kribi Port
+   - 분야: 산업·투자 / 게재일: 2026-12-02 / 매체: Business in Cameroon
+   - 원문: https://news.google.com/rss/articles/CBMihAJBVV95cUxQOG5RVXVRZDlkOGpsSzlocHpzUXNEeTdiY2hablZEZm5teEQtUHIwM09QOFJ1T1JYRnBpQjAyTEF2SE9rSlUzNk1YNkJtU0dxU3FFcjBxVWdjVnVDb0lHR3BYXzh5Z3pGeUdXNnU1U2w0VTdSU3JnOVNUMU5UQWk3cy1SbEYteHRRQmh0eHNNM0JWbmVkQ2s5REkxZm1TV3RoVTFIcGpweTVjSWpvbzhuemRIYTY1NFk0VmVralFYUGtyalYwQ19IRDY4Tmd5Ql92YmJ1MzhYRmdXUEtld1FaaUdySEtSRnJnOV8yZTh3VDJwdHEwZC1YZFFZWHhOcFBDLTgwNQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -136,7 +136,7 @@
 
 9. [국토부/보도자료] 무인 자율주행 상용화 골든타임…정부·업계 머리 맞대
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: ITS Korea
-   - 원문: https://itskorea.kr/boardDetail.do?type=8&idx=24747
+   - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092713
 
 10. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 글로벌이코노믹
