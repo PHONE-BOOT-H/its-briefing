@@ -2058,10 +2058,11 @@
   "score_hits": [
    "traffic management"
   ],
-  "already_posted": false,
+  "already_posted": true,
   "collector": "news",
   "first_seen": "2026-12-04",
-  "notes": null
+  "notes": null,
+  "posted_how": "media"
  },
  {
   "schema_version": 3,
@@ -3026,10 +3027,11 @@
    "contract",
    "toll"
   ],
-  "already_posted": false,
+  "already_posted": true,
   "collector": "news",
   "first_seen": "2026-12-04",
-  "notes": null
+  "notes": null,
+  "posted_how": "media"
  },
  {
   "schema_version": 3,

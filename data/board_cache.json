@@ -1099,5 +1099,83 @@
    "securos",
    "soffit"
   ]
+ },
+ "m16268": {
+  "date": "2026-12-10",
+  "links": [
+   "https://cdnx.premiumread.com/?url=https://www.malaymail.com/malaymail/uploads/images/2026/10/20/369359.jpg&w=1000&q=100&f=jpg&t=7",
+   "https://www.malaymail.com/news/malaysia/2026/10/20/malaysia-targets-smart-highway-technology-on-half-of-expressways-in-the-country-says-works-minister/239805"
+  ],
+  "title": "[말레이시아] 고속도로 절반에 스마트하이웨이 도입 목표…관제센터·무정차 톨링 추진",
+  "tokens": [
+   "nitmc"
+  ]
+ },
+ "m16269": {
+  "date": "2026-12-10",
+  "links": [
+   "https://ddnews.gov.in/en/cabinet-approves-rs-1789-crore-intelligent-traffic-management-system-for-delhi/"
+  ],
+  "title": "[인도] 중앙정부, 약 178.95억 루피 규모 델리 지능형 교통관리시스템 구축 승인",
+  "tokens": []
+ },
+ "m16270": {
+  "date": "2026-12-10",
+  "links": [
+   "https://hirunews.lk/en/504871/government-cancels-rs-41-billion-expressway-toll-contract-plans-cheaper-system-for-2027"
+  ],
+  "title": "[스리랑카] 고속도로 통행료 징수 입찰 취소…2027년 무정차 전자징수 도입 추진",
+  "tokens": []
+ },
+ "m16271": {
+  "date": "2026-12-10",
+  "links": [
+   "https://www.vietnam.vn/en/tu-1-2-2027-ap-dung-quy-dinh-moi-ve-thu-quan-ly-su-dung-phi-duong-bo-cao-toc"
+  ],
+  "title": "[베트남] 2027년 2월부터 국영 고속도로 통행료 징수 요건 개정…결제 데이터센터 연계 의무화",
+  "tokens": []
+ },
+ "m16272": {
+  "date": "2026-12-10",
+  "links": [
+   "https://www.itsinternational.com/usdot-offers-grants-to-cut-congestion-and-share-data/"
+  ],
+  "title": "[미국] 교통부, 혼잡 완화·주 간 도로데이터 공유에 총 1억2천만 달러 지원 추진",
+  "tokens": []
+ },
+ "m16273": {
+  "date": "2026-12-10",
+  "links": [
+   "https://novicul.com/en/articles/mlit-next-gen-joint-research-launch-en/"
+  ],
+  "title": "[일본] 국토교통성, 13개 기업·기관과 차세대 ITS 서비스 공동연구 착수",
+  "tokens": []
+ },
+ "m16274": {
+  "date": "2026-12-10",
+  "links": [
+   "https://kpl.gov.la/En/detail.aspx?id=111786"
+  ],
+  "title": "[라오스] 비엔티안 중앙 교통관제센터 완공…단속·차량정보 통합 추진",
+  "tokens": []
+ },
+ "m16275": {
+  "date": "2026-12-10",
+  "links": [
+   "https://www.gmanetwork.com/news/topstories/nation/1011785/barrierless-tollway-system-test-to-begin-dec-11-at-selected-toll-plazas/story/"
+  ],
+  "title": "[필리핀] 12월 11일부터 일부 고속도로 요금소 무정차 통행료 시범운영 추진",
+  "tokens": [
+   "cavitex",
+   "tplex"
+  ]
+ },
+ "m16276": {
+  "date": "2026-12-10",
+  "links": [
+   "https://ttf.uk.net/2026/11/17/updated-roadside-technology-guidance-launched-at-ttf-autumn-update/"
+  ],
+  "title": "[영국] TTF, 도로변 ITS 설비 운영·유지관리 지침 전면 개정",
+  "tokens": []
  }
 }
