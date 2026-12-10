@@ -30,7 +30,7 @@
 
 4. [일본] 무사시노시, 일반승객 탑승 자율주행버스 실증…HD맵·맵리스 방식 비교
    - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: ITS Korea
-   - 원문: https://itskorea.kr/boardDetail.do?type=9&idx=24797
+   - 원문: https://www.city.musashino.lg.jp/shiseijoho/koho/pressrelease/r8/202612/1055411.html
 
 5. [유럽] Asecap Days 2027: Europe’s toll industry heads to Lisbon
    - 분야: 요금·통행료 / 게재일: 2026-12-09 / 매체: ITS Korea
@@ -92,9 +92,9 @@
    - 분야: 기술·표준 / 게재일: 2026-12-03 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/infrastructure/street-lighting-interoperability-proven-to-be-enhanced-in-talq-plugfest-tests.html
 
-20. Karsan wins contract to provide 35 18-meter electric trolleybuses to Bologna
-   - 분야: 산업·투자 / 게재일: 2026-12-04 / 매체: Charged EVs
-   - 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3U0XzFiMzRoTlRfTmdmb1BFNXlJQmdDVGJ2LWhPYjU0cUF6ai03OWZlY2xnR2FxQUJCbmw5UURKWXpfdDdyd29rRFBfTjl4S09hQUFWX3ZaM3VRRVF2V2s0bEtwb2toTkVVRmFlaE52TmdNaWJfa2VwYXNNdW45dUlLN1ZhUDVQWXBDeE13WGlNbnE4WlBDcFoxX0dOVFlvaVcxdFJYOXYwcGJ3QWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+20. Prayagraj police deploy drones for real-time traffic monitoring
+   - 분야: 신호·관제 / 게재일: 2026-12-06 / 매체: The Times of India
+   - 원문: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVREeS1aTVc5SVlMMTNPVTZTZkdpQnRtMzhIRzdsTmpDUC1CU1VJQ3J3SFl6U21md2NxOHJ4cXh3NTBvQTRxU3ExSldqSDlhTmhvSjAwZm5pTjhQcHpZQ2tpRGVFNWRsZHNmQnJaR3MyeEpuZHFYVjdZMDJ5dE5aNXpSUk9JOTk5TGR5a2N2UWtHRjJOSU1FMWltam1FcXl2TnMzRmdWcjBuOWxkM0FGeG1MV1U1M0N4QnFrT2FNSU05UmVac0tyUk5CLWxLd1VoajBDaE1nWdIB3AFBVV95cUxPYlhPZnN0WERqeDgwYVRadFJQeEEyUHV6eW1yU2dfNjlZNUU0enlmTTVzeFlaMVNvZk42eFowUTJ6eDRJYmR4RjhpeFExNUtYODA1b2xRdnlhdGsxbUhSSnNwSEZtaXBJNWF4VnhDaFNxbTRvaHJURUZZSGl4azlGbk5MSFBtWkdyeXNhQnZuMmtmVWhlOE1lMURCR0I5cEFEcmVmV3k2NldoLTliVHF3VHVFQmJpMnZ4SDdJY1RGdGttUXU1Z0tiel9ydFF2Z2JQOVZpdzNJS05QREZr?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
