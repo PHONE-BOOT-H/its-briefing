@@ -52,13 +52,13 @@
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: ITS Korea
    - 원문: https://www.aol.com/articles/germany-targets-faster-rollout-autonomous-140012000.html
 
-10. Tattile Cameras Power Greece’s First Automated Red-Light Enforcement Project
+10. Q-Free goes live with first French multi-lane free-flow tolling
+   - 분야: 요금·통행료 / 게재일: 2026-12-10 / 매체: Traffic Technology Today
+   - 원문: https://www.traffictechnologytoday.com/news/tolling/q-free-goes-live-with-first-french-multi-lane-free-flow-tolling.html
+
+11. Tattile Cameras Power Greece’s First Automated Red-Light Enforcement Project
    - 분야: 단속·집행 / 게재일: 2026-12-07 / 매체: ITS International
    - 원문: https://www.itsinternational.com/388-tattile-cameras-power-greeces-first-automated-red-light-enforcement-project/
-
-11. Q-Free’s first French MLFF system goes live
-   - 분야: 요금·통행료 / 게재일: 2026-12-08 / 매체: ITS International
-   - 원문: https://www.itsinternational.com/q-frees-first-french-mlff-system-goes-live/
 
 12. [호주] ETCS: Driving the shift to digital signalling
    - 분야: 신호·관제 / 게재일: 2026-12-09 / 매체: ITS Korea
@@ -84,17 +84,17 @@
    - 분야: 산업·투자 / 게재일: 2026-12-04 / 매체: Charged EVs
    - 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3U0XzFiMzRoTlRfTmdmb1BFNXlJQmdDVGJ2LWhPYjU0cUF6ai03OWZlY2xnR2FxQUJCbmw5UURKWXpfdDdyd29rRFBfTjl4S09hQUFWX3ZaM3VRRVF2V2s0bEtwb2toTkVVRmFlaE52TmdNaWJfa2VwYXNNdW45dUlLN1ZhUDVQWXBDeE13WGlNbnE4WlBDcFoxX0dOVFlvaVcxdFJYOXYwcGJ3QWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Dominion Dynamics Wins Contract to Deliver Mine Countermeasures USV for Royal Canadian Navy
-   - 분야: 산업·투자 / 게재일: 2026-12-04 / 매체: Ocean News & Technology
-   - 원문: https://news.google.com/rss/articles/CBMixgFBVV95cUxNRS1VVTUyMEVoTWtWRVZnZFEwN1F0a3NVclMzbkt1NmxKdjUxM19Da2ZZQXNDazAwZzlXM1VnN1lrbzN5bTlwcHFrSG8zU3dYd1hvLUVnYmg1NzBaTld0bG1hcFluUUtqRkpHNFZrS0J4WUdwdm10UkZobTNkWWNVQm5TY25sSzBzUXJ3S1J2dFZEX2VYZ3M5NzRkQUJNWFRZTlhPOTl0Q2dNUDFndl9RRWw5M0JKaF9ETEJFY0d5Ry1fWE1jeGc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. IT firm employing autistic individuals wins contract in Ottawa after lobbying
+18. IT firm employing autistic individuals wins contract in Ottawa after lobbying
    - 분야: 산업·투자 / 게재일: 2026-12-04 / 매체: Investigative Journalism Foundation
    - 원문: https://news.google.com/rss/articles/CBMipAFBVV95cUxPMG9iNzcxSU8xNlVRTEgyazhBYWpKS0MzWWgzZkdYWHdGMk81amk1RmlwLVRSakpFd1B4TlJrdHdhci12SFBNZlZXbGZLQk9XRk1FRkFReHNjaTRYV2dIMTFSdUt5bDlrVEoyT0dSQVAtM0kwdllPdHI1c3o1MkhSZHJQNXBQaTBDSUhObDk3azZWNk5La3AwQW5FUWpQVmN3WUtZdg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Prayagraj police deploy drones for real-time traffic monitoring
+19. Prayagraj police deploy drones for real-time traffic monitoring
    - 분야: 신호·관제 / 게재일: 2026-12-06 / 매체: The Times of India
    - 원문: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVREeS1aTVc5SVlMMTNPVTZTZkdpQnRtMzhIRzdsTmpDUC1CU1VJQ3J3SFl6U21md2NxOHJ4cXh3NTBvQTRxU3ExSldqSDlhTmhvSjAwZm5pTjhQcHpZQ2tpRGVFNWRsZHNmQnJaR3MyeEpuZHFYVjdZMDJ5dE5aNXpSUk9JOTk5TGR5a2N2UWtHRjJOSU1FMWltam1FcXl2TnMzRmdWcjBuOWxkM0FGeG1MV1U1M0N4QnFrT2FNSU05UmVac0tyUk5CLWxLd1VoajBDaE1nWdIB3AFBVV95cUxPYlhPZnN0WERqeDgwYVRadFJQeEEyUHV6eW1yU2dfNjlZNUU0enlmTTVzeFlaMVNvZk42eFowUTJ6eDRJYmR4RjhpeFExNUtYODA1b2xRdnlhdGsxbUhSSnNwSEZtaXBJNWF4VnhDaFNxbTRvaHJURUZZSGl4azlGbk5MSFBtWkdyeXNhQnZuMmtmVWhlOE1lMURCR0I5cEFEcmVmV3k2NldoLTliVHF3VHVFQmJpMnZ4SDdJY1RGdGttUXU1Z0tiel9ydFF2Z2JQOVZpdzNJS05QREZr?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. Grand Island City Council to consider approval of contract for traffic monitoring platform
+   - 분야: 신호·관제 / 게재일: 2026-12-07 / 매체: KHGI
+   - 원문: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmVWak1hUThlRldmYUFMMDVQZktEN0JYc2pvTE81bm40OE5mWkxNblR4Nkdub3lxbW82a0xxY3dRU3M5eGJMWUFlRzd6Q2hJaVhOME1RNm1yNzU4b3JYV2J1ZFk4Qm1aNFdPZHRZMWx2NlNERmJLTF8zdnFHYTJyWHI3VnBvUVIzN1N6QWozZnhQOWhtbUJ0SHE1YlRQVkxXWUtKZTJ6RTREXzJacGp6S0lPc21FVWxRZldKUTFB?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -122,65 +122,65 @@
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: 대동N뉴스
    - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94YmJMT2ZtZU13aVREMTc1OGN2RGNFTUZ0WU4tOS0weTN0SGRudHFpMlZFZFJMYU9ScXNZa1JfenlFY0VfMzhtM0VsQWtRa21Bak1KcVNYcWRLdVJENm9BMG0wNUQ5c2s?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
+6. 긴트, 일본 농기계 자율주행 수출 성과로 ‘백만불 수출의 탑’ 수상
+   - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: 지디넷코리아
+   - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xSktzNWMyWDNka3BGWF9xcUNmQmozQW5aUFV5Nmk1S0pmZ09TVkVUc05KWmJsN2tmVU1zQWJaV1Ewc3d5TzdHQUNXOGFkZFhOVGwzRmln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+7. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: ITS Korea
    - 원문: https://www.mk.co.kr/news/it/12230042
 
-7. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
-   - 분야: 자율주행 / 게재일: 2026-12-11 / 매체: ITS Korea
-   - 원문: https://itskorea.kr/boardDetail.do?type=8&idx=24802
+8. 넥스티어, 클래스 7, 8 상용차용 조향 시스템 양산과 자율주행 중장비용 시스템 수주로 자율주행 신시장 진출
+   - 분야: 산업·투자 / 게재일: 2026-12-11 / 매체: PR Newswire
+   - 원문: https://news.google.com/rss/articles/CBMipgJBVV95cUxORE5VLUFjcEc1cGhoTFAwYzlwWDhhbV9aU0JXc0h6MGptZVEzUEFkWHpmT2hsSm1rQWNSb0xsSXAzSHFyWk5oYWZaTXVyRjdGUFJHbmlrQ3ZJbTBhalNIdDByOXRySkQzUEllYm9PYWduY3Y3dGVBSWZRUWEzZlJobDlGMm9IQy13a2I0eUhsSFNNY0ptS0RFNjdRaFFkSlNpcGR3VFdUSXJtNGRCRG9BTWJWSEJyTU9Dc3RvUFBlaGxkVzBJUFVEMUZRUHpTbTJBYlFsR3RiUHB0bmJGb1dUcXZxVTd2STN5cjN1dXVQYkNqdHJCS0otSUJ4ODdXQkNpOHdaUngtNThKZFZLLWp1QkxkeVJOajRDWERzSlN2SngtSE9YTkE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-8. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
+9. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
+   - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: ITS Korea
+   - 원문: https://www.mhj21.com/news/articleView.html?idxno=255223
+
+10. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
    - 분야: C-ITS·V2X / 게재일: 2026-12-10 / 매체: www.autoelectronics.co.kr
    - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUnVwbnRUc1U4cERoSDgyaWZGY01MR1FrdFF5Nl9IRWtCRGxMWk5tazJ0eXJzMU1xVXlKcDNsODloU0toSGVkZ0tXT05FclNObGJhTnFfbjU5b3hQTFdLWkQ5OHJGSFBETUo4NzdmLXY2V2lX?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
+11. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 글로벌이코노믹
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hUTWhwNERmeTZ2bDlpcUdBbzNSSlc5aWdHenhKV1VKRDJoS2h1RzJCcmVqTnpoRGt3NC1uOEdVWFJYQ1JnNkZQSVVzbklFdGNtSFlRcm1zaU00MlltYjZvaXNIekNhRUJrd1VjbVN5Y0FNQi02S056MTRGSGpIR3R1bXM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. [와우투게더 – 그후] 스피드플로어, “자율주행 트럭과 물류 로봇 잇는 상하차 무인화 도전”
+12. [와우투게더 – 그후] 스피드플로어, “자율주행 트럭과 물류 로봇 잇는 상하차 무인화 도전”
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 와우테일
    - 원문: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tcnlsa2RULWQ0cmhiY005UzhQOGtFelRBVExpendHb2J4WmlIUWdMU1BXbTdQVmxiXzJQWHBtY2M0clFRQ1QtQnVYOC1TXzA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. 롯데글로벌로지스, 국내 첫 자율주행 트레일러 화물운송 시작
+13. 롯데글로벌로지스, 국내 첫 자율주행 트레일러 화물운송 시작
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 뉴스1
    - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tRF9Fd0dpVEdhWHh3NGoyWDVBZmo0WG85dl84VThJOFJtbTh2WFBZZjBBRzNTTEl5TVdkajhPRE91T3kwNUNZWDlkNGU5R1dGU2c3cU95VjNhVGhybG9kM1FEak4?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
+14. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
    - 분야: 산업·투자 / 게재일: 2026-12-09 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTldORDZGWDZoZzlQaXdfZjVkelNwYXR6ZU55ZkhuMUhMTURvSVl3c2s2NHJZYVN6UGFua1dSNnFhODdVcXJFb0Qydmd4MWt3M2pZcV9LMzJHX1VIMVlTMk9rY1FWTXBLU1dhZWdtMUJ2SEh2cVFPc1pPMWxpWFhRZGlEZ2t5OUNQSjhVdnNNbVo4VEhJTlVPMUp4WGlVQXRMeTFZcjhHd3g0WHJ5c0RpVGdSQVJRaGNacTBmcGRsT1I2ZDkzNWZBZnV0d1NMNjktVFhlWms1S3ZMb3ZLamNuVlJzLVBmM3kzeHkyUThrSTZBY1Q3a3dFXzdTenVkUTg3NktBY0ZLelVGU3JGTXM5TlB5dkNzVmFxbVUyZzJnUm1RbWhjMFA2NmtwMTlNVTBtbVdMR0tmNmJkNkdQOVRQRDd3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 "할 일이 없네" ('맘대로뛰는')
+15. 최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 "할 일이 없네" ('맘대로뛰는')
    - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: Chosunbiz
    - 원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjlCU2JBQVNWdURLUWQ5QlVpWm50RHc0MG52Sm5YSXFxSnZWVXAzN3ZyeXpyN1dnaGtmazlCcXBIMHNhdXQwbEh6NjdhSU1SYTVnYUwyVHpvM1kwX1l2eWZxODNZZWJtRmtwYkFBWVZmTTRna1h2cWFlSWtwOUdwWHVjYksybkJZd3lDSVppU3ZRYzDSAacBQVVfeXFMTmtNSHN1Y2ZYY1hsYjU3al9MdHVpNjhKUUxvX1VOaGFLNldBOFBuVTl0Uzh0OXBHQ05DN0RzTnlEY2RfRzlSdXZIZTVtVTFHOURibEw3VVoyd0lqTEQ3S0x3b00yaGtyRmNFNHhRQnhQQ1NadFpSOW1sRS1GWFFIRmxLY21fZXdYY3MwWi1NTXgyT1U0UTdwYXREcFZPR1I0djdfYTluRkE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
+16. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
    - 분야: 요금·통행료 / 게재일: 2026-12-08 / 매체: ITS Korea
    - 원문: https://www.electimes.com/news/articleViewAmp.html?idxno=375806
 
-15. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
+17. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
    - 분야: 기타 / 게재일: 2026-12-10 / 매체: 머니투데이
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFByN2t5UklBX3dRdnR4MHhGQy1FOHZ3d2FqYlgzZE1oT1lNd3dHLWc2eFY1NG1ockVjUFVQS040R3VyQ3ZyNG5vTUh0bkJqV1pfRHNiUWctOEk0ZWNzZDlsZWtROXZDNmpmVXfSAW9BVV95cUxQQnJoOTI5TmJNNVlkdktlS0JSTnJzWWxYSXlHYUwwWXhZN0lNcGlPWUg3VzJoUEtuSkNoQzBIdWFfRGVUdFBsZnpKTmo3UFd5bVQ3elozdmYxd0wxNFAzenMxZGwxYlZQdFhPM2hVZHM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. [지자체] 성남시, 장애인복지택시 90대 운영…교통약자 이동편의 평가 최우수
+18. [지자체] 성남시, 장애인복지택시 90대 운영…교통약자 이동편의 평가 최우수
    - 분야: 대중교통·물류 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.startuptoday.co.kr/news/articleView.html?idxno=821459
 
-17. [지자체] 광명시, 광역교통망 확충 '탄력'…구일역 환승센터·철도 4개 노선 국가계획 반영
+19. [지자체] 광명시, 광역교통망 확충 '탄력'…구일역 환승센터·철도 4개 노선 국가계획 반영
    - 분야: 대중교통·물류 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.asiae.co.kr/article/2026121008042256671
 
-18. [시리즈 199] 용인시 지능형교통체계 확충에 11억 원대 투입…유지관리 12억 원대 긴급 재공고, 예산과 운영성과는?
+20. [시리즈 199] 용인시 지능형교통체계 확충에 11억 원대 투입…유지관리 12억 원대 긴급 재공고, 예산과 운영성과는?
    - 분야: 기타 / 게재일: 2026-12-04 / 매체: 경기남부저널
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yXzBlekxyOE9SUG1KOU9UMHhaNU5oamdHS2NpU3BQR1BsQmpNRGdtV2NycW42a1dVaDdDbHdaMW9rMWpjdW5Cd241cUNMeWEzMHMzUl9RajN6Q1RrOTVHRnh1aUJuSmxi0gFrQVVfeXFMUFZDUy1zSm9nM0lNTHhxckVVdFJwbE1DSTVmVkZuRU9VSWl4cFFiOWZCQkVNM1RzYldQaU5ia0lHb1M4TWhqeU10SzFTbEFONWJLdjBMekJfMHdMMzRBYUxGYTNtNEstSVJBSmM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. “10년간 버텼다” 인천공항 자율주행차 납품하는 서울로보틱스 [더긱스]
-   - 분야: 자율주행 / 게재일: 2026-12-06 / 매체: 동아일보
-   - 원문: https://news.google.com/rss/articles/CBMie0FVX3lxTE9pRm1nSkZObEprV1RBMGZFamdMZm0tTWdCN3JpLWtLZXNTc1o1QjQtcnNVOVhBYW5KazgweU15eThmVTUyMDFGWTF6MllpRTk5WWhfLTNlS0duUFJNWE9DRGNheU9VUWhhMTJ3V0dsLTdqY3NhVzJSRW9FZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. [TECH한주] 자율주행과 AI의 ‘무결점 안전’을 증명하다… 미션 크리티컬 SW 검증 리더 ‘슈어소프트테크’
-   - 분야: 자율주행 / 게재일: 2026-12-06 / 매체: 테크월드
-   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zQlhjWS1Bc1JCM1dhQk1la0VodW5rYzlud0ZWaXkwQXM3VVlEdFdPLTd5Rm5ibVJHd3FaQzBvYURBTUplSzdHT1NVWHdwaExNSGlQMHZmR1ZjdVpDNGRxZ25pNkdOYVBI?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -198,29 +198,33 @@
   - 마감 2026-12-14 / 발주처 Powiat Częstochowski
   - 원문: https://ted.europa.eu/en/notice/-/detail/845111-2026
 
-- [볼리비아] EDTP — Rehabilitación Carretera Tiquina -  Copacabana (Vial - Carretera)
-  - 마감 2026-12-14 / 발주처 Unidad Tecnica Aeroportuaria
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485757
-
-- [볼리비아] EDTP para la mejora y optimizacion del Modelo de Gestion Institucional, Infraestructura y Equipamiento Tecnologico del Sistema Electronico de peaje y pesaje en la RVF
-  - 마감 2026-12-14 / 발주처 Unidad Tecnica Aeroportuaria
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485761
-
-- [볼리비아] EDTP — Rehabilitacion de la trocha metrica o construccion en trocha mixta del tramo el Alto – Viacha - Guaqui (Vía ferrea)
-  - 마감 2026-12-15 / 발주처 Unidad Tecnica Aeroportuaria
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485759
-
-- [볼리비아] EDTP — Cruce Mojo - Yunchara (Vial - Carretera)
-  - 마감 2026-12-15 / 발주처 Unidad Tecnica Aeroportuaria
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485755
-
 - [폴란드] Poland – Computer equipment and supplies – Wytworzenie i udostępnienie e-usług publicznych oraz cyfryzacja procesów back-office w ramach realizacji projektu "Tarnogórski do e-usług - rozwój i integracja e-usług w Powiecie Tarnogórskim" – w obszarze drogownictwa i zarządzania pasem drogowym
   - 마감 2026-12-17 / 발주처 Powiat Tarnogórski
   - 원문: https://ted.europa.eu/en/notice/-/detail/851335-2026
 
+- [다국가] Advancing Climate-Focused Transport Systems: E-Mobility Policy and Market Development Specialist
+  - 마감 2026-12-17 / 발주처 Asian Development Bank
+  - 원문: https://selfservice.adb.org/OA_HTML/adb/xxcrs/jsp/ADBCmsCsrnDerHomepage.jsp?csrnKey=815F94256AAA1FB68C8E1E1075E6030FBBAF7FCCA691C65F4A375A4FA79F02BC
+
 - [프랑스] France – Industry specific software development services – La mise à disposition, le déploiement, l'interfaçage et la maintenance, par le Titulaire, d'une solution informatique digitale de gestion des points d'arrêt et de production automatisée de l'information voyageurs statique
   - 마감 2026-12-18 / 발주처 RATP CAP ÎLE-de-FRANCE
   - 원문: https://ted.europa.eu/en/notice/-/detail/847380-2026
+
+- [볼리비아] EDTP — Rehabilitacion de la trocha metrica o construccion en trocha mixta del tramo el Alto – Viacha - Guaqui (Vía ferrea)
+  - 마감 2026-12-18 / 발주처 Unidad Tecnica Aeroportuaria
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485759
+
+- [볼리비아] EDTP para la mejora y optimizacion del Modelo de Gestion Institucional, Infraestructura y Equipamiento Tecnologico del Sistema Electronico de peaje y pesaje en la RVF
+  - 마감 2026-12-18 / 발주처 Unidad Tecnica Aeroportuaria
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485761
+
+- [볼리비아] EDTP — Cruce Mojo - Yunchara (Vial - Carretera)
+  - 마감 2026-12-18 / 발주처 Unidad Tecnica Aeroportuaria
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485755
+
+- [볼리비아] EDTP — Rehabilitación Carretera Tiquina -  Copacabana (Vial - Carretera)
+  - 마감 2026-12-18 / 발주처 Unidad Tecnica Aeroportuaria
+  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485757
 
 - [폴란드] Poland – Electronic bulletin boards – Dostawa tablic elektronicznych wraz z montażem i transportem w ramach projektu „Budowa centrów przesiadkowych w Dąbrowie Zielonej, Koniecpolu, Przyrowie i Poczesnej z systemem zarządzania transportem Powiatu Częstochowskiego”
   - 마감 2026-12-21 / 발주처 Powiat Częstochowski
@@ -241,7 +245,3 @@
 - [방글라데시] Consulting Service by Financial Management Firm for Fiduciary and Contract Compliance Review of Commercial Driver Training Activities by BRTC under Bangladesh Road Safety Project
   - 마감 2026-12-22 / 발주처 Roads and Highways Department
   - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485849
-
-- [Horn of Africa] Recruitment  of  Occupational Health and safety  Specialists
-  - 마감 2026-12-22 / 발주처 Ministry of Transport and Logistics
-  - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486399

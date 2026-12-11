@@ -5551,6 +5551,12 @@
   "link": "https://www.mt.co.kr/future/2026/12/10/2026121010182276596",
   "tries": 1
  },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24802": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-10",
+  "link": "https://www.mhj21.com/news/articleView.html?idxno=255223",
+  "tries": 1
+ },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24803": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": "2026-12-10",
@@ -5587,17 +5593,23 @@
   "link": "https://www.kgnews.co.kr/news/article.html?no=923287",
   "tries": 1
  },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24809": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172526/view?mno=&pageIndex=1",
+  "tries": 1
+ },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24810": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073221&parentSeq=1073221",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24811": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12706",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -8771,7 +8783,7 @@
   "body": "핵심 내용: 무사시노시·NTT동일본·NTT모빌리티의 자율주행 지역교통 도입 협약에 따라 2027년 1월 18일부터 무사시노시청–NTT 무사시노 연구개발센터–기치조지역을 잇는 순환구간에서 L2 실증이 시작된다. 일반 시승은 2월 1일부터 3월 31일까지 월·수·목요일 하루 4회, 7명 정원으로 무료 운영되며, 운전자가 탑승한다. 차량은 e-Palette와 eShuttle이며, 각각 May Mobility의 HD맵 기반 시스템과 Imagry의 HD맵리스 시스템을 적용해 지역 도로에서의 적합성과 운행·원격지원 모델을 비교한다. 사업자의 전체 검증 일정은 2028년 3월까지이며, 장기적으로 L4 운행과 지속 가능한 지자체 운영모델 구축을 목표로 한다. 국내 참고사항: 동일 노선에서 지도 의존형과 맵리스 방식을 비교하는 구조는 국내 지자체가 노선별 인프라 비용과 유지관리 부담을 평가할 때 참고할 만하다. 다만 현재 단계는 운전자 탑승 L2 실증으로, L4 상용운행으로 해석해서는 안 된다. 핵심 내용: 무사시노시·NTT동일본·NTT모빌리티의 자율주행 지역교통 도입 협약에 따라 2027년 1월 18일부터 무사시노시청–NTT 무사시노 연구개발센터–기치조지역을 잇는 순환구간에서 L2 실증이 시작된다. 일반 시승은 2월 1일부터 3월 31일까지 월·수·목요일 하루 4회, 7명 정원으로 무료 운영되며, 운전자가 탑승한다. 차량은 e-Palette와 eShuttle이며, 각각 May Mobility의 HD맵 기반 시스템과 Imagry의 HD맵리스 시스템을 적용해 지역 도로에서의 적합성과 운행·원격지원 모델을 비교한다. 사업자의 전체 검증 일정은 2028년 3월까지이며, 장기적으로 L4 운행과 지속 가능한 지자체 운영모델 구축을 목표로 한다. 국내 참고사항: 동일 노선에서 지도 의존형과 맵리스 방식을 비교하",
   "date": null,
   "link": "https://www.city.musashino.lg.jp/shiseijoho/koho/pressrelease/r8/202612/1055411.html",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24798": {
   "body": "From Z to A: Lucid's Midsize Platform Rides on Efficiency 미국 전기차 제조기업 루시드(Lucid)는 레벨4 자율주행 및 로보택시 적용을 고려한 중형 전기차 플랫폼을 개발했다. 센서 및 하드웨어 이중화 설계를 적용하고, 신규 구동장치를 통해 기존 대비 재료비 37% 절감을 목표로 한다. 해당 플랫폼을 적용한 중형 SUV는 2027년 하반기 양산에 들어갈 예정이다. From Z to A: Lucid's Midsize Platform Rides on Efficiency 미국 전기차 제조기업 루시드(Lucid)는 레벨4 자율주행 및 로보택시 적용을 고려한 중형 전기차 플랫폼을 개발했다. 센서 및 하드웨어 이중화 설계를 적용하고, 신규 구동장치를 통해 기존 대비 재료비 37% 절감을 목표로 한다. 해당 플랫폼을 적용한 중형 SUV는 2027년 하반기 양산에 들어갈 예정이다. Copyright © 2018 ITS Korea. All rights reserved.",
@@ -8825,6 +8837,6 @@
   "body": "중국 베이징시는 지능형 커넥티드 자동차 산업 육성과 신기술·신제품의 상용화 촉진을 위해 차량 적용 실증사업을 공모한다. 지능형 섀시, 차량용 반도체, 운영체제 및 전기차 핵심 시스템 등을 대상으로 완성차 제조기업과 연계한 최초 시험·검증 및 차량 적용을 지원하고, 자동차 산업 공급망 협력과 핵심 기술 자립 역량을 강화할 방침이다. 중국 베이징시는 지능형 커넥티드 자동차 산업 육성과 신기술·신제품의 상용화 촉진을 위해 차량 적용 실증사업을 공모한다. 지능형 섀시, 차량용 반도체, 운영체제 및 전기차 핵심 시스템 등을 대상으로 완성차 제조기업과 연계한 최초 시험·검증 및 차량 적용을 지원하고, 자동차 산업 공급망 협력과 핵심 기술 자립 역량을 강화할 방침이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976517.html",
-  "tries": 1
+  "tries": 2
  }
 }
