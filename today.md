@@ -114,73 +114,73 @@
    - 분야: 산업·투자 / 게재일: 2026-12-10 / 매체: 핀포인트뉴스
    - 원문: https://news.google.com/rss/articles/CBMid0FVX3lxTE14UGlPQVc1S3U1MnBOOU1PbmhxWUNjT1pVZTk4WXUtSWFlemVraWNvdTFnNTNseWxoTmc0UnUxODAzQUZ0b1cyeTNlblJTa0dIblNvSjJPUmZCOXV1eVh4WEpnLXM5NGtLazNRNTJkLUM0cW5nS2Rz0gF3QVVfeXFMTXhQaU9BVzVLdTUycE45TU9uaHFZQ2NPWlVlOThZdS1JYWV6ZWtpY291MWc1M2x5bGhOZzRSdTE4MDNBRnRvVzJ5M2VuUlNrR0huU29KMk9SZkI5dXV5WHhYSmctczk0a0trM1E1MmQtQzRxbmdLZHM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-4. 정부, 자율주행 실증도시 내년 초 추가 공모…이달 로드맵 발표
-   - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 뉴스1
-   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaS2NCZnlyQllBVHZxZTU4RWJMUl8xUUF0Mmg5bXdETHRTdHA2RW9panBqSXlERWJCUzZMbjZPcXdWaEdwVVRJNk9xUVRRSnpmSmxiX3BWcTR1OHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-5. 국토부, 자율주행 타운홀 미팅…이달 실증도시 로드맵 공개
+4. 국토부, 자율주행 타운홀 미팅…이달 실증도시 로드맵 공개
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE84c2hsOUhDa3ZhaUlGZElUVkdqU0stMnU5RUlOTWxES3lvRU9fbmZYTDNHY0lBNkI1aFhDTDhYeHgtelpXWWg2Vm5WSVVCQkprLVItWDBFd2pOb19NbFJnNtIBeEFVX3lxTE9sUmJFN01lcElXRWRrMmJWeEZGLUtTTVoxNXBWak5xZm5PT3k1OEt4cnFmdXRGM3ZLQ05lUExPWFJvQ09KNHhsekw1TGphRjNnVXRmRzdLdWJXZG50dTBhb2VRY0JyOXBRQmJTbGhHM3A0c1BMMFBOLQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. 전남광주통합특별시, ‘자율주행 안전 성능평가 인증지원센터’ 준공
+5. 전남광주통합특별시, ‘자율주행 안전 성능평가 인증지원센터’ 준공
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: 대동N뉴스
    - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94YmJMT2ZtZU13aVREMTc1OGN2RGNFTUZ0WU4tOS0weTN0SGRudHFpMlZFZFJMYU9ScXNZa1JfenlFY0VfMzhtM0VsQWtRa21Bak1KcVNYcWRLdVJENm9BMG0wNUQ5c2s?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
+6. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: ITS Korea
    - 원문: https://www.mk.co.kr/news/it/12230042
 
-8. 역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보는 CES 2027④]
+7. 역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보는 CES 2027④]
    - 분야: 자율주행 / 게재일: 2026-12-11 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZRUt3alRYUUVwSE8xRVNjV1pJQXdlWTJIREkxVW9xQm1XZDJ3a1hTZmdUZlFwOHdnOU5YY3FfMjdCVlJhWHJhMWpfS2hMQWtWZWU5RmdyLUZqVG14VGpmeNIBeEFVX3lxTFBQTWhrZE9ld1JhWDNydl9ET01aQWk0Zk83T29sOWQ3dlVuZmJ1ZnFocjlyeHVBMzZGSnQtcVBwUTlrdUdtaURISTRkM3Q2NnhlXzVSMVdUUTVoRV81SUlzQXg5VzNnS1hNUWZFLW1MMUcycVhfQ0t3aQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 넥스티어, 클래스 7, 8 상용차용 조향 시스템 양산과 자율주행 중장비용 시스템 수주로 자율주행 신시장 진출
+8. 넥스티어, 클래스 7, 8 상용차용 조향 시스템 양산과 자율주행 중장비용 시스템 수주로 자율주행 신시장 진출
    - 분야: 산업·투자 / 게재일: 2026-12-11 / 매체: 사람의 풍경
    - 원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vMGhfT3J0cTZXZW0yRXdwYmdZUVA3ZXptX2xlaWpZbEt5cFJxd0dOU3NUVkUwZ3R6R2ZGcEUyUXp2TmZIUnFZVGMzdmJGMm5CZWN3OG1vT01MT3pFMFViSEVHQnpjdw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
+9. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
    - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.mhj21.com/news/articleView.html?idxno=255223
 
-11. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
+10. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
    - 분야: C-ITS·V2X / 게재일: 2026-12-10 / 매체: www.autoelectronics.co.kr
    - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUnVwbnRUc1U4cERoSDgyaWZGY01MR1FrdFF5Nl9IRWtCRGxMWk5tazJ0eXJzMU1xVXlKcDNsODloU0toSGVkZ0tXT05FclNObGJhTnFfbjU5b3hQTFdLWkQ5OHJGSFBETUo4NzdmLXY2V2lX?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
+11. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 글로벌이코노믹
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hUTWhwNERmeTZ2bDlpcUdBbzNSSlc5aWdHenhKV1VKRDJoS2h1RzJCcmVqTnpoRGt3NC1uOEdVWFJYQ1JnNkZQSVVzbklFdGNtSFlRcm1zaU00MlltYjZvaXNIekNhRUJrd1VjbVN5Y0FNQi02S056MTRGSGpIR3R1bXM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
+12. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
    - 분야: 산업·투자 / 게재일: 2026-12-09 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTldORDZGWDZoZzlQaXdfZjVkelNwYXR6ZU55ZkhuMUhMTURvSVl3c2s2NHJZYVN6UGFua1dSNnFhODdVcXJFb0Qydmd4MWt3M2pZcV9LMzJHX1VIMVlTMk9rY1FWTXBLU1dhZWdtMUJ2SEh2cVFPc1pPMWxpWFhRZGlEZ2t5OUNQSjhVdnNNbVo4VEhJTlVPMUp4WGlVQXRMeTFZcjhHd3g0WHJ5c0RpVGdSQVJRaGNacTBmcGRsT1I2ZDkzNWZBZnV0d1NMNjktVFhlWms1S3ZMb3ZLamNuVlJzLVBmM3kzeHkyUThrSTZBY1Q3a3dFXzdTenVkUTg3NktBY0ZLelVGU3JGTXM5TlB5dkNzVmFxbVUyZzJnUm1RbWhjMFA2NmtwMTlNVTBtbVdMR0tmNmJkNkdQOVRQRDd3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 "할 일이 없네" ('맘대로뛰는')
+13. 최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 "할 일이 없네" ('맘대로뛰는')
    - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: OSEN
    - 원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE16QVhmN3Facm9fa3R4d3E4QUJ0dGdoNjFaTEoza3U5QXdILUxNcXdjVWFNVWx0N2hOZnM2Zjc3U1hMeFFxYlpFZFVObEtXeHAzR2xMcg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
+14. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
    - 분야: 요금·통행료 / 게재일: 2026-12-08 / 매체: ITS Korea
    - 원문: https://www.electimes.com/news/articleViewAmp.html?idxno=375806
 
-16. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
+15. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
    - 분야: 기타 / 게재일: 2026-12-10 / 매체: 머니투데이
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFByN2t5UklBX3dRdnR4MHhGQy1FOHZ3d2FqYlgzZE1oT1lNd3dHLWc2eFY1NG1ockVjUFVQS040R3VyQ3ZyNG5vTUh0bkJqV1pfRHNiUWctOEk0ZWNzZDlsZWtROXZDNmpmVXfSAW9BVV95cUxQQnJoOTI5TmJNNVlkdktlS0JSTnJzWWxYSXlHYUwwWXhZN0lNcGlPWUg3VzJoUEtuSkNoQzBIdWFfRGVUdFBsZnpKTmo3UFd5bVQ3elozdmYxd0wxNFAzenMxZGwxYlZQdFhPM2hVZHM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. [지자체] 성남시, 장애인복지택시 90대 운영…교통약자 이동편의 평가 최우수
+16. [지자체] 성남시, 장애인복지택시 90대 운영…교통약자 이동편의 평가 최우수
    - 분야: 대중교통·물류 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.startuptoday.co.kr/news/articleView.html?idxno=821459
 
-18. [지자체] 광명시, 광역교통망 확충 '탄력'…구일역 환승센터·철도 4개 노선 국가계획 반영
+17. [지자체] 광명시, 광역교통망 확충 '탄력'…구일역 환승센터·철도 4개 노선 국가계획 반영
    - 분야: 대중교통·물류 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.asiae.co.kr/article/2026121008042256671
 
-19. “10년간 버텼다” 인천공항 자율주행차 납품하는 서울로보틱스 [더긱스]
+18. “10년간 버텼다” 인천공항 자율주행차 납품하는 서울로보틱스 [더긱스]
    - 분야: 자율주행 / 게재일: 2026-12-06 / 매체: 동아일보
    - 원문: https://news.google.com/rss/articles/CBMie0FVX3lxTE9pRm1nSkZObEprV1RBMGZFamdMZm0tTWdCN3JpLWtLZXNTc1o1QjQtcnNVOVhBYW5KazgweU15eThmVTUyMDFGWTF6MllpRTk5WWhfLTNlS0duUFJNWE9DRGNheU9VUWhhMTJ3V0dsLTdqY3NhVzJSRW9FZ9IBZkFVX3lxTE04TFZTUkZiVGVnZmpoNjJOQU9LSzRaTmVXTlJpaDVzb0wwS0lxclY5MmVuaEtBYmhEQ1plNmJTMTNXaTVTTHlxVHFTNEZsMGhwZHdZTUlVWkZwd1JpQkhlMUo5enJHUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. [TECH한주] 자율주행과 AI의 ‘무결점 안전’을 증명하다… 미션 크리티컬 SW 검증 리더 ‘슈어소프트테크’
+19. [TECH한주] 자율주행과 AI의 ‘무결점 안전’을 증명하다… 미션 크리티컬 SW 검증 리더 ‘슈어소프트테크’
    - 분야: 자율주행 / 게재일: 2026-12-06 / 매체: 테크월드
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zQlhjWS1Bc1JCM1dhQk1la0VodW5rYzlud0ZWaXkwQXM3VVlEdFdPLTd5Rm5ibVJHd3FaQzBvYURBTUplSzdHT1NVWHdwaExNSGlQMHZmR1ZjdVpDNGRxZ25pNkdOYVBI?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [코스포와 함께하는 스타트업 생존방정식] 오토노머스에이투지 | 글로벌 자율주행 종합순위 7위, 특수목적차 시장 강자
+   - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 매일경제
+   - 원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1saGR1VWo5UWdvUlZwbnVUa05HcGk4UXRFN24tcXhKV01rN0pjUktuYWp2bzRGZXJpMjh6aXpPcFd5Q29QQlNyLXlrNUtuMGJSR0JQMw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
