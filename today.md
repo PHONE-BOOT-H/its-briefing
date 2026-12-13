@@ -114,73 +114,73 @@
    - 분야: 산업·투자 / 게재일: 2026-12-10 / 매체: 핀포인트뉴스
    - 원문: https://news.google.com/rss/articles/CBMid0FVX3lxTE14UGlPQVc1S3U1MnBOOU1PbmhxWUNjT1pVZTk4WXUtSWFlemVraWNvdTFnNTNseWxoTmc0UnUxODAzQUZ0b1cyeTNlblJTa0dIblNvSjJPUmZCOXV1eVh4WEpnLXM5NGtLazNRNTJkLUM0cW5nS2Rz0gF3QVVfeXFMTXhQaU9BVzVLdTUycE45TU9uaHFZQ2NPWlVlOThZdS1JYWV6ZWtpY291MWc1M2x5bGhOZzRSdTE4MDNBRnRvVzJ5M2VuUlNrR0huU29KMk9SZkI5dXV5WHhYSmctczk0a0trM1E1MmQtQzRxbmdLZHM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-4. 무인자율주행 상용화 앞당긴다…국토부, 실증도시 확대 논의
-   - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 머니투데이
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVkxLcnZfR041czRLU2ptMy1VZE9VeFJSTTV4aXczRHdFTGNBUHJkYlZzUlliMDhYaVBPc2xkVTRHWWpwUU40bkNCM1NQc3NUSEVrelc4cjgyN000M0RlZ3RZbGgyRFZVUnfSAW9BVV95cUxOQXhWZ2NaeDhUdXoyelcxWThXcm50UkFhOXJLLXRHekREMm1SalBGWDBmZ1hlSTJlVmNjekNXTDdoTEE2UkQ0Yk9heFNhS0toMzduQXZCTzNuY1ExUlE2ZDdIWjNBN21GaEpZaTBXRTA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-5. 국토부, 자율주행 타운홀 미팅…이달 실증도시 로드맵 공개
+4. 국토부, 자율주행 타운홀 미팅…이달 실증도시 로드맵 공개
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE84c2hsOUhDa3ZhaUlGZElUVkdqU0stMnU5RUlOTWxES3lvRU9fbmZYTDNHY0lBNkI1aFhDTDhYeHgtelpXWWg2Vm5WSVVCQkprLVItWDBFd2pOb19NbFJnNtIBeEFVX3lxTE9sUmJFN01lcElXRWRrMmJWeEZGLUtTTVoxNXBWak5xZm5PT3k1OEt4cnFmdXRGM3ZLQ05lUExPWFJvQ09KNHhsekw1TGphRjNnVXRmRzdLdWJXZG50dTBhb2VRY0JyOXBRQmJTbGhHM3A0c1BMMFBOLQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. 전남광주통합특별시, ‘자율주행 안전 성능평가 인증지원센터’ 준공
+5. 전남광주통합특별시, ‘자율주행 안전 성능평가 인증지원센터’ 준공
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: 대동N뉴스
    - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94YmJMT2ZtZU13aVREMTc1OGN2RGNFTUZ0WU4tOS0weTN0SGRudHFpMlZFZFJMYU9ScXNZa1JfenlFY0VfMzhtM0VsQWtRa21Bak1KcVNYcWRLdVJENm9BMG0wNUQ5c2s?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-7. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
+6. [회원사/동향] 쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진
    - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: ITS Korea
    - 원문: https://www.mk.co.kr/news/it/12230042
 
-8. 역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보는 CES 2027④]
+7. 역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보는 CES 2027④]
    - 분야: 자율주행 / 게재일: 2026-12-11 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZRUt3alRYUUVwSE8xRVNjV1pJQXdlWTJIREkxVW9xQm1XZDJ3a1hTZmdUZlFwOHdnOU5YY3FfMjdCVlJhWHJhMWpfS2hMQWtWZWU5RmdyLUZqVG14VGpmeNIBeEFVX3lxTFBQTWhrZE9ld1JhWDNydl9ET01aQWk0Zk83T29sOWQ3dlVuZmJ1ZnFocjlyeHVBMzZGSnQtcVBwUTlrdUdtaURISTRkM3Q2NnhlXzVSMVdUUTVoRV81SUlzQXg5VzNnS1hNUWZFLW1MMUcycVhfQ0t3aQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 넥스티어, 클래스 7, 8 상용차용 조향 시스템 양산과 자율주행 중장비용 시스템 수주로 자율주행 신시장 진출
+8. 넥스티어, 클래스 7, 8 상용차용 조향 시스템 양산과 자율주행 중장비용 시스템 수주로 자율주행 신시장 진출
    - 분야: 산업·투자 / 게재일: 2026-12-11 / 매체: 사람의 풍경
    - 원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vMGhfT3J0cTZXZW0yRXdwYmdZUVA3ZXptX2xlaWpZbEt5cFJxd0dOU3NUVkUwZ3R6R2ZGcEUyUXp2TmZIUnFZVGMzdmJGMm5CZWN3OG1vT01MT3pFMFViSEVHQnpjdw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
+9. [회원사/동향] 라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정
    - 분야: 자율주행 / 게재일: 2026-12-10 / 매체: ITS Korea
    - 원문: https://www.mhj21.com/news/articleView.html?idxno=255223
 
-11. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
+10. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
    - 분야: C-ITS·V2X / 게재일: 2026-12-10 / 매체: www.autoelectronics.co.kr
    - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUnVwbnRUc1U4cERoSDgyaWZGY01MR1FrdFF5Nl9IRWtCRGxMWk5tazJ0eXJzMU1xVXlKcDNsODloU0toSGVkZ0tXT05FclNObGJhTnFfbjU5b3hQTFdLWkQ5OHJGSFBETUo4NzdmLXY2V2lX?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 中·日·印, 차량·도로 통신망 구축 속도…한국 C-ITS 제도화 시급
+11. 中·日·印, 차량·도로 통신망 구축 속도…한국 C-ITS 제도화 시급
    - 분야: C-ITS·V2X / 게재일: 2026-12-13 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iNkZodk5JYXZJYnhocTFNRjU4RFNFaXNxY2h5WmxVRk9wLTNKb21HcTk4Z0M3OEdMT1RoQ1pVMEM3VU8xMmpJVWFDNHVLUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 국내 최초 '운전석 비운 자율주행택시'…상암서 첫 운행
+12. 국내 최초 '운전석 비운 자율주행택시'…상암서 첫 운행
    - 분야: 자율주행 / 게재일: 2026-12-13 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeUlRWUI5VURzck9OVW4taUFmZTJDeHRvY1lRcHlITHFZLXdjUUZCNXBEOHJydEVUU0pfMUNDVmRHdmg0OHVqbTVpWkNad2pNSUQtYW5UcTdObmZ5NFNnVtIBeEFVX3lxTE56bHAxeG1NbERJVTRtLWhKRzUxbWxoOEdObFduaTczNkNXYlFMUmkxNGVCc0czN21TUlJFMXBYX0VKTV9lLVc5ZzViV3JZdXl0c0R3bWc1bEdNZ0xhRHd3eVRwMC1DUlNGVHpPQ1NfTjd5Q2U2QUM1Mg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 현대차·기아, 상암 무인 자율주행택시 ‘셔클’로 부르고 관리한다…15일 도로 투입
+13. 현대차·기아, 상암 무인 자율주행택시 ‘셔클’로 부르고 관리한다…15일 도로 투입
    - 분야: 자율주행 / 게재일: 2026-12-13 / 매체: EV라운지
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE41NFdpQVhHV1BrWmFLVUpsb1F6cC1pTUNEWEtQTHBTdEVVY1dZRVJKbFdUN2lHVFh1NHoyUTdTbUxTNVE3aXBGYjBsczhjbWFBd1pUR0dnZGNGVHQtaG5teEZJS2d4NkxraGpQeGFidmxWenc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
+14. 웨이모 고속도로 철수 속 포니에이아이·포드·한국 웨어러블에이아이 자율주행 확장
    - 분야: 자율주행 / 게재일: 2026-12-07 / 매체: 글로벌이코노믹
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hUTWhwNERmeTZ2bDlpcUdBbzNSSlc5aWdHenhKV1VKRDJoS2h1RzJCcmVqTnpoRGt3NC1uOEdVWFJYQ1JnNkZQSVVzbklFdGNtSFlRcm1zaU00MlltYjZvaXNIekNhRUJrd1VjbVN5Y0FNQi02S056MTRGSGpIR3R1bXM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. [와우투게더 – 그후] 스피드플로어, “자율주행 트럭과 물류 로봇 잇는 상하차 무인화 도전”
+15. [와우투게더 – 그후] 스피드플로어, “자율주행 트럭과 물류 로봇 잇는 상하차 무인화 도전”
    - 분야: 자율주행 / 게재일: 2026-12-08 / 매체: 와우테일
    - 원문: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tcnlsa2RULWQ0cmhiY005UzhQOGtFelRBVExpendHb2J4WmlIUWdMU1BXbTdQVmxiXzJQWHBtY2M0clFRQ1QtQnVYOC1TXzA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
+16. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
    - 분야: 산업·투자 / 게재일: 2026-12-09 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTldORDZGWDZoZzlQaXdfZjVkelNwYXR6ZU55ZkhuMUhMTURvSVl3c2s2NHJZYVN6UGFua1dSNnFhODdVcXJFb0Qydmd4MWt3M2pZcV9LMzJHX1VIMVlTMk9rY1FWTXBLU1dhZWdtMUJ2SEh2cVFPc1pPMWxpWFhRZGlEZ2t5OUNQSjhVdnNNbVo4VEhJTlVPMUp4WGlVQXRMeTFZcjhHd3g0WHJ5c0RpVGdSQVJRaGNacTBmcGRsT1I2ZDkzNWZBZnV0d1NMNjktVFhlWms1S3ZMb3ZLamNuVlJzLVBmM3kzeHkyUThrSTZBY1Q3a3dFXzdTenVkUTg3NktBY0ZLelVGU3JGTXM5TlB5dkNzVmFxbVUyZzJnUm1RbWhjMFA2NmtwMTlNVTBtbVdMR0tmNmJkNkdQOVRQRDd3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁
+17. HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁
    - 분야: 자율주행 / 게재일: 2026-12-12 / 매체: 데일리25
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVG42aDNvam5mLW1tS1ZZYTVZZEg0QWQ2OFZObFhMM2l0ZGZZd1JoMzJCMV9fVUlNSG4xOFNSVUI5Uzg2NnhIamZKWE5fellaYk1acUZSOC04b0VGQW5sMDF4enlyR0N4ZTh0NU9R?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
+18. [회원사/동향] 에스트래픽, 美 FTA 혁신 쇼케이스 초청…요금징수 게이트 기업 2곳 선정
    - 분야: 요금·통행료 / 게재일: 2026-12-08 / 매체: ITS Korea
    - 원문: https://www.electimes.com/news/articleViewAmp.html?idxno=375806
 
-20. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
+19. "도로 위 통신 해킹 막는다"…모빌위더스, 양자내성암호 실증
    - 분야: 기타 / 게재일: 2026-12-10 / 매체: 머니투데이
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFByN2t5UklBX3dRdnR4MHhGQy1FOHZ3d2FqYlgzZE1oT1lNd3dHLWc2eFY1NG1ockVjUFVQS040R3VyQ3ZyNG5vTUh0bkJqV1pfRHNiUWctOEk0ZWNzZDlsZWtROXZDNmpmVXfSAW9BVV95cUxQQnJoOTI5TmJNNVlkdktlS0JSTnJzWWxYSXlHYUwwWXhZN0lNcGlPWUg3VzJoUEtuSkNoQzBIdWFfRGVUdFBsZnpKTmo3UFd5bVQ3elozdmYxd0wxNFAzenMxZGwxYlZQdFhPM2hVZHM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [지자체] 성남시, 장애인복지택시 90대 운영…교통약자 이동편의 평가 최우수
+   - 분야: 대중교통·물류 / 게재일: 2026-12-10 / 매체: ITS Korea
+   - 원문: https://www.startuptoday.co.kr/news/articleView.html?idxno=821459
 
 ---
 
