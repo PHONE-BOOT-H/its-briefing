@@ -110,9 +110,9 @@
    - 분야: 자율주행 / 게재일: 2026-12-13 / 매체: ITS Korea
    - 원문: https://www.biztribune.co.kr/news/articleView.html?idxno=364282
 
-3. [회원사/동향] 라이드플럭스, 국내 최초 운전석 비운 자율주행택시 공개 운행…상암서 15일 시작
-   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: ITS Korea
-   - 원문: https://www.asiae.co.kr/article/2026121408061292238
+3. 라이드플럭스, 국내 최초 운전석 비운 자율주행택시 운행…레벨4 상용화 도전
+   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 영남경제
+   - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZXduRFppTUxYYjFodUUwcnNFSXRMeXhuYm94ZjhieVhuSGVEaks1MnNzREJqcDFLMnFHYUM5RC1oWnBscDM2STN4TDRVdnNQMEVCcWN4dGpTaTNrNVdiaDk0NjFTMDg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 4. 모빌위더스, 판교 C-ITS 7개 통신 구간 양자내성암호 전환 실증
    - 분야: C-ITS·V2X / 게재일: 2026-12-10 / 매체: Chosunbiz
@@ -150,37 +150,37 @@
    - 분야: 자율주행 / 게재일: 2026-12-13 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9GbUt0NTZWdUltTHcyZTNZcjFwdVZyN2pTSVJuV2hRTkN5MW1JWEZfb0ZiTUNhRHdiOTlYQlVwMy1uYlduQ05ScjVLY3JiYWtvREExMkZFMFliSlRwWXFhaVdYSWI5RV9qQW43NTF3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. [회원사/동향] 카카오 자율주행 트럭, 내년 제주서 달린다
+13. 노경만 의원, 지능형교통체계 기반 광역 교통정보센터 구축 촉구
+   - 분야: 신호·관제 / 게재일: 2026-12-14 / 매체: 뉴스미터
+   - 원문: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zTk95Q09mdVNacGVibEV5d1BUclZEQ19mclZPcEhJc3REZTFtaWtON2JSMEwtNHJDc05haC1Jc1NLNWtPQkJSdC1jM2JmclF6?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+14. [회원사/동향] 카카오 자율주행 트럭, 내년 제주서 달린다
    - 분야: 자율주행 / 게재일: 2026-12-11 / 매체: ITS Korea
    - 원문: https://www.hankyung.com/article/2026121150841?utm_source
 
-14. [회원사/동향] 쏘카, 자율주행 데이터 사업 본격화…미래 먹거리 확보 속도
+15. [회원사/동향] 쏘카, 자율주행 데이터 사업 본격화…미래 먹거리 확보 속도
    - 분야: 자율주행 / 게재일: 2026-12-11 / 매체: ITS Korea
    - 원문: https://www.sentv.co.kr/article/view/sentv202612110108
-
-15. 한국도 통신·도로·안전·산업 ′한 팀′ C-ITS 필요
-   - 분야: C-ITS·V2X / 게재일: 2026-12-10 / 매체: www.autoelectronics.co.kr
-   - 원문: https://news.google.com/rss/articles/CBMidEFVX3lxTE9CUnVwbnRUc1U4cERoSDgyaWZGY01MR1FrdFF5Nl9IRWtCRGxMWk5tazJ0eXJzMU1xVXlKcDNsODloU0toSGVkZ0tXT05FclNObGJhTnFfbjU5b3hQTFdLWkQ5OHJGSFBETUo4NzdmLXY2V2lX?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 16. 中·日·印, 차량·도로 통신망 구축 속도…한국 C-ITS 제도화 시급
    - 분야: C-ITS·V2X / 게재일: 2026-12-13 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iNkZodk5JYXZJYnhocTFNRjU4RFNFaXNxY2h5WmxVRk9wLTNKb21HcTk4Z0M3OEdMT1RoQ1pVMEM3VU8xMmpJVWFDNHVLUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 서울, 미국·중국 이어 운전자 없는 자율주행택시 운행…"상암서 시작"
-   - 분야: 자율주행 / 게재일: 2026-12-13 / 매체: YTN
-   - 원문: https://news.google.com/rss/articles/CBMidkFVX3lxTE94bGZBenhTQ2dMYzgzWDdtaUhGSy1mdFpsWEwzYTFYWUt1ekllRHdMbUNCQmI4V09OWlFJd3FZUVpyN0E0b3JvSnIxdlZCU2Q0aUFsd0E3SHJkeEprUGlYdEk3Ml9OQzV4eGwtaEFjT0N2bUctR3c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-18. [스타트업 안테나] 라이드플럭스 운전석 무인 자율주행택시 운행·알리타메드 14억원 투자유치…위로보틱스 신형 휴머노이드 공개
+17. [스타트업 안테나] 라이드플럭스 운전석 무인 자율주행택시 운행·알리타메드 14억원 투자유치…위로보틱스 신형 휴머노이드 공개
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOeUJ1RVZZOXNnVW5FQUwxWnJMeDFEcTFMbUZScy1OV19icTRBZ0RzYktnY3hQU2szTGJEUzJyRVBHTnJ1TXkyME1uTG9aTWlrMWtqZkZpelZVTW5aUVQ0UGNWaE40ako1dzA4YVg5bGREbVRXS3NWdWtLaU5aeEo1TjhtR3ZwUXpIM2xsUms5S2Z6cFNReDlOY1BpazJsWXNMX1BDbzhLOExuMm1uZmJpRnhPUUtpRmZpWWRrbVVnRHVnZlhWUFNfSVJJQjFOeVVZVURDbXFqOXk2MDB2NWx2eVVFS2t1YjJwc3kzR2M0MGtMYlFXV2VlOGM1MnZETk1lZGZuVFBUVDBfdzFILUNpaS11c1pkMmswRGQtSzh2TG8tQmhaWjhKRTNVSG9BMU84V1FSd3BaSHF5cW1GbWhndHJn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. "자율주행부터 HBM까지"…연세대, AI 반도체 인재 양성 속도 ↑
-   - 분야: 자율주행 / 게재일: 2026-12-09 / 매체: 머니투데이
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE51d2VvTmMzV2E5OFNrWmlqdnE3Y1c0MW9ESzctT0FFcWlQbExlOVVxUnplTGZWT25BMW1JT28wTjdRUFM5cm53aERFQkUzN0xHTGduUTJhNEpoNHFxYVNack9JbmpkdkJEcmfSAW9BVV95cUxOUlpLMGpPVEJpVndId3Q3RHpTRE1Ebm5VNXc1Vmt0eEZFaWJuWEptNklKSkU1M3pJdkpxbWtGNHk5ZmdFcnMwc1hpM25jdnIyU3NyV0JWWGluM2dWSjVYb25lS1N5M1lFbkJzanZET1U?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+18. 서울시, 15일부터 상암서 '운전석 없는' 자율주행택시 운행…시민 누구나 무료
+   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 톱뉴스
+   - 원문: https://news.google.com/rss/articles/CBMib0FVX3lxTE1yejVXX3RvRTFrSUZGaENoaHNfZElSdlJVSjRoLTRtY1pzUW1qWmV5QWZkQlNJUXlHMDFzdWRHTkc5TEliV21RQXpGdllBVUs4RWtld2RlMGNObjJEVnRjRXpkQVljZi1SNXZ0UGtUUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
+19. [스타트업 안테나] 오토노머스에이투지 日 전략적 투자 유치, 마스오토 자율주행 화물운송 개시 등
    - 분야: 산업·투자 / 게재일: 2026-12-09 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTldORDZGWDZoZzlQaXdfZjVkelNwYXR6ZU55ZkhuMUhMTURvSVl3c2s2NHJZYVN6UGFua1dSNnFhODdVcXJFb0Qydmd4MWt3M2pZcV9LMzJHX1VIMVlTMk9rY1FWTXBLU1dhZWdtMUJ2SEh2cVFPc1pPMWxpWFhRZGlEZ2t5OUNQSjhVdnNNbVo4VEhJTlVPMUp4WGlVQXRMeTFZcjhHd3g0WHJ5c0RpVGdSQVJRaGNacTBmcGRsT1I2ZDkzNWZBZnV0d1NMNjktVFhlWms1S3ZMb3ZLamNuVlJzLVBmM3kzeHkyUThrSTZBY1Q3a3dFXzdTenVkUTg3NktBY0ZLelVGU3JGTXM5TlB5dkNzVmFxbVUyZzJnUm1RbWhjMFA2NmtwMTlNVTBtbVdMR0tmNmJkNkdQOVRQRDd3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁
+   - 분야: 자율주행 / 게재일: 2026-12-12 / 매체: 데일리25
+   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVG42aDNvam5mLW1tS1ZZYTVZZEg0QWQ2OFZObFhMM2l0ZGZZd1JoMzJCMV9fVUlNSG4xOFNSVUI5Uzg2NnhIamZKWE5fellaYk1acUZSOC04b0VGQW5sMDF4enlyR0N4ZTh0NU9R?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
