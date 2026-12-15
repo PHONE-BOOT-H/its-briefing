@@ -178,8 +178,8 @@
   "score_hits": [
    "자율주행",
    "모빌리티",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -215,8 +215,8 @@
   "score_hits": [
    "자율주행",
    "수요응답",
-   "교통",
-   "택시"
+   "택시",
+   "교통"
   ],
   "already_posted": false,
   "collector": "news",
@@ -252,8 +252,8 @@
   "score_hits": [
    "자율주행",
    "레벨4",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -290,8 +290,8 @@
   "score_hits": [
    "자율주행",
    "실증",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -328,8 +328,8 @@
   "score_hits": [
    "자율주행",
    "레벨4",
-   "교통",
-   "택시"
+   "택시",
+   "교통"
   ],
   "already_posted": false,
   "collector": "news",
@@ -620,6 +620,42 @@
   "score_hits": [
    "자율주행",
    "모빌리티",
+   "택시"
+  ],
+  "already_posted": false,
+  "collector": "news",
+  "first_seen": "2026-12-16",
+  "notes": null
+ },
+ {
+  "schema_version": 3,
+  "id": "news-fdc47d867e38",
+  "kind": "news",
+  "board": "P",
+  "source": "Google News",
+  "type": "국내동향",
+  "country": null,
+  "country_ko": null,
+  "title": "[Pocus 심층 분석] 상암 무인 자율주행택시 셔클 무료 탑승… 레벨4 로보택시, 안전한가",
+  "media": "패트론타임스",
+  "org": "패트론타임스",
+  "media_host": "patrontimes.co.kr",
+  "category": "자율주행",
+  "flag": null,
+  "pinned": null,
+  "published": "2026-12-15",
+  "deadline": null,
+  "budget": null,
+  "ref_no": null,
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ERThBNy0wOW5ESzlxX1NfNGc1Q2JrMTVMR0pBRTR5VFV0WnhOTXJIUlpXTWMxZlEwTnNvSldFaTFReTZmUVljUThRdTBzX1JobUxF?oc=5",
+  "cpv": [],
+  "orig_link": null,
+  "orig_published": null,
+  "stale": null,
+  "score": 38,
+  "score_hits": [
+   "자율주행",
+   "레벨4",
    "택시"
   ],
   "already_posted": false,
@@ -1331,8 +1367,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1368,8 +1404,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1405,8 +1441,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1442,8 +1478,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1479,8 +1515,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1515,8 +1551,8 @@
   "score": 29,
   "score_hits": [
    "자율주행",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -1754,41 +1790,6 @@
   "budget": null,
   "ref_no": null,
   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoc09HOWdXcnZNXzNZMWxBUE9xeEtIWUdFUkE2N3o4aF82WUVPazFUYXJ2N2xqMEI0RkVQd0dHWEx5UlZudmhCLXF6SQ?oc=5",
-  "cpv": [],
-  "orig_link": null,
-  "orig_published": null,
-  "stale": null,
-  "score": 26,
-  "score_hits": [
-   "자율주행",
-   "택시"
-  ],
-  "already_posted": false,
-  "collector": "news",
-  "first_seen": "2026-12-16",
-  "notes": null
- },
- {
-  "schema_version": 3,
-  "id": "news-082bfe2f500d",
-  "kind": "news",
-  "board": "P",
-  "source": "Google News",
-  "type": "국내동향",
-  "country": null,
-  "country_ko": null,
-  "title": "무인 자율주행택시 시대, 현대차 셔클 15일 개시 [뉴스Q]",
-  "media": "스포츠Q",
-  "org": "스포츠Q",
-  "media_host": "newsq.co.kr",
-  "category": "자율주행",
-  "flag": null,
-  "pinned": null,
-  "published": "2026-12-15",
-  "deadline": null,
-  "budget": null,
-  "ref_no": null,
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nZFM4NHJ4WXhLcEpKdEc0aHZreGVLalhQeEZRUkFHallqRDcwVzBYeHdQQzZkb0ZxTEpEOENkTFhVWTJMRUlELVNQMzMtNkRSVGltalZhTVJpVkpVSTI3c0VUYzhSVUxTRUE?oc=5",
   "cpv": [],
   "orig_link": null,
   "orig_published": null,
@@ -2325,8 +2326,8 @@
   "score": 21,
   "score_hits": [
    "레벨4",
-   "운전",
-   "택시"
+   "택시",
+   "운전"
   ],
   "already_posted": false,
   "collector": "news",
@@ -2440,14 +2441,14 @@
  },
  {
   "schema_version": 3,
-  "id": "news-5dee99161c9c",
+  "id": "news-bec2f7267631",
   "kind": "news",
   "board": "P",
   "source": "Google News",
   "type": "국내동향",
   "country": null,
   "country_ko": null,
-  "title": "[단독] ‘타면 할인’ 쏘카 수집차...자율주행 데이터 모은다",
+  "title": "자율주행 데이터 수집용 쏘카 … 고객이 빌려 타면 '요금 할인'",
   "media": "매일경제",
   "org": "매일경제",
   "media_host": "mk.co.kr",
@@ -2458,7 +2459,7 @@
   "deadline": null,
   "budget": null,
   "ref_no": null,
-  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wTmYtWV9SSW1jSTNIVHBrQ0gxbkJUY19LTnNaRzhzWGpVV2tJcTgxSkQxX0V1dmN5Sm96RDFQM0RzeVZELWtqeU53VF9QUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1M2l6bFFiNUxfV2swcTNzRno4aTZVSGdKbHExQlBubkMxWXZqU3d4bnJKbXk1QnpaNEpKX3hYZWMtM3hwZzBHSVl5cWdQVllWLW5wcXR3?oc=5",
   "cpv": [],
   "orig_link": null,
   "orig_published": null,
@@ -2469,7 +2470,7 @@
   ],
   "already_posted": false,
   "collector": "news",
-  "first_seen": "2026-12-11",
+  "first_seen": "2026-12-16",
   "notes": null
  },
  {
@@ -3044,7 +3045,7 @@
   "deadline": null,
   "budget": null,
   "ref_no": null,
-  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMkhROW1PYzI3aDBJT3lfUjlaUFdMaVo5X2xXVzdreHJjXzc4WUxTa21MVGJ4ZEJXQWNTbnFKWVZYUE9zQnVpUFVBcjRHLXBaUXhKRzlHVFRlVlFjQTdobzlTTzEyLVFsdEloLXZyaEh2VGlFOFBEOUtKS1AxWUZvMDdmb2VQM1dXOVgwRUVFSGxvcEtzbFk4cUVWSk1uRXRyZ3JlOXZTNW0zS3llbldubkJOSmd1cTFoWEJfaTIwN1hsYXVhZy1KWW5SaUNxNFRoekJzY2xpdzhIRUtUbEtlT3VHdkg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTBJVjhuX2hHNmdqbU0xWmFTMG14UEczb2U2RTRmeE12UjBxMVRFa2tucnFxMHYwamoxX0VwVGt3WnNBbU9KQ3FPbU1JMWhjd1d5QnQ5MVdoOGZGOW1vbk1pdGNqU1diQktBQVhQTmZpMUk5VmhmZjlYQkxMVmt0SDByaGJJZmljQTNxOVNmMl94cThsV081WjYxX28wbXZHQi13ZG1IdnhUam42dnBFdV9lajZ5NHgwQWgyN2dteDJaVHMtendYcGdVVXlnUDcyMENCeUt5cnlVMEs5Ny1NdUxPejg?oc=5",
   "cpv": [],
   "orig_link": null,
   "orig_published": null,
@@ -3127,41 +3128,6 @@
   "already_posted": false,
   "collector": "news",
   "first_seen": "2026-12-11",
-  "notes": null
- },
- {
-  "schema_version": 3,
-  "id": "news-3343544ff695",
-  "kind": "news",
-  "board": "A",
-  "source": "Google News",
-  "type": "해외기사",
-  "country": null,
-  "country_ko": null,
-  "title": "ITMAX bags RM520.7m contract to extend Iskandar Puteri surveillance system until 2046",
-  "media": "The Edge Malaysia",
-  "org": "The Edge Malaysia",
-  "media_host": "theedgemalaysia.com",
-  "category": "신호·관제",
-  "flag": null,
-  "pinned": null,
-  "published": "2026-12-14",
-  "deadline": null,
-  "budget": null,
-  "ref_no": null,
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rNDJUaXZSM2JXc2g3WEYwRkJiRFBSRmhsdWxqbVlmM09mNnJZN1ZYdmlfLXJ1X1pSM0hKcGJHVkV1RVN5MWpkeW1yWkZteE45?oc=5",
-  "cpv": [],
-  "orig_link": null,
-  "orig_published": null,
-  "stale": null,
-  "score": 18,
-  "score_hits": [
-   "surveillance",
-   "contract"
-  ],
-  "already_posted": false,
-  "collector": "news",
-  "first_seen": "2026-12-14",
   "notes": null
  },
  {
@@ -4579,6 +4545,40 @@
  },
  {
   "schema_version": 3,
+  "id": "news-7e903935aacd",
+  "kind": "news",
+  "board": "A",
+  "source": "Google News",
+  "type": "해외기사",
+  "country": null,
+  "country_ko": null,
+  "title": "City Council commits to fund a $5.3 million AFSCME labor and trades contract",
+  "media": "The Alexandria Brief",
+  "org": "The Alexandria Brief",
+  "media_host": "alexandriabrief.com",
+  "category": "기타",
+  "flag": null,
+  "pinned": null,
+  "published": "2026-12-14",
+  "deadline": null,
+  "budget": null,
+  "ref_no": null,
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0Q4dXhXRUdQblJNWG9LLUJvbUZxVU9vblpRdko0Rno3aEljR095YWlTVkNpc2hiZzUxRFlaS2NxejAxZFFTcUttUXkwLWo3dnUzbzcwM3ExcUd6VmdHNDNGUGRNRFFuSEMwSUQwUnZVRjZWZzRJaWRielRlWmU0TFZ1MVh4RFNqaVUySTNxd3puTXJQaFB0ekFUSUtDWEhUUDY2ZTVheVJSM29u?oc=5",
+  "cpv": [],
+  "orig_link": null,
+  "orig_published": null,
+  "stale": null,
+  "score": 12,
+  "score_hits": [
+   "contract"
+  ],
+  "already_posted": false,
+  "collector": "news",
+  "first_seen": "2026-12-16",
+  "notes": null
+ },
+ {
+  "schema_version": 3,
   "id": "news-7fed65127937",
   "kind": "news",
   "board": "B",
@@ -5486,8 +5486,8 @@
   "ref_no": null,
   "link": "https://itskorea.kr/boardDetail.do?type=9&idx=24872",
   "cpv": [],
-  "orig_link": null,
-  "orig_published": null,
+  "orig_link": "https://ukrmedia.news/en/science-tech/uber-invests-250m-in-rivian-autonomous-vehicles/",
+  "orig_published": "2026-12-14",
   "stale": null,
   "score": 12,
   "score_hits": [

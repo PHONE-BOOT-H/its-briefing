@@ -86,7 +86,7 @@
 
 18. Motorists travel along the Barrierless Pilot Test Lane at the CAVITEX Parañaque Toll Plaza on Friday, as authorities test a new toll collection system designed to ease traffic congestion. The initiative is part of a six-month trial that seeks to make tollway transactions faster and more efficient, allowing vehicles with valid RFID stickers and sufficient account balance to pass through designated lanes without stopping at toll barriers. Motorists who use the lanes without an RFID sticker or adequate balance may be penalized with a P1,000 fine per violation. The pilot program will run until June 2027 and will be implemented at selected toll plazas along major expressways. (Photos by Edd Gumban/The Philippine STAR)
    - 분야: 요금·통행료 / 게재일: 2026-12-11 / 매체: Facebook
-   - 원문: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMkhROW1PYzI3aDBJT3lfUjlaUFdMaVo5X2xXVzdreHJjXzc4WUxTa21MVGJ4ZEJXQWNTbnFKWVZYUE9zQnVpUFVBcjRHLXBaUXhKRzlHVFRlVlFjQTdobzlTTzEyLVFsdEloLXZyaEh2VGlFOFBEOUtKS1AxWUZvMDdmb2VQM1dXOVgwRUVFSGxvcEtzbFk4cUVWSk1uRXRyZ3JlOXZTNW0zS3llbldubkJOSmd1cTFoWEJfaTIwN1hsYXVhZy1KWW5SaUNxNFRoekJzY2xpdzhIRUtUbEtlT3VHdkg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+   - 원문: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTBJVjhuX2hHNmdqbU0xWmFTMG14UEczb2U2RTRmeE12UjBxMVRFa2tucnFxMHYwamoxX0VwVGt3WnNBbU9KQ3FPbU1JMWhjd1d5QnQ5MVdoOGZGOW1vbk1pdGNqU1diQktBQVhQTmZpMUk5VmhmZjlYQkxMVmt0SDByaGJJZmljQTNxOVNmMl94cThsV081WjYxX28wbXZHQi13ZG1IdnhUam42dnBFdV9lajZ5NHgwQWgyN2dteDJaVHMtendYcGdVVXlnUDcyMENCeUt5cnlVMEs5Ny1NdUxPejg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 19. Wood wins contract for Iraq’s first LNG terminal
    - 분야: 산업·투자 / 게재일: 2026-12-11 / 매체: MEED
