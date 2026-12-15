@@ -1703,10 +1703,11 @@
    "enforcement",
    "전문지"
   ],
-  "already_posted": false,
+  "already_posted": true,
   "collector": "news",
   "first_seen": "2026-12-08",
-  "notes": null
+  "notes": null,
+  "posted_how": "link"
  },
  {
   "schema_version": 3,
@@ -3992,10 +3993,11 @@
   "score_hits": [
    "traffic light"
   ],
-  "already_posted": false,
+  "already_posted": true,
   "collector": "news",
   "first_seen": "2026-12-04",
-  "notes": null
+  "notes": null,
+  "posted_how": "media"
  },
  {
   "schema_version": 3,

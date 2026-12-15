@@ -1201,5 +1201,86 @@
   ],
   "title": "[영국] TTF, 도로변 ITS 설비 운영·유지관리 지침 전면 개정",
   "tokens": []
+ },
+ "m16277": {
+  "date": "2026-12-15",
+  "links": [
+   "https://www.romania-insider.com/_next/image?url=https%3A%2F%2Fapi.romania-insider.com%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcovers%2Fbucharest-secures-ron-85-mln-eu-funding-smart-1796373275220.jpg&w=828&q=75",
+   "https://www.romania-insider.com/business/bucharest-secures-ron-85-mln-eu-funding-smart"
+  ],
+  "title": "[루마니아] 부쿠레슈티, 92개 교차로 스마트 신호체계에 EU 지원금 8,500만 레이 확보",
+  "tokens": []
+ },
+ "m16278": {
+  "date": "2026-12-15",
+  "links": [
+   "https://admobility.gov.ae/en/news/gitex-2026"
+  ],
+  "title": "[아랍에미리트] 아부다비, AI 기반 통합 교통관리 플랫폼 정식 가동",
+  "tokens": []
+ },
+ "m16279": {
+  "date": "2026-12-15",
+  "links": [
+   "https://newsonair.gov.in/government-announces-fivefold-penalty-for-toll-fee-evasion-under-mlff/"
+  ],
+  "title": "[인도] 무정차 통행료 고의 회피에 통행료 5배 추가 제재 추진",
+  "tokens": [
+   "fastag"
+  ]
+ },
+ "m16280": {
+  "date": "2026-12-15",
+  "links": [
+   "https://paultan.org/2026/12/08/jpj-aebs-lorries-hs-wim-speed-limiters/"
+  ],
+  "title": "[말레이시아] 주행 중 화물차 무게 측정해 과적 감지…자동단속 시스템 시험 진행",
+  "tokens": []
+ },
+ "m16281": {
+  "date": "2026-12-15",
+  "links": [
+   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjgb2xe5vThRmIboWqhtX2kj6tN6Aobgj2myGJ8n2LaKg4mHINxOGMSwFf&s=10",
+   "https://www.thestar.com.my/news/nation/2026/12/07/toll-evaders-face-arrest-legal-action-under-mlff-system-senate-told"
+  ],
+  "title": "[말레이시아] 무정차 통행료 도입 위한 법 개정 준비…미납·회피 제재 근거 검토",
+  "tokens": []
+ },
+ "m16282": {
+  "date": "2026-12-15",
+  "links": [
+   "https://www.thestatesman.com/india/delhi-mcd-launches-barrier-free-toll-system-at-ghazipur-to-ease-traffic-1503674322.html"
+  ],
+  "title": "[인도] 델리, 가지푸르 진입로 무정차 통행료 징수 개시…154곳으로 확대 추진",
+  "tokens": []
+ },
+ "m16283": {
+  "date": "2026-12-15",
+  "links": [
+   "https://www.eldiariodechihuahua.mx/estado/2026/dec/13/ya-esta-contratado-el-proyecto-de-semaforos-inteligentes-continuara-en-2027-865591.html"
+  ],
+  "title": "[멕시코] 치와와시, 297개 교차로 스마트 신호체계 구축 착수",
+  "tokens": []
+ },
+ "m16284": {
+  "date": "2026-12-15",
+  "links": [
+   "https://www.itsinternational.com/388-tattile-cameras-power-greeces-first-automated-red-light-enforcement-project/"
+  ],
+  "title": "[그리스] 아티카 100여 개 교차로에 자동 신호위반 단속 시스템 가동",
+  "tokens": [
+   "tattile"
+  ]
+ },
+ "m16285": {
+  "date": "2026-12-15",
+  "links": [
+   "https://www.hojeemdia.com.br/minas/pedagio-free-flow-entra-em-operac-o-em-nove-pontos-das-brs-116-e-251-em-minas-1.1144495"
+  ],
+  "title": "[브라질] 미나스제라이스주, BR-116·251 9곳에 무정차 통행료 징수 도입",
+  "tokens": [
+   "ecovias",
+   "gerais"
+  ]
  }
 }
