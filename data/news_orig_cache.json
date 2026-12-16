@@ -5753,7 +5753,7 @@
   "body": "산업통상부 국가기술표준원(이하 국표원)은 기존 내연기관 중심에서 소프트웨어 중심의 자동차(SDV, Software Defined Vehicle) 전환을 뒷받침하기 위해 차량 내 소프트웨어와 하드웨어를 연결하는 애플리케이션 인터페이스(API) 국가표준(KS) 7종의 제정을 추진한다고 밝혔다. 국가표준안은 이해관계자의 의견수렴을 위해 12월 15일(화)부터 60일간 예고고시 후 내년 상반기에 제정될 예정이다. 과거 피처폰에서 스마트폰으로 재편된 휴대전화 시장처럼, 오늘날 자동차 산업에서도 ‘바퀴 달린 스마트폰’으로 불리는 소프트웨어 중심의 자동차(SDV)로의 전환은 거스를 수 없는 대세가 되고 있다. SDV로의 성공적인 전환을 위해서는 개방형 생태계 속에서 다양한 기업의 부품과 소프트웨어가 유기적으로 연계되어야 하는데, 이를 가능하게 하는 핵심 기반이 애플리케이션 인터페이스(API) 표준이다. 이에 국표원은 지난해 11월 현대차, 삼성전자, LG전자 등 국내 대표기업을 비롯한 65개 기업과 6개 연구소 등이 참여하는 「SDV 표준화 협의체」를 구성·운영하면서 API 표준 개발을 추진해 왔고 7종의 국가표준안을 도출해 냈다. 아울러 국표원은 「SDV 표준화 협의체 총회」를 12월 15일(화) 개최하고 다양한 이해관계자들과 제정할 표준안을 공유하는 한편, SDV 기술 동향과 향후 표준화 방향에 대해 논의할 예정이다. 박종섭 표준정책국장은 “이번 소프트웨어 중심의 자동차에 필요한 API 국가표준(안)은 SDV 표준화 협의체 출범 이후 산업계와의 협력을 통해 마련한 실질적인 성과”라며, “앞으로도 산업계의 수요를 바탕으로 위치·주행 관리, 안전·보안 기능 등 SDV 전환에 필요한 API 표준 등을 계속 개발해 나가겠다”고 밝혔다. 산업통상부 국가기술표준원(이하 국표원)은 기존 내연기관 중심에서 ",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172542/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24859": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -5789,7 +5789,7 @@
   "body": "- 산업부 차관, 현대차에 ➊가격 경쟁력 ➋생태계 상생 ➌자율주행 기술 3대 당부 - 전기차 생태계 경쟁력 강화 및 車부품기업의 로봇·방산 등 신산업 전환 위한 MOU 2건 체결 산업통상부(장관 김정관, 이하 산업부) 박동일 차관은 12월 14일(월) 현대자동차그룹(이하 현대차) 본사를 방문하여 전기차 생산세액공제 도입을 계기로 가격 경쟁력 제고와 생태계 상생, 핵심기술 투자·혁신을 당부하고, 현대차·유관기관과 전기차 생태계 경쟁력 강화 및 부품기업의 신산업 전환을 위한 2건의 업무협약을 체결했다. 이번 방문은 생산세액공제 도입 효과가 완성차뿐 아니라 소비자와 부품업계 등 전기차 생태계 전반으로 확산되도록 업계의 노력을 요청하고 정부의 지원 의지를 전달하기 위해 마련됐다. 박동일 차관은 현대차 성 김 사장과의 면담에서 “전기차는 국내 점유율 50%도 장담할 수 없는 위기 상황으로, 향후 2~3년이 우리 전기차의 미래를 좌우할 골든타임”이라며, “이것으로 끝이 아니라 이제 시작인 만큼, 생산세액공제를 마중물 삼아 반전의 계기를 만들어야 한다”고 강조했다. 박 차관은 현대차에 ▲적극적인 가격 경쟁력 제고를 통한 소비자 부담 경감, ▲8.5조원 상생계획의 속도감 있는 이행과 부품기업의 미래차·로봇 등 신산업 전환 지원, ▲자율주행 등 핵심기술에 대한 과감한 투자·혁신을 통한 선도기업과의 격차 축소 등 세 가지를 당부했다. 이에 성 김 사장은 정부와 국회에 감사를 표하며, 전기차 생산세액공제 도입을 계기로 소비자 부담 경감, 협력사 상생 등 생태계 지원, 자율주행 등 기술 경쟁력 강화에 힘쓰겠다고 밝혔다. 이어 열린 협약식에서 산업부와 한국자동차모빌리티산업협회, 현대차는 「전기차 생태계 경쟁력 강화 이행 MOU」를 체결했다. 현대차는 자체 경쟁력 제고와 생태계 지원을, 협회는 중견 3사 등 ",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172538/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24865": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -5819,7 +5819,67 @@
   "body": "- 행안부‧경찰청‧교육청·한국도로교통공단 합동 점검으로 개선사항 395건 발굴 - 보도 확장, 운전자 서행 유도, 안전시설 보강 등 현장 맞춤형 개선 추진 행정안전부(장관 윤호중)는 경찰청, 교육청, 지방정부, 한국도로교통공단과 함께 어린이·고령자 보행사고 다발지역을 점검하고, 그 결과를 바탕으로 안전시설 보강 등 교통환경 개선을 추진한다고 밝혔다. 행정안전부는 10월 14일부터 11월 13일까지 어린이·고령자 보행사고가 잦은 초등학교와 전통시장 주변 등 67개소*를 점검하고, 사고원인과 현장 여건을 분석해 개선사항 395건을 발굴했다. * 어린이 사고다발지(초등학교) 18개소 + 고령자 사고다발지(전통시장 등) 49개소 앞서 행정안전부는 최근 3년간 차량 간 사고를 포함해 어린이 교통사고가 잦았던 어린이 보호구역 93개소를 지난 6월 29일부터 7월 31일까지 점검한 바 있다. 이번 점검에서는 분석기간을 5년으로 넓혀 어린이 보행사고가 반복된 18개소를 추가하고, 고령자 보행사고 다발지역 49개소를 함께 점검했다. 점검 결과, 일부 지역에서는 보도가 좁아 보행자가 차도로 내려와 걷거나 횡단보도 앞에 보행자가 기다릴 공간이 부족했다. 밤에 횡단보도가 잘 보이지 않거나 주정차 차량이 시야를 가리는 곳도 있었다. 또한 차량의 속도를 낮추기 위한 안전시설이 부족해 과속으로 인한 사고가 반복해 일어나는 곳도 확인됐다. 합동점검반은 이러한 사고원인과 위험요인 분석을 바탕으로 유사 사고를 예방하기 위한 개선방안 395건을 마련했다. 도로환경 정비 분야에는 보도 신설 등 보행공간 확보, 안전표지·노면표시 정비, 횡단보도 위치 조정, 보행자 우선도로 지정 등이 포함됐다. 차량이 완전히 빠져나간 뒤 보행자가 건널 수 있도록 횡단보도 보행 녹색신호를 2~3초 늦게 켜는 신호체계 개선도 담았다. 과속·주",
   "date": null,
   "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131720",
-  "tries": 2
+  "tries": 3
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24880": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-16",
+  "link": "https://www.electimes.com/news/articleView.html?idxno=376109",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24881": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-15",
+  "link": "https://www.hankookilbo.com/news/article/A2026121517350001927",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24882": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-16",
+  "link": "https://www.sedaily.com/article/20127155",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24883": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-15",
+  "link": "https://www.boannews.com/news/articleView.html?idxno=148003",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24884": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-15",
+  "link": "https://www.mt.co.kr/future/2026/12/15/2026121510305064178",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24885": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-16",
+  "link": "https://www.newstap.co.kr/news/articleView.html?idxno=340170",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24886": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.news1.kr/local/daegu-gyeongbuk/6387724",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24888": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131758",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24889": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092742",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=24902": {
+  "body": "- 국내외 10개 차종 평가… 종합평가 25개 항목, 전기차 별도 2개 항목 - 운전자 졸음·부주의 감지 및 전기차 충돌 후 배터리 안전성 평가 신설 □ 국토교통부(장관 홍지선)와 한국교통안전공단(이사장 정용식) 자동차안전연구원은 국민이 자동차를 구매할 때 안전성 정보를 활용할 수 있도록 12월 15일 국내외 10개 차종의 2026년 자동차안전도평가 결과를 공개했다. BMW iX3, 기아 셀토스, 아우디 A6는 종합 1등급을 받았다. * K orean N ew C ar A ssessment P rogram : 법적 기준보다 높은 수준으로 평가하고 그 결과를 공개해 제작 차량의 안전도 향상을 유도하는 정부 주도 평가 프로그램 ㅇ 올해는 국내·외 자동차 10개 차종을 대상으로 ▲충돌 안전성 ▲외부통행자 안전성 ▲사고예방 안전성 등 3개 분야 25개 항목과 전기차 안전성 분야 2개 항목을 평가했다. ㅇ 10개 차종에 대한 평가가 끝날 때마다 자동차안전도평가 누리집(www.kncap.org)과 유튜브, 인스타그램을 통해 수시 공개해 왔고, 이번에 종합 결과를 발표했다. * 전기자동차 6종(현대 ST1, 기아 PV5, BYD 돌핀, 폴스타 폴스타4, 볼보 EX30, BMW iX3), 내연기관차 4종(기아 셀토스, 벤츠 GLC300, 토요타 RAV4, 아우디 A6) □ 특히, 올해부터 운전자 부주의와 전기차 하부 충돌에 따른 화재 위험을 평가하는 항목을 새롭게 도입했다. ㅇ 첨단운전자보조시스템이 장착된 자동차가 늘어남에 따라 운전자의 졸음이나 전방주시 태만을 감지해 경고하는 '운전자상태모니터링장치'* 평가를 새롭게 도입했다. * 운전자가 졸거나 전방을 제대로 주시하지 않는 등 운전에 집중하지 못하는 상황을 자동차가 스스로 감지하고 운전자에게 경고하는 기능을 평가 ㅇ 또한, 전기자동차가 도로 연석",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092734",
+  "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -9125,13 +9185,13 @@
   "body": "Intelligent transport systems (ITS), cameras, sensors and control centres which cities use to manage their roads, have been good at recording what happens in traffic. Artificial intelligence (AI) is now teaching them to anticipate it. Across Asia and the Pacific, cities are adding AI to the ITS they already operate. This helps shorten journeys, speed up emergency response and make streets safer without building new roads...중략... [아시아의 여러 도시들은 교통 시스템이 상황을 예측하도록 훈련시키고 있습니다.] 도시들이 도로 관리에 사용하는 지능형 교통 시스템(ITS), 즉 카메라, 센서 및 관제 센터는 교통 상황을 기록하는 데는 탁월했지만, 이제 인공지능(AI)을 통해 교통 상황을 예측하는 능력까지 갖추게 되었습니다. 아시아 태평양 지역의 여러 도시들은 기존에 운영 중인 ITS에 AI를 접목하고 있습니다. 이를 통해 새로운 도로를 건설하지 않고도 이동 시간을 단축하고, 응급 상황 대응 속도를 높이며, 도로 안전을 강화할 수 있습니다. Intelligent transport systems (ITS), cameras, sensors and control centres which cities use to manage their roads, have been good at recording what happens in traffic. Artificial in",
   "date": null,
   "link": "https://www.unescap.org/blog/cities-asia-are-teaching-traffic-systems-anticipate?utm_source=chatgpt.com",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24876": {
   "body": "Kodiak AI, Inc. (\"Kodiak”) (Nasdaq: KDK), a leading provider of Physical AI-powered autonomous vehicle technology, today announced it has launched driverless long-haul trucking service. Inter IKEA Group (“IKEA”) is Kodiak’s first driverless customer and with this launch, Kodiak now conducts driverless operations for them every day between Dallas and Houston, without a human inside the cab...중략... 물리적 AI 기반 자율주행 기술 분야의 선도 기업인 코디악 AI(Kodiak AI, Inc. , \"Kodiak\")(나스닥: KDK)는 오늘 무인 장거리 트럭 운송 서비스를 시작했다고 발표했습니다. 인터 이케아 그룹(Inter IKEA Group, \"IKEA\")은 코디악의 첫 번째 무인 운송 고객이며, 이번 서비스 출시로 코디악은 운전자 없이 댈러스와 휴스턴 구간을 매일 운행하게 되었습니다. Kodiak AI, Inc. (\"Kodiak”) (Nasdaq: KDK), a leading provider of Physical AI-powered autonomous vehicle technology, today announced it has launched driverless long-haul trucking service. Inter IKEA Group (“IKEA”) is Kodiak’s first driverless customer and with this launch, Kodiak n",
   "date": null,
   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24877": {
   "body": "Union road transport minister Nitin Gadkari inspected the Intelligent Pavement Assessment Vehicle (i-PAVe) at Rui Khairi on the Nagpur–Hyderabad National Highway on 12 December 2026. The vehicle is designed to assess pavement while travelling at up to 80 km/h, allowing surveys while traffic keeps moving...중략... [MoRTH는 최대 시속 80km로 스캔할 수 있는 i-PAVe 고속도로 검사 차량을 선보였습니다. 인도 도로교통부 장관 니틴 가드카리는 2026년 12월 12일 나그푸르-하이데라바드 국도 루이 카이리에서 지능형 도로 포장 평가 차량(i-PAVe)을 시찰했습니다. 이 차량은 시속 80km까지 주행하면서 도로 포장 상태를 평가하도록 설계되어 차량 통행이 계속되는 상황에서도 조사를 진행할 수 있습니다. Union road transport minister Nitin Gadkari inspected the Intelligent Pavement Assessment Vehicle (i-PAVe) at Rui Khairi on the Nagpur–Hyderabad National Highway on 12 December 2026. The vehicle is designed to assess pavement while travelling at up to 80 km/h, allowing surveys while traffic keeps moving...중략... [MoRTH는 최대 시속 80km로 스캔할 수 있는 i-PAVe 고속도로 검사 차량을 선",
@@ -9149,6 +9209,78 @@
   "body": "Lima necesitaría quintuplicar su red de semáforos modernos, de 800 a al menos 4.000 unidades , para mejorar la circulación vehicular mediante medidas de rápida aplicación, según planteó el especialista chileno en movilidad urbana Andrés Villaseca durante el Foro Internacional de la Movilidad...중략... [리마는 교통 체증을 줄이기 위해 최소 3,200개의 최신 신호등이 부족할 것입니다.] 칠레 도시 교통 전문가인 안드레스 빌라세카는 국제 모빌리티 포럼에서 리마의 차량 교통 흐름을 개선하기 위해서는 현재 800개에서 최소 4,000개로 현대식 신호등 네트워크를 5배 늘려야 하며 , 이러한 조치는 신속하게 시행할 수 있어야 한다고 밝혔습니다. Lima necesitaría quintuplicar su red de semáforos modernos, de 800 a al menos 4.000 unidades , para mejorar la circulación vehicular mediante medidas de rápida aplicación, según planteó el especialista chileno en movilidad urbana Andrés Villaseca durante el Foro Internacional de la Movilidad...중략... [리마는 교통 체증을 줄이기 위해 최소 3,200개의 최신 신호등이 부족할 것입니다.] 칠레 도시 교통 전문가인 안드레스 빌라세카는 국제 모빌리티 포럼에서 리마의 차량 교통 흐름을 개선하기 ",
   "date": "2026-12-14",
   "link": "https://www.infobae.com/peru/2026/12/14/lima-tendria-un-deficit-de-al-menos-3200-semaforos-modernos-para-reducir-el-trafico/?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24890": {
+  "body": "중국 전국자동차표준화기술위원회는 자율주행시스템 시험평가에 활용되는 시나리오의 분류체계를 표준화하기 위해 권고성 국가표준안(20263917-T-339)을 공개했다. 관련 기관 및 전문가를 대상으로 2027년 2월 13일까지 의견수렴을 실시한다. 중국 전국자동차표준화기술위원회는 자율주행시스템 시험평가에 활용되는 시나리오의 분류체계를 표준화하기 위해 권고성 국가표준안(20263917-T-339)을 공개했다. 관련 기관 및 전문가를 대상으로 2027년 2월 13일까지 의견수렴을 실시한다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://zxd.catarc.org.cn/zxd/portal/zqyj/1002?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24891": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-14",
+  "link": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24892": {
+  "body": "[Tesla는 EU 전역에서 운전 보조 소프트웨어를 판매하기 위해 승인을 받았습니다.] [Tesla는 EU 전역에서 운전 보조 소프트웨어를 판매하기 위해 승인을 받았습니다.] Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-15",
+  "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24893": {
+  "body": "The Missing Role of Digital Forensics in Autonomous Mobility 유럽 커넥티드·자율주행 전문 플랫폼인 Connected Automated Driving Europe은 자율주행차 상용화 확대에 따른 디지털 포렌식 기술의 중요성을 제시했다. 소프트웨어 오류, V2X 통신 장애, 사이버공격 등 사고 원인을 규명하기 위해 차량 설계 단계부터 디지털 증거의 수집·보존·분석 체계를 반영하고, 신뢰성 있는 사고조사 및 책임 소재 판단을 지원할 필요성을 강조했다. The Missing Role of Digital Forensics in Autonomous Mobility 유럽 커넥티드·자율주행 전문 플랫폼인 Connected Automated Driving Europe은 자율주행차 상용화 확대에 따른 디지털 포렌식 기술의 중요성을 제시했다. 소프트웨어 오류, V2X 통신 장애, 사이버공격 등 사고 원인을 규명하기 위해 차량 설계 단계부터 디지털 증거의 수집·보존·분석 체계를 반영하고, 신뢰성 있는 사고조사 및 책임 소재 판단을 지원할 필요성을 강조했다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-15",
+  "link": "https://www.connectedautomateddriving.eu/blog/the-missing-role-of-digital-forensics-in-autonomous-mobility/?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24894": {
+  "body": "일본 국토교통성은 교통·물류 분야의 인력 부족, AI·디지털 전환 및 탄소중립에 대응하기 위해 모빌리티 신기술 실용화 추진본부를 신설하고, 12월 17일 제1차 회의를 개최할 예정이다. 육상·해상·항공 분야 간 기술 융합을 촉진하고, 기술개발 기업과 교통사업자 간 연계를 통해 신기술 개발·실증·실용화를 위한 정부 차원의 지원을 강화할 방침이다. 일본 국토교통성은 교통·물류 분야의 인력 부족, AI·디지털 전환 및 탄소중립에 대응하기 위해 모빌리티 신기술 실용화 추진본부를 신설하고, 12월 17일 제1차 회의를 개최할 예정이다. 육상·해상·항공 분야 간 기술 융합을 촉진하고, 기술개발 기업과 교통사업자 간 연계를 통해 신기술 개발·실증·실용화를 위한 정부 차원의 지원을 강화할 방침이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.mlit.go.jp/report/press/sogo17_hh_000216.html?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24895": {
+  "body": "[CAF 이사회 승인 기록적인 자금 조달 라운드 다자간 대출 기관이 19개국의 정부, 기업 및 지역 개발 은행에 대한 자금 조달을 승인했습니다.] [CAF 이사회 승인 기록적인 자금 조달 라운드 다자간 대출 기관이 19개국의 정부, 기업 및 지역 개발 은행에 대한 자금 조달을 승인했습니다.] Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://latinfinance.com/daily-brief/2026/12/14/caf-board-green-lights-record-financing-round/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24896": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-15",
+  "link": "https://thedefensepost.com/2026/12/15/new-zealand-high-speed-ugv/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24897": {
+  "body": "Chỉ thị về tăng bảo đảm an toàn giao thông, chống ùn tắc trong tình hình mới 베트남 정부는 교통안전 강화 및 교통혼잡 완화를 위한 총리 지침(제42/CT-TTg호)을 발표했다. AI·영상관제·데이터 분석 기술을 활용한 교통 모니터링, 위험상황 경고 및 교통법규 위반 단속을 강화하고, 2026~2030년 교통 데이터 및 통합교통운영센터 구축사업을 통해 사전 예방 중심의 지능형 교통관리체계로 전환할 방침이다. Chỉ thị về tăng bảo đảm an toàn giao thông, chống ùn tắc trong tình hình mới 베트남 정부는 교통안전 강화 및 교통혼잡 완화를 위한 총리 지침(제42/CT-TTg호)을 발표했다. AI·영상관제·데이터 분석 기술을 활용한 교통 모니터링, 위험상황 경고 및 교통법규 위반 단속을 강화하고, 2026~2030년 교통 데이터 및 통합교통운영센터 구축사업을 통해 사전 예방 중심의 지능형 교통관리체계로 전환할 방침이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.vietnamplus.vn/chi-thi-ve-tang-bao-dam-an-toan-giao-thong-chong-un-tac-trong-tinh-hinh-moi-post1154750.vnp?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24898": {
+  "body": "Assessing the suitability of artificial intelligence technologies for traffic management in developing cities with evidence from Tashkent (Uzbekistan) 우즈베키스탄 타슈켄트를 대상으로 개발도상국 도시의 AI 기반 교통관리 기술 도입 적합성을 분석한 연구 결과가 발표됐다. 영상분석, 지능형 교통신호 제어, 교통예측, 디지털 트윈 등 6개 AI 기술군을 평가한 결과, 컴퓨터 비전 기반 영상분석 기술의 적용 적합성이 가장 높은 것으로 나타났다. 연구진은 도시별 교통 인프라 및 데이터 확보 여건을 고려한 단계적 ITS 구축의 필요성을 제시했다. Assessing the suitability of artificial intelligence technologies for traffic management in developing cities with evidence from Tashkent (Uzbekistan) 우즈베키스탄 타슈켄트를 대상으로 개발도상국 도시의 AI 기반 교통관리 기술 도입 적합성을 분석한 연구 결과가 발표됐다. 영상분석, 지능형 교통신호 제어, 교통예측, 디지털 트윈 등 6개 AI 기술군을 평가한 결과, 컴퓨터 비전 기반 영상분석 기술의 적용 적합성이 가장 높은 것으로 나타났다. 연구진은 도시별 교통 인프라 및 데이터 확보 여건을 고려한 단계적 ITS 구축의 필요성을 제시했다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-15",
+  "link": "https://link.springer.com/article/10.1007/s44327-026-00449-z?utm_source=chatgpt.com",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24899": {
+  "body": "Three committees of the European Parliament approved draft legislation on ‌Monday that will set local content rules ‌for electric vehicles and other products to be eligible ​for public procurement and support schemes...중략... [EU 의원들은 영국산 전기차와 아시아산 자동차 부품을 '유럽산'으로 포함시키는 방안을 지지했습니다.] 유럽의회 3개 위원회는 월요일 전기 자동차 및 기타 제품이 공공 조달 및 지원 제도의 대상이 되기 위한 현지 부품 사용 규정을 설정하는 법안 초안을 승인했다. Three committees of the European Parliament approved draft legislation on ‌Monday that will set local content rules ‌for electric vehicles and other products to be eligible ​for public procurement and support schemes...중략... [EU 의원들은 영국산 전기차와 아시아산 자동차 부품을 '유럽산'으로 포함시키는 방안을 지지했습니다.] 유럽의회 3개 위원회는 월요일 전기 자동차 및 기타 제품이 공공 조달 및 지원 제도의 대상이 되기 위한 현지 부품 사용 규정을 설정하는 법안 초안을 승인했다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-14",
+  "link": "https://finance.yahoo.com/news/eu-lawmakers-back-including-british-184215070.html?guccounter=2",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24900": {
+  "body": "ITS America Announces M Street Road Safety Technology Pilot with DDOT 미국 ITS 협회(ITS America)는 워싱턴 D.C. 교통국(DDOT)과 협력해 M 스트리트에서 도로교통안전 기술 실증사업에 착수했다. 지능형 카메라, 라이다(LiDAR), 센서 등을 활용해 교차로 내 교통수단 간 상충 및 보행자·자전거 이용자의 사고 위험을 분석하고, 2027년 1월 중순까지 초기 검지 실증을 진행해 능동형 교통안전 기술 도입 방안을 마련할 계획이다. ITS America Announces M Street Road Safety Technology Pilot with DDOT 미국 ITS 협회(ITS America)는 워싱턴 D.C. 교통국(DDOT)과 협력해 M 스트리트에서 도로교통안전 기술 실증사업에 착수했다. 지능형 카메라, 라이다(LiDAR), 센서 등을 활용해 교차로 내 교통수단 간 상충 및 보행자·자전거 이용자의 사고 위험을 분석하고, 2027년 1월 중순까지 초기 검지 실증을 진행해 능동형 교통안전 기술 도입 방안을 마련할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": null,
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=24901": {
+  "body": "LG and T-Mobile Validate Software-Defined Smart Telematics in World's First Driving Test LG전자는 미국 이동통신사 T-Mobile과 협력해 소프트웨어 정의 안테나(SDA) 기반 차량용 스마트 텔레매틱스 기술의 세계 최초 실주행 검증에 성공했다. 미국 시애틀의 5G SA 상용 통신망에서 데이터 전송속도 20% 향상을 확인했으며, 향후 자율주행 및 AI 정의 차량(AIDV)을 위한 차량통신 솔루션 상용화를 추진할 계획이다. LG and T-Mobile Validate Software-Defined Smart Telematics in World's First Driving Test LG전자는 미국 이동통신사 T-Mobile과 협력해 소프트웨어 정의 안테나(SDA) 기반 차량용 스마트 텔레매틱스 기술의 세계 최초 실주행 검증에 성공했다. 미국 시애틀의 5G SA 상용 통신망에서 데이터 전송속도 20% 향상을 확인했으며, 향후 자율주행 및 AI 정의 차량(AIDV)을 위한 차량통신 솔루션 상용화를 추진할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-15",
+  "link": "https://www.prnewswire.com/news-releases/lg-and-t-mobile-validate-software-defined-smart-telematics-in-worlds-first-driving-test-302967381.html?utm_source=chatgpt.com",
   "tries": 1
  }
 }
