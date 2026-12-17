@@ -1203,6 +1203,13 @@
   "impagency": "Public Company RS Roads",
   "total": 85000000.0
  },
+ "P503941": {
+  "borrower": "Republic of Zambia",
+  "closing": "2028-10-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Ministry of Home Affairs and Internal Security ",
+  "total": 30000000.0
+ },
  "P504253": {
   "borrower": "State of Santa Catarina",
   "closing": "2034-03-31",
