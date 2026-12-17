@@ -17,8 +17,8 @@
 등록 게시판: ITS국제협력센터 > 수출정보 > 국가별 ITS 시장정보
 
 1. [태국] Pattaya brings AI into traffic control with smart CCTV and incident detection
-   - 분야: 신호·관제 / 게재일: 2026-12-17 / 매체: ITS Korea
-   - 원문: https://itskorea.kr/boardDetail.do?type=9&idx=24912
+   - 분야: 신호·관제 / 게재일: 2026-12-15 / 매체: ITS Korea
+   - 원문: https://www.pattayamail.com/news/pattaya-brings-ai-into-traffic-control-with-smart-cctv-and-incident-detection-574963
 
 2. [미국] ITS America·워싱턴 D.C. 교통국, 도로교통안전 기술 실증 착수
    - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: ITS Korea
@@ -111,8 +111,8 @@
    - 원문: https://thetracker.co.kr/View.aspx?No=4361168
 
 3. 中·日·印, 차량·도로 통신망 구축 속도…한국 C-ITS 제도화 시급
-   - 분야: C-ITS·V2X / 게재일: 2026-12-17 / 매체: ITS Korea
-   - 원문: https://itskorea.kr/boardDetail.do?type=8&idx=24909
+   - 분야: C-ITS·V2X / 게재일: 2026-12-13 / 매체: ITS Korea
+   - 원문: https://www.etnews.com/20261213000037?utm_source=chatgpt.com
 
 4. [회원사/동향] 오토노머스에이투지, 카메라로 길 찾는 자율주행 AI 공개
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: ITS Korea
@@ -146,17 +146,17 @@
    - 분야: 신호·관제 / 게재일: 2026-12-17 / 매체: ITS Korea
    - 원문: https://www.cstimes.com/news/articleView.html?idxno=732281
 
-12. 국내 최초 운전석 없는 자율주행택시 뜬다…라이드플럭스, 상암서 일반 운행
-   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 뉴스핌
-   - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2MzhjVUVYMFNSWDFOcURJTXVENlJSdklLWFdUUzBrdkdhOEdhaFItVmd3MmJIR3ZWLTZ5SUZ6V2ZaV0Z6a2NVWDhVb2czcEtWNFlUOWpRc2RlNTl6?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+12. 라이드플럭스, 국내 최초 '운전석 비운' 자율주행택시 일반인 대상 운영
+   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: AI타임스
+   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTFBJbzlPdDYtSEd6VWtlYlMyWkhZMndYbEZ3M1BoVFBrVUdmcHhINjlFTXp5bHAwUHFwVEVaazAxeWxZRjd3aXhlRjI3STZFMnhVRnR6cEJqVGFfSHhMMXFxZDdyUkI2LU5JSkE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 13. [스타트업 안테나] 라이드플럭스 운전석 무인 자율주행택시 운행·알리타메드 14억원 투자유치…위로보틱스 신형 휴머노이드 공개
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOeUJ1RVZZOXNnVW5FQUwxWnJMeDFEcTFMbUZScy1OV19icTRBZ0RzYktnY3hQU2szTGJEUzJyRVBHTnJ1TXkyME1uTG9aTWlrMWtqZkZpelZVTW5aUVQ0UGNWaE40ako1dzA4YVg5bGREbVRXS3NWdWtLaU5aeEo1TjhtR3ZwUXpIM2xsUms5S2Z6cFNReDlOY1BpazJsWXNMX1BDbzhLOExuMm1uZmJpRnhPUUtpRmZpWWRrbVVnRHVnZlhWUFNfSVJJQjFOeVVZVURDbXFqOXk2MDB2NWx2eVVFS2t1YjJwc3kzR2M0MGtMYlFXV2VlOGM1MnZETk1lZGZuVFBUVDBfdzFILUNpaS11c1pkMmswRGQtSzh2TG8tQmhaWjhKRTNVSG9BMU84V1FSd3BaSHF5cW1GbWhndHJn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 현대차·기아 '셔클', 상암동 레벨 4 자율주행 택시 플랫폼으로 본격 도입
-   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 서남투데이
-   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVjdQSDd0Z3FBMDN2VHRlSWc3Z3BfdExIR3pQLXNvQ1JIcjU3QS14QXpXUWY3UlZLV1c5UFVCcFhJMjUwUTlJZk5tU0VyeDBPVzgzRWo2aktid00?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+14. 운전석 빈 자율주행 택시 타봤더니…생각보다 '능숙'
+   - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: SBS Biz
+   - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdV9wYkFELVRNNVhBVFFJREVaTDl4MjB6a0dEM2NIdklId2FRdHlsSklDYkVvUE1aLXJGNVYwTnZ4YnlOV0ExWEk5X0ZNUC1NSmQw0gFYQVVfeXFMTzI0dUtpZHZYN19WeGhMdkJGd2x6SW5JQnJxczI1LVlBNHFHYVdibjVYYjhHc2JvUGt1SXM2cWVMWi1hRkpfZEhBWEhGZGRYeHhydDBwSUZ6Nw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 15. 국내 첫 무인 자율주행택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
@@ -174,13 +174,13 @@
    - 분야: 대중교통·물류 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.news1.kr/local/daegu-gyeongbuk/6387724
 
-19. 구리시, 경기도 교통분야 평가 우수... “교통신호ㆍ버스운영 등 탁월”
-   - 분야: 신호·관제 / 게재일: 2026-12-14 / 매체: 한강타임즈
-   - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE5hSGpXOXF4c0N6WjVZZkxvYjJBR2Y4azY3UHJoeFlJZUk2N0J4MnRkdXQ3QTl5c2Q3QkJqbXNLTWVJel9IaEdYREpPUTdfVF9mOGd0SGNzckY0TkZGMGgwd05JOEptS0ZBUkp3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 서울시 "국내 최초 레벨4 무인택시" 상암서 오늘 출발…조수석엔 시험운전자
+19. 서울시 "국내 최초 레벨4 무인택시" 상암서 오늘 출발…조수석엔 시험운전자
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE4zZzJhdWI2eGZJcjhVWmF6ekRXcEtuWFpiVE9RRlNGRzhGeTZWbUF6V2hOUUF0RGlUN0tlSXJleWM2SVp1VXl1ZXNSU1R0SFVmX2o4cTRUVnB3b2JNNldaUmtHelRKT2oyMy1mdnBB?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [국토부/동정자료] 정의경 제2차관, “교통약자도 광역버스를 불편없이 이용하도록 도입 준비에 만전”
+   - 분야: 대중교통·물류 / 게재일: 2026-12-17 / 매체: ITS Korea
+   - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092751
 
 ---
 
