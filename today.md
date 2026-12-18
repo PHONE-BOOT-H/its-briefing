@@ -28,73 +28,73 @@
    - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://itskorea.kr/boardDetail.do?type=9&idx=24900
 
-4. [영국] 국립도로공사, 7억 4,500만 파운드 규모 도로통신망 운영·유지관리 사업 추진
-   - 분야: 기타 / 게재일: 2026-12-17 / 매체: ITS Korea
-   - 원문: https://highways-news.com/national-highways-updates-proposed-745m-telent-telecoms-contract/?utm_source=chatgpt.com
-
-5. TelOne’s Smart Traffic Management System wins top AI prize
+4. TelOne’s Smart Traffic Management System wins top AI prize
    - 분야: 신호·관제 / 게재일: 2026-12-15 / 매체: Herald.co.zw
    - 원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3NHa1VmT0FUOWctTlJpYlItUnRldk5kTzI1cVc1cFMtaW40MGhfV2FqRTRYa0syeFJOQWhwSEZvWFdnUm5UMW1RMkdUNHJQN2lVR1hSeFotd0Q5Tl9RdGVkR011N2ZpbV9IaUZ5bnVTRTBTUHhDT183aG9oZC1ncW9JS2dMYzlUcy1KQnhWNmlvWWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. [유럽] 자율주행차 사고 원인 규명을 위한 디지털 포렌식 도입 필요성 제기
+5. [유럽] 자율주행차 사고 원인 규명을 위한 디지털 포렌식 도입 필요성 제기
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: ITS Korea
    - 원문: https://www.connectedautomateddriving.eu/blog/the-missing-role-of-digital-forensics-in-autonomous-mobility/?utm_source=chatgpt.com
 
-7. [중국] 자율주행시스템 시험 시나리오 분류 국가표준안 공개
+6. [중국] 자율주행시스템 시험 시나리오 분류 국가표준안 공개
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://zxd.catarc.org.cn/zxd/portal/zqyj/1002?utm_source=chatgpt.com
 
-8. Real-time TomTom & Microsoft data aids traffic management demo
+7. Real-time TomTom & Microsoft data aids traffic management demo
    - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: ITS International
    - 원문: https://www.itsinternational.com/real-time-tomtom-microsoft-data-aids-traffic-management-demo/
 
-9. [일본] 국토교통성, 모빌리티 신기술 실용화 추진본부 신설
+8. [일본] 국토교통성, 모빌리티 신기술 실용화 추진본부 신설
    - 분야: 기타 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.mlit.go.jp/report/press/sogo17_hh_000216.html?utm_source=chatgpt.com
 
-10. TransCore wins $123m Texas toll deal
+9. TransCore wins $123m Texas toll deal
    - 분야: 요금·통행료 / 게재일: 2026-12-16 / 매체: ITS International
    - 원문: https://www.itsinternational.com/transcore-wins-123m-texas-toll-deal/
 
-11. [뉴질랜드] New Zealand Tests High-Speed USV for Surveillance, Interception
+10. [뉴질랜드] New Zealand Tests High-Speed USV for Surveillance, Interception
    - 분야: 신호·관제 / 게재일: 2026-12-15 / 매체: ITS Korea
    - 원문: https://thedefensepost.com/2026/12/15/new-zealand-high-speed-ugv/
 
-12. School bus drivers want more enforcement of speeding motorists
+11. School bus drivers want more enforcement of speeding motorists
    - 분야: 단속·집행 / 게재일: 2026-12-16 / 매체: ITS International
    - 원문: https://www.itsinternational.com/school-bus-drivers-support-greater-enforcement-of-speeding-motorists/
 
-13. [스페인] 산에스테반데고르마스, 중세 다리 통행에 AI 신호 도입 추진
+12. [스페인] 산에스테반데고르마스, 중세 다리 통행에 AI 신호 도입 추진
    - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://sorianoticias.com/noticia/2026-12-16-san-esteban-desarrollara-semaforos-inteligentes-para-agilizar-el-paso-por-su-puente-medieval-140046
 
-14. Fareham firm wins contract for redesigned train switch
+13. Fareham firm wins contract for redesigned train switch
    - 분야: 산업·투자 / 게재일: 2026-12-11 / 매체: Daily Echo
    - 원문: https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHJQRmU0dWVWWUh5SEZNSFZQNjdMQmJTR242Vk9mdDlkd1BvS3JnNlFEbzlTUEo2VFAyaXRTRGUyb3F5cTdoLV9FYkhKU1lCRm1qV0RDRVZSS2pfbWpKMTVaS253eVFSNzFqUnlwRXdDcjVKakVaZWxxeVh6M0x0T3dRUWVaWHJIVVprb29kVUtZbGhqLUROTGFrZElzLWtfUWc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. AI traffic monitoring application wins first prize in startup competition.
+14. AI traffic monitoring application wins first prize in startup competition.
    - 분야: 신호·관제 / 게재일: 2026-12-14 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlo5WTBVbGY0Rlg1bUE2ay16aTNSWW9PRlFsLXpvblR1VVVCSVJ4bVNlYnFVa1lQc0pNLThRelNFT0E5eURfd1phMS1oQ01fa2psM19wb1dhellPR0V1cU16OVVRdWI0Vnpxd2dHTjc0eDM1NUlBTUt5LUhXVDFCQmNRV1ZYVi1fdEl0eDVpQkZyeDg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. Barrier-free toll collection system goes live at Ghazipur, more Delhi toll points to follow
+15. Barrier-free toll collection system goes live at Ghazipur, more Delhi toll points to follow
    - 분야: 요금·통행료 / 게재일: 2026-12-14 / 매체: ThePrint
    - 원문: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFFMVm1pY2Z0UG00U0xCSUxIbWNZdXU4WXN0a2xjR2kxX2twOU5hdU9jVE9ab0FmVTFvWVI1YnBmWDl3Z1IybUxZd3VuclpBZTY2T1dSTmpqQldxNnIxUXJQTnlsVkQ2ekRfZXZDOTFTVGY1bF9QVGRmUHI2RmFWWGpwdHNPbXowRWF4aHZ3QjVYUmoxY3huaTJpWFhFc292SWNYVF9sSzFXQkF1am9md0RSUVQ3b2hjQVlCeVVzcEsyZVHSAcgBQVVfeXFMUGNmZHptd2RnSl9INTFDV0NjNGRxRE81WVlmYWFneFNjWl9xTENWN0hrblJ4a3lHT09JZnh3QmV5cldmY0laTzNKM1QxeFhZMW4xWDdtLXdZMWRMZW8tRjdiQTBNbDM4ajZvWjlwcWFvdmp0eWpORElYQkxsRXNoV3B1WTQtT1NtcU5ZaW8tVVNjLU9jM2JLQkQ5TlZ5UGpqSFQxNTZPOTJ6c1YzcHR3Wm1tdkpWMThvWUhPOWZDblQ5c1ZvS3J2Wi0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
+16. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
    - 분야: 대중교통·물류 / 게재일: 2026-12-14 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/artificial-intelligence-ai/new-app-uses-ai-to-forecast-abu-dhabi-parking-availability-four-hours-ahead.html
 
-18. Ghazipur toll sees jams after barrier-free rollout
+17. Ghazipur toll sees jams after barrier-free rollout
    - 분야: 요금·통행료 / 게재일: 2026-12-15 / 매체: The Patriot
    - 원문: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHdHS0MzaUdaOTh5WlNIa0VQYkFPZF9YWmJ5cWZjT3hLR3hoaWpjeUxKSWZkMDZadVp1ZWlIdTZPSGtxa2U4YVlYZjdvZGZWUjVSVkM4N0RWNHdwS0xndE1mc18xU0tGWXozcXJvczlNenJqTWtOQV9ScFd4eTNMdGgwNkZfVXREbVRPNExwZEx3WVh3aXZjdldJSDdwMVZvTVRKcF9TV3Y2cWFQalgzUm9obm90bGR5QUVkbEQ2YWpPYW5uaDN2Wm54R3JCXzV0NVp1ZNIB2gFBVV95cUxQRHVSdGV6VVNWZDdNem9ZV3cwSk5VZHBXZE9kQ0RmODZMY0NnR1VsWjVRUEJPaHRaMnlmQ0M4WGFoc1Z5TFB0VFA5VURTWGpGREE5bEFnaGRCWjBHX3UxQWtNeTJ2TEhzSUdvQnhBc0Z2NjlNeUwzQmxyRmswdHNXYkMxNEVhMmZFTC16Z2JDdWttWDFOZHlWeVR4OTdSUHd3aDJGSkMwMjh3ZGhsTHNPZFF3NmZVamozWE0yeHlpWDBCQnRfcHQ2M1VxelRnQ2tqMkkwUDd3MDl3Zw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
+18. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
    - 분야: 산업·투자 / 게재일: 2026-12-15 / 매체: Chris Lynch Media
    - 원문: https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3pUeVBMYWF1N2hrX2xheHdnbHNDc0dvdVVYZ3lzOThVTDU4dzg3WnNrbWVqcDNKOHhoZlh0VzFQbER3NlQ1ZVRDb0M3UlZoWU9mVUx5MjFPUUlQRXJuemdjSGNCZUhDb2NTVGtkM2tKeXZuZHJzc1ZTbFpIdThhbS1rUXlEU3g0Mjh4NG5YVjNmUGZhazBRLWJvc1FUR0Ywc0xhNEs1d3N3YTlHTkR0UHF4X3dRZTRBUHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Acusensus (ASX:ACE): Inside the ACT's Territory-Wide Road Safety Contract
+19. Acusensus (ASX:ACE): Inside the ACT's Territory-Wide Road Safety Contract
    - 분야: 신호·관제 / 게재일: 2026-12-15 / 매체: Kalkine
    - 원문: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXFJaUxLcVlGR0FBUFpBdEhtZFltbWx2ZVNNeUZGS1FDYllkQ2plYjFkc1VxV3I0R0JKdmtnYVMwekJwUjhlZDlfajEyLTU0MVNBUUJUdkg0cl85NHVDeTJudFFLM0hLcWt1dmF6QmpJRk5PbXMzdjU1R3RnTHFDWHFpTmRnZm9reGdsNnJjelpwaERIcE5LTk5VcU5oSzhqTnFSUVJSX1h0dDVn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [미국] Kodiak AI Launches Daily Commercial, Driverless Highway Service
+   - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: ITS Korea
+   - 원문: https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html
 
 ---
 
@@ -170,17 +170,17 @@
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 뉴스핌
    - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2MzhjVUVYMFNSWDFOcURJTXVENlJSdklLWFdUUzBrdkdhOEdhaFItVmd3MmJIR3ZWLTZ5SUZ6V2ZaV0Z6a2NVWDhVb2czcEtWNFlUOWpRc2RlNTl6?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 운전석 빈 자율주행 택시 타봤더니…생각보다 '능숙'
-   - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: SBS Biz
-   - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdV9wYkFELVRNNVhBVFFJREVaTDl4MjB6a0dEM2NIdklId2FRdHlsSklDYkVvUE1aLXJGNVYwTnZ4YnlOV0ExWEk5X0ZNUC1NSmQw0gFYQVVfeXFMTzI0dUtpZHZYN19WeGhMdkJGd2x6SW5JQnJxczI1LVlBNHFHYVdibjVYYjhHc2JvUGt1SXM2cWVMWi1hRkpfZEhBWEhGZGRYeHhydDBwSUZ6Nw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. 현대차·기아 '셔클', 상암동 레벨 4 자율주행 택시 플랫폼으로 본격 도입
+18. 현대차·기아 '셔클', 상암동 레벨 4 자율주행 택시 플랫폼으로 본격 도입
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 서남투데이
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVjdQSDd0Z3FBMDN2VHRlSWc3Z3BfdExIR3pQLXNvQ1JIcjU3QS14QXpXUWY3UlZLV1c5UFVCcFhJMjUwUTlJZk5tU0VyeDBPVzgzRWo2aktid00?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 국내 첫 무인 자율주행택시 운행
+19. 국내 첫 무인 자율주행택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QU5SQ0wtbjhkYVNtRDF5YWo2UTY4VXRfRk9uRFRyb0R6SkpVTzJXeUUwTjdzTk9BSnA5dHljaDcxMTVFVjVpNURhaFZYWDVzSFBBVktScUcyNjZrTVptUg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
+   - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: 잡포스트
+   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVmd6enBhU3M5cW56Ym04QkFUTG5SZ3NEZ282aW1NS04yMmh4WXUydmZOVlpOTHlWaHlzZ2h6ZFJvQ1ROeTFKak1Pa2ZyRldmNW5wT0FXaXZjaXBQQnFmYm1ZS09RT0dERlh1Zlhn0gFyQVVfeXFMTldUZ1ozaTl0TlZ6Wmo5V2hzNnNEbmladlpxSkJiWEZpNFExVzhxRlotNHN0RXNucUs4RWpoRHRUSVhybDZFSWFzTzFWcWkwUExjSmRwZTRFc2plWTBlTXBjZmxZb216RW5ZTW1HWW1oVjl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
