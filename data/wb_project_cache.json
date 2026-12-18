@@ -97,6 +97,13 @@
   "impagency": "Federal Ministry of Agriculture and Rural Development",
   "total": 575000000.0
  },
+ "P164130": {
+  "borrower": "Ministry of Finance and Economic Planning",
+  "closing": "2027-10-31",
+  "funder": "IDA (세계은행 양허성 창구)",
+  "impagency": "Development Bank of Rwanda,Ministry in Charge of Emergency Management,Rwanda Transport Development Agency (RTDA)",
+  "total": 60000000.0
+ },
  "P164184": {
   "borrower": "Republic of Guinea",
   "closing": "2026-12-31",
