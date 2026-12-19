@@ -68,33 +68,33 @@
    - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://sorianoticias.com/noticia/2026-12-16-san-esteban-desarrollara-semaforos-inteligentes-para-agilizar-el-paso-por-su-puente-medieval-140046
 
-14. Odisha Capital Upgrades To AI-Enabled Traffic Management To Ease Congestion
+14. The Ministry of Construction is accelerating the investment in the ITS system for the Bien Hoa - Vung Tau expressway.
+   - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: Vietnam.vn
+   - 원문: https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2UzYXZQMkl6dlJiSzlrajhsR3JuMGp5X0kyQ0oycnlCTko4blRKRUtCMWJFbEx5aGlTb1d3cEE3SHRsYkZxQXlOYkw0U3J1cVRjQnRtZHFKcE9GSFpJM0Uwa0hHSFk2WERRNy1OcnU5ek92SUxVQW1YdWtwSVlMMmtRX3FxU3hOMWZrV2NoMnp6UHVpRUR3dnhGV0k?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+15. Odisha Capital Upgrades To AI-Enabled Traffic Management To Ease Congestion
    - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: Odisha Bytes
    - 원문: https://news.google.com/rss/articles/CBMiogFBVV95cUxNam9sQWRzbDhVbGc2aFlmNUdXaXlmUzFSZXJlUHAzM1FTdGhvQ0xsUENoaTBYVGZBQjkzQjZpRHJNTV9pdWtnWnJHbi15LWwxNXN2d3plQjc2cFBLWlNKNjJ4V19MczNEMlBOUVRsbEQ3YmxKQlZ0bVlmNkJrQmdMT1V6akhkeEdjQldJSXhYV0l4Rk5BRzJtQUZ5MV96QTdKb2fSAacBQVVfeXFMTWJ5eFFJSGFMV19tYTlhRE5ieWtxYzJ0SVNpeHIyRGpydHBGYlQ5ZTB6a2gtN3hpbkJMVlJJN2R1ZGtNaFpOMnFBRTNlT0lDWjhseV9NRXpvOHFSeEtCTnFSV1RUV0dQQ3RsRFFwbGgyWFBxNV9qZ3RPRHZQSnlyLWxMSWdIQ3R0bm1Pc3FoWGZIM3Q5NXNvYk5Eb09aSktpRmRFRUdLQTg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. AI traffic monitoring application wins first prize in startup competition.
+16. AI traffic monitoring application wins first prize in startup competition.
    - 분야: 신호·관제 / 게재일: 2026-12-14 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlo5WTBVbGY0Rlg1bUE2ay16aTNSWW9PRlFsLXpvblR1VVVCSVJ4bVNlYnFVa1lQc0pNLThRelNFT0E5eURfd1phMS1oQ01fa2psM19wb1dhellPR0V1cU16OVVRdWI0Vnpxd2dHTjc0eDM1NUlBTUt5LUhXVDFCQmNRV1ZYVi1fdEl0eDVpQkZyeDg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. Barrier-free toll collection system goes live at Ghazipur, more Delhi toll points to follow
+17. Barrier-free toll collection system goes live at Ghazipur, more Delhi toll points to follow
    - 분야: 요금·통행료 / 게재일: 2026-12-14 / 매체: ThePrint
    - 원문: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFFMVm1pY2Z0UG00U0xCSUxIbWNZdXU4WXN0a2xjR2kxX2twOU5hdU9jVE9ab0FmVTFvWVI1YnBmWDl3Z1IybUxZd3VuclpBZTY2T1dSTmpqQldxNnIxUXJQTnlsVkQ2ekRfZXZDOTFTVGY1bF9QVGRmUHI2RmFWWGpwdHNPbXowRWF4aHZ3QjVYUmoxY3huaTJpWFhFc292SWNYVF9sSzFXQkF1am9md0RSUVQ3b2hjQVlCeVVzcEsyZVHSAcgBQVVfeXFMUGNmZHptd2RnSl9INTFDV0NjNGRxRE81WVlmYWFneFNjWl9xTENWN0hrblJ4a3lHT09JZnh3QmV5cldmY0laTzNKM1QxeFhZMW4xWDdtLXdZMWRMZW8tRjdiQTBNbDM4ajZvWjlwcWFvdmp0eWpORElYQkxsRXNoV3B1WTQtT1NtcU5ZaW8tVVNjLU9jM2JLQkQ5TlZ5UGpqSFQxNTZPOTJ6c1YzcHR3Wm1tdkpWMThvWUhPOWZDblQ5c1ZvS3J2Wi0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
+18. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
    - 분야: 대중교통·물류 / 게재일: 2026-12-14 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/artificial-intelligence-ai/new-app-uses-ai-to-forecast-abu-dhabi-parking-availability-four-hours-ahead.html
 
-18. Ghazipur toll sees jams after barrier-free rollout
+19. Ghazipur toll sees jams after barrier-free rollout
    - 분야: 요금·통행료 / 게재일: 2026-12-15 / 매체: The Patriot
    - 원문: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHdHS0MzaUdaOTh5WlNIa0VQYkFPZF9YWmJ5cWZjT3hLR3hoaWpjeUxKSWZkMDZadVp1ZWlIdTZPSGtxa2U4YVlYZjdvZGZWUjVSVkM4N0RWNHdwS0xndE1mc18xU0tGWXozcXJvczlNenJqTWtOQV9ScFd4eTNMdGgwNkZfVXREbVRPNExwZEx3WVh3aXZjdldJSDdwMVZvTVRKcF9TV3Y2cWFQalgzUm9obm90bGR5QUVkbEQ2YWpPYW5uaDN2Wm54R3JCXzV0NVp1ZNIB2gFBVV95cUxQRHVSdGV6VVNWZDdNem9ZV3cwSk5VZHBXZE9kQ0RmODZMY0NnR1VsWjVRUEJPaHRaMnlmQ0M4WGFoc1Z5TFB0VFA5VURTWGpGREE5bEFnaGRCWjBHX3UxQWtNeTJ2TEhzSUdvQnhBc0Z2NjlNeUwzQmxyRmswdHNXYkMxNEVhMmZFTC16Z2JDdWttWDFOZHlWeVR4OTdSUHd3aDJGSkMwMjh3ZGhsTHNPZFF3NmZVamozWE0yeHlpWDBCQnRfcHQ2M1VxelRnQ2tqMkkwUDd3MDl3Zw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
+20. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
    - 분야: 산업·투자 / 게재일: 2026-12-15 / 매체: Chris Lynch Media
    - 원문: https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3pUeVBMYWF1N2hrX2xheHdnbHNDc0dvdVVYZ3lzOThVTDU4dzg3WnNrbWVqcDNKOHhoZlh0VzFQbER3NlQ1ZVRDb0M3UlZoWU9mVUx5MjFPUUlQRXJuemdjSGNCZUhDb2NTVGtkM2tKeXZuZHJzc1ZTbFpIdThhbS1rUXlEU3g0Mjh4NG5YVjNmUGZhazBRLWJvc1FUR0Ywc0xhNEs1d3N3YTlHTkR0UHF4X3dRZTRBUHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. [미국] Kodiak AI Launches Daily Commercial, Driverless Highway Service
-   - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: ITS Korea
-   - 원문: https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html
 
 ---
 
@@ -134,37 +134,37 @@
    - 분야: 산업·투자 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.etoday.co.kr/news/view/2661598
 
-9. 한국형 지능형교통체계(K-ITS) 중남미 진출 신호탄
-   - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: 서울Pn
-   - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzNJSkxuVmRBMkNhNHJaeU1JSWhIRDJZd1AwM09GWnhUQUZPVl93OHB4dkFPbU5UVmtta2lmWUVuaDJhZ1lhdmFGQTUwWW10NDNBQkpUR1BnMkxLdjFESEw5VDFwb0M4WnZ0a1I2SVdVLWZrcWtXRGJhTnZfMDRyTTItdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-10. [지자체] 주차부터 환승 할인까지… 지쿠, 2026 공유 모빌리티 최우수 도시 5곳 선정
+9. [지자체] 주차부터 환승 할인까지… 지쿠, 2026 공유 모빌리티 최우수 도시 5곳 선정
    - 분야: 대중교통·물류 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.newstap.co.kr/news/articleView.html?idxno=340170
 
-11. [회원사/동향] 한국교통안전공단, '모빌리티 혁신성장포럼 운영위원회·정책세미나' 개최
+10. [회원사/동향] 한국교통안전공단, '모빌리티 혁신성장포럼 운영위원회·정책세미나' 개최
    - 분야: 신호·관제 / 게재일: 2026-12-17 / 매체: ITS Korea
    - 원문: https://www.cstimes.com/news/articleView.html?idxno=732281
 
-12. [산업부/보도자료] 2026년 11월 자동차산업 동향
+11. [산업부/보도자료] 2026년 11월 자동차산업 동향
    - 분야: 기타 / 게재일: 2026-12-17 / 매체: ITS Korea
    - 원문: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172552/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=
 
-13. [스타트업 안테나] 라이드플럭스 운전석 무인 자율주행택시 운행·알리타메드 14억원 투자유치…위로보틱스 신형 휴머노이드 공개
+12. [스타트업 안테나] 라이드플럭스 운전석 무인 자율주행택시 운행·알리타메드 14억원 투자유치…위로보틱스 신형 휴머노이드 공개
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 테크42
    - 원문: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOeUJ1RVZZOXNnVW5FQUwxWnJMeDFEcTFMbUZScy1OV19icTRBZ0RzYktnY3hQU2szTGJEUzJyRVBHTnJ1TXkyME1uTG9aTWlrMWtqZkZpelZVTW5aUVQ0UGNWaE40ako1dzA4YVg5bGREbVRXS3NWdWtLaU5aeEo1TjhtR3ZwUXpIM2xsUms5S2Z6cFNReDlOY1BpazJsWXNMX1BDbzhLOExuMm1uZmJpRnhPUUtpRmZpWWRrbVVnRHVnZlhWUFNfSVJJQjFOeVVZVURDbXFqOXk2MDB2NWx2eVVFS2t1YjJwc3kzR2M0MGtMYlFXV2VlOGM1MnZETk1lZGZuVFBUVDBfdzFILUNpaS11c1pkMmswRGQtSzh2TG8tQmhaWjhKRTNVSG9BMU84V1FSd3BaSHF5cW1GbWhndHJn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 국내 최초 운전석 없는 자율주행택시 뜬다…라이드플럭스, 상암서 일반 운행
+13. 국내 최초 운전석 없는 자율주행택시 뜬다…라이드플럭스, 상암서 일반 운행
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 뉴스핌
    - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2MzhjVUVYMFNSWDFOcURJTXVENlJSdklLWFdUUzBrdkdhOEdhaFItVmd3MmJIR3ZWLTZ5SUZ6V2ZaV0Z6a2NVWDhVb2czcEtWNFlUOWpRc2RlNTl6?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 운전석 빈 자율주행 택시 타봤더니…생각보다 '능숙'
+14. 운전석 빈 자율주행 택시 타봤더니…생각보다 '능숙'
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: SBS Biz
    - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FdV9wYkFELVRNNVhBVFFJREVaTDl4MjB6a0dEM2NIdklId2FRdHlsSklDYkVvUE1aLXJGNVYwTnZ4YnlOV0ExWEk5X0ZNUC1NSmQw0gFYQVVfeXFMTzI0dUtpZHZYN19WeGhMdkJGd2x6SW5JQnJxczI1LVlBNHFHYVdibjVYYjhHc2JvUGt1SXM2cWVMWi1hRkpfZEhBWEhGZGRYeHhydDBwSUZ6Nw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. ‘운전석’ 비운 첫 자율주행 택시 도로 달린다
+15. ‘운전석’ 비운 첫 자율주행 택시 도로 달린다
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: KBS 뉴스
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISDV1c3EtNXhFWTF3RnBrbS1abTNmenRuX01pQlMtVmNyV0NNempDZFg5V0FwelBPV01ZYk03bHE2RExLUTNELXVrdml1bnUxRkhTTmdJYU1UVGs?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+16. 현대차·기아 '셔클', 상암동 레벨 4 자율주행 택시 플랫폼으로 본격 도입
+   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 서남투데이
+   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVjdQSDd0Z3FBMDN2VHRlSWc3Z3BfdExIR3pQLXNvQ1JIcjU3QS14QXpXUWY3UlZLV1c5UFVCcFhJMjUwUTlJZk5tU0VyeDBPVzgzRWo2aktid00?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 17. 국내 첫 무인 자율주행택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
