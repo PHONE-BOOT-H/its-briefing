@@ -80,21 +80,21 @@
    - 분야: 신호·관제 / 게재일: 2026-12-14 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlo5WTBVbGY0Rlg1bUE2ay16aTNSWW9PRlFsLXpvblR1VVVCSVJ4bVNlYnFVa1lQc0pNLThRelNFT0E5eURfd1phMS1oQ01fa2psM19wb1dhellPR0V1cU16OVVRdWI0Vnpxd2dHTjc0eDM1NUlBTUt5LUhXVDFCQmNRV1ZYVi1fdEl0eDVpQkZyeDg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. Ghazipur toll sees jams after barrier-free rollout
+17. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
+   - 분야: 대중교통·물류 / 게재일: 2026-12-14 / 매체: Traffic Technology Today
+   - 원문: https://www.traffictechnologytoday.com/news/artificial-intelligence-ai/new-app-uses-ai-to-forecast-abu-dhabi-parking-availability-four-hours-ahead.html
+
+18. Ghazipur toll sees jams after barrier-free rollout
    - 분야: 요금·통행료 / 게재일: 2026-12-15 / 매체: The Patriot
    - 원문: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHdHS0MzaUdaOTh5WlNIa0VQYkFPZF9YWmJ5cWZjT3hLR3hoaWpjeUxKSWZkMDZadVp1ZWlIdTZPSGtxa2U4YVlYZjdvZGZWUjVSVkM4N0RWNHdwS0xndE1mc18xU0tGWXozcXJvczlNenJqTWtOQV9ScFd4eTNMdGgwNkZfVXREbVRPNExwZEx3WVh3aXZjdldJSDdwMVZvTVRKcF9TV3Y2cWFQalgzUm9obm90bGR5QUVkbEQ2YWpPYW5uaDN2Wm54R3JCXzV0NVp1ZNIB2gFBVV95cUxQRHVSdGV6VVNWZDdNem9ZV3cwSk5VZHBXZE9kQ0RmODZMY0NnR1VsWjVRUEJPaHRaMnlmQ0M4WGFoc1Z5TFB0VFA5VURTWGpGREE5bEFnaGRCWjBHX3UxQWtNeTJ2TEhzSUdvQnhBc0Z2NjlNeUwzQmxyRmswdHNXYkMxNEVhMmZFTC16Z2JDdWttWDFOZHlWeVR4OTdSUHd3aDJGSkMwMjh3ZGhsTHNPZFF3NmZVamozWE0yeHlpWDBCQnRfcHQ2M1VxelRnQ2tqMkkwUDd3MDl3Zw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
+19. Fulton Hogan wins contract to replace earthquake damaged Pages Road Bridge
    - 분야: 산업·투자 / 게재일: 2026-12-15 / 매체: Chris Lynch Media
    - 원문: https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3pUeVBMYWF1N2hrX2xheHdnbHNDc0dvdVVYZ3lzOThVTDU4dzg3WnNrbWVqcDNKOHhoZlh0VzFQbER3NlQ1ZVRDb0M3UlZoWU9mVUx5MjFPUUlQRXJuemdjSGNCZUhDb2NTVGtkM2tKeXZuZHJzc1ZTbFpIdThhbS1rUXlEU3g0Mjh4NG5YVjNmUGZhazBRLWJvc1FUR0Ywc0xhNEs1d3N3YTlHTkR0UHF4X3dRZTRBUHc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. [미국] Kodiak AI Launches Daily Commercial, Driverless Highway Service
+20. [미국] Kodiak AI Launches Daily Commercial, Driverless Highway Service
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: ITS Korea
    - 원문: https://www.globenewswire.com/news-release/2026/12/14/3421216/0/en/kodiak-ai-launches-daily-commercial-driverless-highway-service.html
-
-20. Delhi-Gurugram border: Payment glitches hit cab drivers ahead of cashless toll rollout
-   - 분야: 요금·통행료 / 게재일: 2026-12-16 / 매체: The Financial Express
-   - 원문: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVGhQeGlJUHJpOVRWX2RURjk3YktoQWZ0SG5uUmpUUVNFM2pVNzEyOTU2dEE1LWQ3RFduUWhsZk1zcFNWZ081NS1MU2xGYUpzRWZvV0xFbGVOVlVubXRrTGVTY1RUOFpxYU1hLWZtNVBmLWFUcEZnVmVKeS04VmROQjJ0T0FTanh2ejJEWVFDZTRYOUxLYXF5RUliNWFScmx3WVBONFU5aTZxU3ZTSTV5cjhWZ1BGVDNLcUZfRWlsTm0xaEI0WVhnOXc0MXJtZTJFRU02Yno4MG9XX2lrMWfSAeQBQVVfeXFMT0s0UjEyWnBZbm43X3M1MTlaZlEtLVVMdEpBa1JHRS1wM2s2TXQyWUltVkhLSl9zenVpLU1UT0dXTl84NG1HVmt3ak5ZMDlJQnBfRTlybDduRzVwQnZoWXJid0hBaC1wVE1iMnBVSEd5bkJocGg4WXVsRDh6ZmlvWGVrZXI4TkNUamhOdkE5alFCTTliY0JjZlptWExCVXNEbzhkT3VDODdsX1V1WkVFN2lBSWw1Q3F4dVY1WndYUnR2VGlOZlVaSmVKWFpsRk5nU043ZTlHelNMVlRmeUFlZm5NdVNU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -174,13 +174,13 @@
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QU5SQ0wtbjhkYVNtRDF5YWo2UTY4VXRfRk9uRFRyb0R6SkpVTzJXeUUwTjdzTk9BSnA5dHljaDcxMTVFVjVpNURhaFZYWDVzSFBBVktScUcyNjZrTVptUg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. '운전기사 없다고 놀라지 마세요'…목동에도 자율주행차 달린다
-   - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: SBS Biz
-   - 원문: https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5RkVUa2tZUnk2Tk1pV01pR09MdW1JTW1JSFFZOWplRkt2Sjd3QUlMWVBtQlM1aWljVkJZV3B4YV9tZlRqX3JSLV9wOXBLWXVCV1VV0gFYQVVfeXFMTjJQb0Q0RC1aTG1FdDBvNGhvcGxvQ2lzU0ktTjRrTnNWMVlSWWVWR2pFbnByUWVzdUx3aDZNN0VGVE8yVWE4U1NLLW1kUzNFNVdSdmVXdGdncA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
+19. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: 잡포스트
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVmd6enBhU3M5cW56Ym04QkFUTG5SZ3NEZ282aW1NS04yMmh4WXUydmZOVlpOTHlWaHlzZ2h6ZFJvQ1ROeTFKak1Pa2ZyRldmNW5wT0FXaXZjaXBQQnFmYm1ZS09RT0dERlh1Zlhn0gFyQVVfeXFMTldUZ1ozaTl0TlZ6Wmo5V2hzNnNEbmladlpxSkJiWEZpNFExVzhxRlotNHN0RXNucUs4RWpoRHRUSVhybDZFSWFzTzFWcWkwUExjSmRwZTRFc2plWTBlTXBjZmxZb216RW5ZTW1HWW1oVjl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 전남광주통합특별시, 자율주행 시대 택시업계와 상생의 길 연다
+   - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: 매일일보
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GX2YyR3BEbWNGU0g0VDVic2F6YmZtZW45dDFRMEJiWHJlZVFncExYWnJra1hrY05rYy16OEI2aUQ0Sk1lOHBLSHVIYVEwSjRmeVpEWkcwNkNTV3o5SGpabHNuV08?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
