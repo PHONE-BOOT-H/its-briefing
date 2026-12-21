@@ -84,17 +84,17 @@
    - 분야: 산업·투자 / 게재일: 2026-12-14 / 매체: Business Wire
    - 원문: https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEZxbzZUdDdKNjktcHlaWTJ6SnB2YnFMSktvb3E3YU44Zk5GSVc4bnhQR3E1MFFGRnpvQXVyS3ZRaWUyVndsdUU3ZjBjZjhPQ0h2UmFKUko4OTN6OGY1V2w0dTItUHNwUUYta3AzWWxPVmVCci1tQVB6alF1NGRlSGNxTFNfYTFPaTJYLUR0SVJlTTBySW1UTmpaeFhCQTd2N25QNks1OUcxRG9ZUE5CWXF3a2Fra1dYb0E?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
+18. VINCI Wins Contract to Build Key Infrastructure At Paris-Charles De Gaulle Airport
+   - 분야: 산업·투자 / 게재일: 2026-12-14 / 매체: NewswireToday
+   - 원문: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDdTTHdjYzk4YlZhQVkydWN2UzQtZGlVV0tpMWR0RjZzV2F1dVdycjRaazhFNnowR095ajRnUUhMWUpWU1k0TG83bEJrNG1PVkhwbnRDUjlHeTVabHZTeC1ON1BwMGxHVGw4dTFBbU5xc3ZrWGNJUG9Ja3lPdjRSUGstc0JoZXJrYXBfa0s2eUpPM2RycC12VTJybUFOSGIteU5SREE2VTVXbzZqSTAzMDQ2aVFNOXkxLVBKQmZ6WHQwV0k?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. New app uses AI to forecast Abu Dhabi parking availability four hours ahead
    - 분야: 대중교통·물류 / 게재일: 2026-12-14 / 매체: Traffic Technology Today
    - 원문: https://www.traffictechnologytoday.com/news/artificial-intelligence-ai/new-app-uses-ai-to-forecast-abu-dhabi-parking-availability-four-hours-ahead.html
 
-19. Ghazipur toll sees jams after barrier-free rollout
+20. Ghazipur toll sees jams after barrier-free rollout
    - 분야: 요금·통행료 / 게재일: 2026-12-15 / 매체: The Patriot
    - 원문: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTHdHS0MzaUdaOTh5WlNIa0VQYkFPZF9YWmJ5cWZjT3hLR3hoaWpjeUxKSWZkMDZadVp1ZWlIdTZPSGtxa2U4YVlYZjdvZGZWUjVSVkM4N0RWNHdwS0xndE1mc18xU0tGWXozcXJvczlNenJqTWtOQV9ScFd4eTNMdGgwNkZfVXREbVRPNExwZEx3WVh3aXZjdldJSDdwMVZvTVRKcF9TV3Y2cWFQalgzUm9obm90bGR5QUVkbEQ2YWpPYW5uaDN2Wm54R3JCXzV0NVp1ZNIB2gFBVV95cUxQRHVSdGV6VVNWZDdNem9ZV3cwSk5VZHBXZE9kQ0RmODZMY0NnR1VsWjVRUEJPaHRaMnlmQ0M4WGFoc1Z5TFB0VFA5VURTWGpGREE5bEFnaGRCWjBHX3UxQWtNeTJ2TEhzSUdvQnhBc0Z2NjlNeUwzQmxyRmswdHNXYkMxNEVhMmZFTC16Z2JDdWttWDFOZHlWeVR4OTdSUHd3aDJGSkMwMjh3ZGhsTHNPZFF3NmZVamozWE0yeHlpWDBCQnRfcHQ2M1VxelRnQ2tqMkkwUDd3MDl3Zw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. Acusensus (ASX:ACE): Inside the ACT's Territory-Wide Road Safety Contract
-   - 분야: 신호·관제 / 게재일: 2026-12-15 / 매체: Kalkine
-   - 원문: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXFJaUxLcVlGR0FBUFpBdEhtZFltbWx2ZVNNeUZGS1FDYllkQ2plYjFkc1VxV3I0R0JKdmtnYVMwekJwUjhlZDlfajEyLTU0MVNBUUJUdkg0cl85NHVDeTJudFFLM0hLcWt1dmF6QmpJRk5PbXMzdjU1R3RnTHFDWHFpTmRnZm9reGdsNnJjelpwaERIcE5LTk5VcU5oSzhqTnFSUVJSX1h0dDVn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -126,61 +126,61 @@
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.imaeil.com/page/view/2026121613311508340
 
-7. [국토부/공지사항] 자율주행자동차 시범운행지구 지정
-   - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: ITS Korea
-   - 원문: https://www.molit.go.kr/USR/BORD0201/m_69/DTL.jsp?id=N01_B&cate=&mode=view&idx=270818&key=&search=&search_regdate_s=2025-12-17&search_regdate_e=2026-12-17&order=&desc=asc&srch_prc_stts=&item_num=0&search_dept_id=&search_dept_nm=&srch_usr_nm=N&srch_usr_titl=N&srch_usr_ctnt=N&srch_mng_nm=N&old_dept_nm=&search_gbn=&search_section=&source=&search1=&lcmspage=1
-
-8. 22일 강릉 올림픽파크에서 열린 '2026 강릉 지능형교통체계(ITS) 세계총회'의 단독 주차 후원 세션에서 황윤영 카카오모빌리티 준법경영부문장이 인사말을 전하고 있다. 〈자료 카카오모빌리티〉
+7. 22일 강릉 올림픽파크에서 열린 '2026 강릉 지능형교통체계(ITS) 세계총회'의 단독 주차 후원 세션에서 황윤영 카카오모빌리티 준법경영부문장이 인사말을 전하고 있다. 〈자료 카카오모빌리티〉
    - 분야: 기술·표준 / 게재일: 2026-12-19 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMipAxBVV95cUxQd1lIVUNtUzRfNlBSZHFzR2szRFU0QU45cFFReHNySkhJLTN1UWJGbmFPOHFRS01pWE5XWm1KSWNNdFpjUUlBTmQzcHY4dTVvMWNFWjU4MzhBREVRdEFfNjVTaWc5ZGFYUXduOTB1ZEczY29KeEdXZEpMUWhzQXBPTGpqcDZFTDF5Z2ctUkFSWWdmSlVWblZUQ0tmMVNPckhzY2l4QWlxZjk1ell5cjNVdzUtcFh4VDgyX3g4Unc0dWdHTmVPUFVSOUpWVlVlWGNrNDZ0ZXNEamJUdnVIV2s4dmMwendhQURTV3lqeGgwWlFndU5qUlVraG9sZlRQOER0SDFES1RxLWZydTNzLUdET3Y5WGNSeVhESXNZZEdQRkVqalloMmNNdzBZSGc1WXZiRzNYekE3LXd1c3dzMnBtb3hkdVFjQmkzYUEzOHp2dnNKOERpZlhiRUpnWDRlSG5TUUhoa0pPOEJoZ2txc2J0WHNmbWtHZFBYaWFEQzBWRWVmY3ZhX1ZGVTRLN3ZaTFRSZm5Ld09jVGxteklza0Z5UnlKYm5vcjFhYUVNN0U5dnJZQVF6aVVNdFJBOElTMlZocU9obnc1VXpiTmJvSDBVRGNUVk9GLVlPRUR3STJXZ3NONnNIVmxPVkpvYVRNV3NOS1c3VncyMTJ5bklyQUp2LXAwR3o5VVlJV2dHR3dHNmxUd1pIRG1fTFpGekdCQ2JmVFkzNlBXYUR1S0pVN0xOX2s5aC01MldRZVBnLVBhTVRjcjIzR1Z4WENGMnppSFhYbEJPaGktSkppOWJfNDVJZWlkTC1ZVUZlanprb3ZXRlEwSHlXaFI5U05mYmdLczZSNzJKTnp3VDhfUWpGLW1oYUJwaXc4dWRjN1hhTDYwYjNYZkp6NUlTRTktdkdPcHYxQUhKNTJ0OVNxSUp6Yl9QVkZ1cm5rUS1sT1pLMWpKX2hJVHpQd1BacU9XcXNCelVtMENCZFRtS0FiWmxuNl9pV0o0anRNMEhrSHRVblVxU2FJdU94TjdtaTh5NmxzMHNuTUF6OFJQdFdPb1Y2M28xN01SalpwSzR4bUlpVV8wdWZESENyakRsR2FyTERYc0VzblV2MldiaTg1QVRxMUZWeVVjZUs5b2xRVXprNkZOMURMY2ZHNWJZdE9ldFQ1dWhRWE1ZMHBLalBGbTNPQkdZNkxGTU9DNEtKXzk3MURhRFpkTTJYdWxPZDdHUUxrTktiZmEzTUF6N1RSRE5oSU5vbm83NTM3bnNmcWd5UG80ZW5uZmVIYnQ2b1pNUFgxZ0plczBLZEJaN1VlVnE0bTZseW1HNHMwMzZRRUpfdVFfMmg1ZEVrM3ctbU03MUdJQ3N5OXJTTmtrQTNuT0dncWlDMl9BTGtqNnhVZ2xKVjRGRWpINGNZM0p5MWp5eUE4WUs2MEU5d200ZXUzUmdZWUFvdVozMm90b3lXYjJQYk5CN3VDeXY1Mll3blY5VjJsU0pIdnM3SnoyZEhDdXhtMHFaSXpRdlVMaFo2blp6aGYtN3I3Q2RFTGFPZGE0RHRlVWNDRkY1ZVdkVHV2THhoUlh0ZlJYc3UwUGVDdnBKUnpjSDJYMjhrLS1zME1aZnlqVC1Fb0JFT0FLYmRDOFNyYkhCOEp5Nk55NHBJdTJGcFBtZ1lYQkhmb2JlQTNiZThwRXlCM3V2emFYdmxsWThqNklCWEg1eHgzSkZNTUFsamVhbVFNenFHVjlsdHVWUWl3c19EbWU1Uk9USGJDTGt6MWc1QmdvSGxVa0YyRUgyb00yYVM1dktMSHV2Tks3a0V0TkRDalhrenNHUEh3ODZOR2lHeWZOT1Nvb2w4QWNxaWEtendCcU5jRVFnd05fR1Q1bTVreURyUmxTQUlaaE9kRGRnYlZ6cFFJdjNKTWNVWkpDcXk0QWRhMEFJX1BBMFoyTzhSQzFvcUhrd0tHZE9KNkxuWHFlbzY2bmdtX0FfZ1NqbWU4d2JraXVWTnRzZTZrMk9pNUEtaGFZbGFySTRqT1F0X01aeWRPNGxZbmZqZjBEM3lLdDRERjBmRFJoM01BZzBuYjctc2FYNzAtVVE0ZEVLZEhYWWo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 고도화…“핵심 기능 43개 개발 완료”
+8. 오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 고도화…“핵심 기능 43개 개발 완료”
    - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: beSUCCESS
    - 원문: https://news.google.com/rss/articles/CBMiRkFVX3lxTE85SnNlcVlIY1ZSS1AtT0k0RmpVblZLUXBpRFhJX3g4ZXZWUHhwbVppTUZ3WGUyYkxkSGZ2em50RGdkN3E3bVE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 광주 자율주행 실증차 대당 3억…전용차·시판차 비용 비교는 '미공개'
+9. 광주 자율주행 실증차 대당 3억…전용차·시판차 비용 비교는 '미공개'
    - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9GbUt0NTZWdUltTHcyZTNZcjFwdVZyN2pTSVJuV2hRTkN5MW1JWEZfb0ZiTUNhRHdiOTlYQlVwMy1uYlduQ05ScjVLY3JiYWtvREExMkZFMFliSlRwWXFhaVdYSWI5RV9qQW43NTF3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. [회원사/동향] 에스오에스랩, 세계 자율주행 대회 우승팀 ‘UNIST 유니콘 레이싱’과 MOU
+10. [회원사/동향] 에스오에스랩, 세계 자율주행 대회 우승팀 ‘UNIST 유니콘 레이싱’과 MOU
    - 분야: 산업·투자 / 게재일: 2026-12-16 / 매체: ITS Korea
    - 원문: https://www.etoday.co.kr/news/view/2661598
 
-12. 한국형 지능형교통체계(K-ITS) 중남미 진출 신호탄
+11. 한국형 지능형교통체계(K-ITS) 중남미 진출 신호탄
    - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: 서울Pn
    - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzNJSkxuVmRBMkNhNHJaeU1JSWhIRDJZd1AwM09GWnhUQUZPVl93OHB4dkFPbU5UVmtta2lmWUVuaDJhZ1lhdmFGQTUwWW10NDNBQkpUR1BnMkxLdjFESEw5VDFwb0M4WnZ0a1I2SVdVLWZrcWtXRGJhTnZfMDRyTTItdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. [지자체] 주차부터 환승 할인까지… 지쿠, 2026 공유 모빌리티 최우수 도시 5곳 선정
-   - 분야: 대중교통·물류 / 게재일: 2026-12-16 / 매체: ITS Korea
-   - 원문: https://www.newstap.co.kr/news/articleView.html?idxno=340170
-
-14. [회원사/동향] 한국교통안전공단, '모빌리티 혁신성장포럼 운영위원회·정책세미나' 개최
-   - 분야: 신호·관제 / 게재일: 2026-12-17 / 매체: ITS Korea
-   - 원문: https://www.cstimes.com/news/articleView.html?idxno=732281
-
-15. [산업부/보도자료] 2026년 11월 자동차산업 동향
+12. [산업부/보도자료] 2026년 11월 자동차산업 동향
    - 분야: 기타 / 게재일: 2026-12-17 / 매체: ITS Korea
    - 원문: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172552/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=
 
-16. 국내 최초 운전석 없는 자율주행택시 뜬다…라이드플럭스, 상암서 일반 운행
+13. [회원사/동향] 한국교통안전공단, '모빌리티 혁신성장포럼 운영위원회·정책세미나' 개최
+   - 분야: 신호·관제 / 게재일: 2026-12-17 / 매체: ITS Korea
+   - 원문: https://www.cstimes.com/news/articleView.html?idxno=732281
+
+14. 국내 최초 운전석 없는 자율주행택시 뜬다…라이드플럭스, 상암서 일반 운행
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 뉴스핌
    - 원문: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2MzhjVUVYMFNSWDFOcURJTXVENlJSdklLWFdUUzBrdkdhOEdhaFItVmd3MmJIR3ZWLTZ5SUZ6V2ZaV0Z6a2NVWDhVb2czcEtWNFlUOWpRc2RlNTl6?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 내일부터 상암서 자율주행택시 탄다…현대차 앱으로 호출
+15. 내일부터 상암서 자율주행택시 탄다…현대차 앱으로 호출
    - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 매일일보
    - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zNExTM3Y3aUVuaVNMV3VqTEZKU2J2UFFPLTZWNi04cVkxU0RSTy1jbkp2QS15TjJ2QkNSUmJ4Tm1CY1BHWXFXTy03TEVpMUZoN1pLR2w1MXNOOF83Vk1hRFB6a0M?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 현대차·기아 '셔클', 상암동 레벨 4 자율주행 택시 플랫폼으로 본격 도입
-   - 분야: 자율주행 / 게재일: 2026-12-14 / 매체: 서남투데이
-   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVjdQSDd0Z3FBMDN2VHRlSWc3Z3BfdExIR3pQLXNvQ1JIcjU3QS14QXpXUWY3UlZLV1c5UFVCcFhJMjUwUTlJZk5tU0VyeDBPVzgzRWo2aktid00?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. 국내 첫 무인 자율주행택시 운행
+16. 국내 첫 무인 자율주행택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QU5SQ0wtbjhkYVNtRDF5YWo2UTY4VXRfRk9uRFRyb0R6SkpVTzJXeUUwTjdzTk9BSnA5dHljaDcxMTVFVjVpNURhaFZYWDVzSFBBVktScUcyNjZrTVptUg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
+17. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: 잡포스트
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVmd6enBhU3M5cW56Ym04QkFUTG5SZ3NEZ282aW1NS04yMmh4WXUydmZOVlpOTHlWaHlzZ2h6ZFJvQ1ROeTFKak1Pa2ZyRldmNW5wT0FXaXZjaXBQQnFmYm1ZS09RT0dERlh1Zlhn0gFyQVVfeXFMTldUZ1ozaTl0TlZ6Wmo5V2hzNnNEbmladlpxSkJiWEZpNFExVzhxRlotNHN0RXNucUs4RWpoRHRUSVhybDZFSWFzTzFWcWkwUExjSmRwZTRFc2plWTBlTXBjZmxZb216RW5ZTW1HWW1oVjl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 전남광주통합특별시, 자율주행 시대 택시업계와 상생의 길 연다
+   - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: 매일일보
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GX2YyR3BEbWNGU0g0VDVic2F6YmZtZW45dDFRMEJiWHJlZVFncExYWnJra1hrY05rYy16OEI2aUQ0Sk1lOHBLSHVIYVEwSjRmeVpEWkcwNkNTV3o5SGpabHNuV08?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 택시는 매일 달리는데…자율주행 데이터로 쓰기 어려운 이유
+   - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: 녹색경제신문
+   - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6bFZqNUdEZzFNY2xmZVZVVjI4aW84RUU4Z1E2OGRCYWNqYmdEWUhNZ2JWVW1JbHoybERLV0poZ2ZQZWdfaVRldHJhNWg4MXRWak5ycGRnWXhvT3VGQVRTYjlqU2pyQk1C?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
+   - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: cpbc News
+   - 원문: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oZWNfQXBHcVNLUmtqXzJheGJZZHQtU0l3S2t3RkRIWXV2bjNBbDVWaS1PalBhVEFqNWNpSVdiNFFlNmU2dC1Ca0JsZHBqbDZa?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -230,6 +230,10 @@
   - 마감 2027-01-11 / 발주처 Powiat Tarnogórski
   - 원문: https://ted.europa.eu/en/notice/-/detail/875663-2026
 
+- [폴란드] Poland – Passenger information system – Sprzedaż wraz z dostarczeniem, montażem i uruchomieniem 156 szt. tablic przystankowych 13” oraz 7 szt. pylonów 32” o zasilaniu autonomicznym/fotowoltaicznym w ramach projektu współfinansowanego ze środków Unii Europejskiej w ramach Programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027 pn. „Zielone światło dla zrównoważonej mobilności w mieście Żory”.
+  - 마감 2027-01-12 / 발주처 Gmina Miejska Żory
+  - 원문: https://ted.europa.eu/en/notice/-/detail/887641-2026
+
 - [폴란드] Poland – Traffic-signal maintenance services – Utrzymanie i konserwacja urządzeń telematyki drogowej związanych ze sterowaniem i nadzorowaniem ruchu drogowego na terenie miasta Rzeszowa
   - 마감 2027-01-12 / 발주처 Gmina Miasto Rzeszów - Urząd Miasta Rzeszowa
   - 원문: https://ted.europa.eu/en/notice/-/detail/864958-2026
@@ -241,7 +245,3 @@
 - [튀르키예] Design and Construction of Infrastructure & Superstructure Works including Electrification under the Eastern Türkiye Middle Corridor Railway Development (ETMIC) Project, with three Lots
   - 마감 2027-01-12 / 발주처 Ministry of Transport and Infrastructure - Directorate General of Infrastructure Investments
   - 원문: https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00476726
-
-- [스페인] Spain – Road markings – Contrato de suministro, instalación y mantenimiento de la señalización vial y vallas del Ayuntamiento de Oviedo
-  - 마감 2027-01-13 / 발주처 Junta de Gobierno del Ayuntamiento de Oviedo
-  - 원문: https://ted.europa.eu/en/notice/-/detail/875464-2026
