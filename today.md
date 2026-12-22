@@ -130,57 +130,57 @@
    - 분야: 신호·관제 / 게재일: 2026-12-21 / 매체: ITS Korea
    - 원문: https://www.yna.co.kr/view/AKR20261221129500060
 
-8. 오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 고도화…“핵심 기능 43개 개발 완료”
+8. 자율주행 실증 '1도시 1플랫폼' 추진…차량 제작·플랫폼사 추가 공모
+   - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: 전자신문
+   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEZTRPYVVUUFdVd1NjVTBVX3JVY0J4c3FkNFFpLTRZVHc4blZjeVhEMzBVblllQndvRG1WT0VGTDc2aTJqRjAyT3ZkMFNnZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+9. 오토노머스에이투지, 레벨4 자율주행 안전성 평가기술 고도화…“핵심 기능 43개 개발 완료”
    - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: beSUCCESS
    - 원문: https://news.google.com/rss/articles/CBMiRkFVX3lxTE85SnNlcVlIY1ZSS1AtT0k0RmpVblZLUXBpRFhJX3g4ZXZWUHhwbVppTUZ3WGUyYkxkSGZ2em50RGdkN3E3bVE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-9. 광주 자율주행 실증차 대당 3억…전용차·시판차 비용 비교는 '미공개'
+10. 광주 자율주행 실증차 대당 3억…전용차·시판차 비용 비교는 '미공개'
    - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: 조달경제신문
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9GbUt0NTZWdUltTHcyZTNZcjFwdVZyN2pTSVJuV2hRTkN5MW1JWEZfb0ZiTUNhRHdiOTlYQlVwMy1uYlduQ05ScjVLY3JiYWtvREExMkZFMFliSlRwWXFhaVdYSWI5RV9qQW43NTF3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 현대차·기아, 광주에 '자율주행 실증차' 200대 공급
-   - 분야: 자율주행 / 게재일: 2026-12-17 / 매체: 뉴스웍스
-   - 원문: https://news.google.com/rss/articles/CBMib0FVX3lxTE1IM3ZhYXY3OWRBcnA3NGw4Nl8tSlpsZUJWQmNfMEhQYVBjSENkQ2ctcnZnRndFRzJSSEdzM0tyR1J2VXcyMWRhRjFEYmFyRHdmeHJyTkhWVXQ3TDlGdjlJZG93ZHRreXlUYlBWREljMNIBc0FVX3lxTE5sZklRZzRWa3FmWjRWSnRpbzFIVF9HbDlLWUF2R2FuVXBvRC1vNnhIbTNjTzRlWGNrRmJ6cjBEVTR3SWoyZUw5VEhVWllDR2NRX1NQVTVLT2txRnBocHJ5bUFQd2I5SXQ4blRFemZPV3pTZ1k?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-11. 한국형 지능형교통체계(K-ITS) 중남미 진출 신호탄
-   - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: 서울Pn
-   - 원문: https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzNJSkxuVmRBMkNhNHJaeU1JSWhIRDJZd1AwM09GWnhUQUZPVl93OHB4dkFPbU5UVmtta2lmWUVuaDJhZ1lhdmFGQTUwWW10NDNBQkpUR1BnMkxLdjFESEw5VDFwb0M4WnZ0a1I2SVdVLWZrcWtXRGJhTnZfMDRyTTItdlo?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-12. [중기부/보도자료] 중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다
+11. [중기부/보도자료] 중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073450&parentSeq=1073450
 
-13. [회원사/동향] 오토노머스에이투지, ‘ICRAI 2026’서 무인 자율주행 경제성 분석 발표
+12. [회원사/동향] 오토노머스에이투지, ‘ICRAI 2026’서 무인 자율주행 경제성 분석 발표
    - 분야: 자율주행 / 게재일: 2026-12-21 / 매체: ITS Korea
    - 원문: https://besuccess.com/?p=189037
 
-14. [지자체] 부천시 자율주행 도입 본격화 … 2027년 기본계획 확정
+13. [지자체] 부천시 자율주행 도입 본격화 … 2027년 기본계획 확정
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.efocus.co.kr/news/articleView.html?idxno=58084
 
-15. [산업부/보도자료] 2026년 11월 자동차산업 동향
+14. [산업부/보도자료] 2026년 11월 자동차산업 동향
    - 분야: 기타 / 게재일: 2026-12-17 / 매체: ITS Korea
    - 원문: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172552/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=
 
-16. [관망경]한국형 자율주행과 C-ITS
+15. [관망경]한국형 자율주행과 C-ITS
    - 분야: C-ITS·V2X / 게재일: 2026-12-21 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UcmgtbkVtU3lkZ05VaEpEdzRBZXhGVnRXVE5nNUN4TGJCNzhTY291NFJ3VXNVbzY5SmZCS0gzdHRYS3l6cGkwVDVLXzE2UQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 국내 첫 무인 자율주행택시 운행
+16. 국내 첫 무인 자율주행택시 운행
    - 분야: 자율주행 / 게재일: 2026-12-15 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QU5SQ0wtbjhkYVNtRDF5YWo2UTY4VXRfRk9uRFRyb0R6SkpVTzJXeUUwTjdzTk9BSnA5dHljaDcxMTVFVjVpNURhaFZYWDVzSFBBVktScUcyNjZrTVptUg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
+17. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
    - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: 잡포스트
    - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVmd6enBhU3M5cW56Ym04QkFUTG5SZ3NEZ282aW1NS04yMmh4WXUydmZOVlpOTHlWaHlzZ2h6ZFJvQ1ROeTFKak1Pa2ZyRldmNW5wT0FXaXZjaXBQQnFmYm1ZS09RT0dERlh1Zlhn0gFyQVVfeXFMTldUZ1ozaTl0TlZ6Wmo5V2hzNnNEbmladlpxSkJiWEZpNFExVzhxRlotNHN0RXNucUs4RWpoRHRUSVhybDZFSWFzTzFWcWkwUExjSmRwZTRFc2plWTBlTXBjZmxZb216RW5ZTW1HWW1oVjl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 택시는 매일 달리는데…자율주행 데이터로 쓰기 어려운 이유
+18. 택시는 매일 달리는데…자율주행 데이터로 쓰기 어려운 이유
    - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: 녹색경제신문
    - 원문: https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6bFZqNUdEZzFNY2xmZVZVVjI4aW84RUU4Z1E2OGRCYWNqYmdEWUhNZ2JWVW1JbHoybERLV0poZ2ZQZWdfaVRldHJhNWg4MXRWak5ycGRnWXhvT3VGQVRTYjlqU2pyQk1C?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
+19. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
    - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: cpbc News
    - 원문: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oZWNfQXBHcVNLUmtqXzJheGJZZHQtU0l3S2t3RkRIWXV2bjNBbDVWaS1PalBhVEFqNWNpSVdiNFFlNmU2dC1Ca0JsZHBqbDZa?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 에티포스가 개발한 ESAC 국내 최초 5G-V2X 통신 모뎀칩
+   - 분야: C-ITS·V2X / 게재일: 2026-12-20 / 매체: 전자신문
+   - 원문: https://news.google.com/rss/articles/CBMi5AVBVV95cUxQc08yTmRzVzBxajhWMUVqMHVXNlJWZlFGNkhyUGFkaGVuTlItQ2VFRjZxTWVySlBobDNCWHdBNFZmNE55Y0hhZTJ4d1d0RUx5eDJRdWwtZy1vRkNIb3cwZUg2VmxxYnRqVG5XX21ua196dWJ0RXN3QjdsbWZyaTdMOC1ZSkEyRG5YcDI2VUlhY0lSbmpVeWZvWnp4QmpraVhvRmVKbzlzcGYyRVItYlQzNW9GYWdKLW94NXJrUnZtaWx0Z2IzdjBnMVAzYl80VGw3RGpQSmFuZGZPRlJnUW5jM3JRN2RqVGhjSVBzR0l3WV90TWVRcTE1SGRiN3d1M1NhTXgzYTM3Yms4a2huc1BpNzJtTXNfaUZXOVp1MHNEV1hTOHhER2hIamo4a0wtTHVuUGoxQ2Z6dFpFcDk4dUE4R1RENUQtajlPQXFFLXh6OUtCdUtDWHh3YkhJN2ZrN3JzelVCNjhjeEdZRHREUXVUUHlEc0UwTFlhblVlV3VzRzEtdVA5UXdpdHdvOXppaXp0SnlEMElicDJUS0N2aTlrLWhLUENSUDdEdzdrZWRVQ0s4R2h1UzdjM1BNQ1pmUGZjYVlta0tFbEU0OFhlRndNWUM4bnVyRzRPd3VLYzVBNllYR3lUZnJUNjNtQmFGZXZZbkUyTEpOMWN1ekZXWWdGeFlfeFZlVjFfM0JFV3dSSl82NkgxVHFCZE1hanAxc2hPenhmQ1dOTXJkVVB2X2pIR3ZTUFdtT3QyZWJYdWwtYVpDTnRQZE94dHl2eHdRZ2xubnBoVlpwN2VBcjZJZ0FMeGVOeUdKV2ZZSXZjWjFONXNNSWlITmM3amJPSjlvOGVsaGMzUlBIU194a0dvdk5MQ2ducjZ4WU1NaWhTazd3TDdraWZxM3hyb0FQcjZDY0laNjZHckIzTzhORU5IeExkN3FOWjFhZ0ZWNHhhTkttZXJqWnJ1NlhLbkhIdHYzanBmQjc5NA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 

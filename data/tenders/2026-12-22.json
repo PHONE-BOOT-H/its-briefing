@@ -3689,8 +3689,8 @@
   "org_type": null,
   "project_title": "Connecting the Railway of the Greater Mekong Subregion (Phase 3)",
   "budget": {
-   "currency": "USD",
    "amount": 30000.0,
+   "currency": "USD",
    "is_project_total": false
   },
   "selection_method": "Individual Consultant Selection (ICS)",
@@ -3810,8 +3810,8 @@
   "org_type": null,
   "project_title": "Connecting the Railway of the Greater Mekong Subregion (Phase 3)",
   "budget": {
-   "currency": "USD",
    "amount": 80000.0,
+   "currency": "USD",
    "is_project_total": false
   },
   "selection_method": "Individual Consultant Selection (ICS)",
