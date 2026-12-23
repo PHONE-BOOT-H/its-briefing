@@ -461,6 +461,16 @@
   "selection_method": "Individual Consultant Selection (ICS)",
   "source_scope": "National"
  },
+ "https://selfservice.adb.org/OA_HTML/adb/xxcrs/jsp/ADBCmsCsrnDerHomepage.jsp?csrnKey=E3FDC70343FD02C401A7129872C179FE9776CE5501056A7E91B8B75591CCCCBC": {
+  "budget": {
+   "amount": 41000.0,
+   "currency": "USD",
+   "is_project_total": false
+  },
+  "org": "Asian Development Bank Regional",
+  "selection_method": "Individual Consultant Selection (ICS)",
+  "source_scope": "International"
+ },
  "https://selfservice.adb.org/OA_HTML/adb/xxcrs/jsp/ADBCmsCsrnDerHomepage.jsp?csrnKey=F499A01A3D575FC16D50A035F6A99287C1C983BD6D3F71E28245E9E111AFB0EB": {},
  "https://selfservice.adb.org/OA_HTML/adb/xxcrs/jsp/ADBCmsCsrnDerHomepage.jsp?csrnKey=F5C2A95489DE13DA59262FFD2B7BDE98A13DDE88F886F006A74CA63CD5989A79": {
   "budget": {

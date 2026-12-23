@@ -6155,19 +6155,19 @@
   "body": "우리나라와 미국의 표준 전문가*들이 함께 개발한 “한미 커넥티드 자율차** 표준화 로드맵(Korea-US CAV Standards Roadmap)”이 발간되었다.*** * (韓) 한국표준협회/한국자동차연구원 (美) SAE International ** 커넥티드 자율차(Connected Automated Vehicle): 차량, 교통 인프라, 보행자 휴대기기 등과 통신을 통해 정보를 교환하고, 주변 환경을 인지·판단하여 안전성과 성능을 향상시키는 자율차 *** 별첨 참조, SAE(미국 자동차기술자협회, www.sae.org/publications)에서 열람 가능 이번 표준화 로드맵은 2023년부터 3년의 기간에 걸쳐 개발되었으며, 한미 양국의 자율주행 산업과 이를 뒷받침하는 정책 및 표준화 동향을 분석, 향후 5년을 기준으로 양국에서 중점 추진 예정인 표준화 과제와 협력 방안을 담고 있다. 무인 택시 원격 복구 서비스, 구급차 등 긴급차량 우선 주행, 네트워크 V2X* 이용 교통안전 향상 등 자율주행 상용화에 필수적이고 양국 기업의 협력 가능성이 높은 표준화 과제들이 제시되었으며, 우리 기업들의 북미 시장 공략을 위한 강력한 '기술 나침반'이 될 것으로 기대된다. * 네트워크 V2X(Vehicle to everything): LTE·5G 등 이동통신망을 통해 클라우드·관제센터 등과 실시간으로 교통정보, 정밀지도, 소프트웨어 등을 주고 받는 통신 기술 로드맵에 제시된 표준화 작업들에는 우리 기업들이 참여하여 국내 기술을 북미 표준으로 연계할 수 있다. 실제로 2024년 우리나라(도로교통공단 등)가 개발한 자율주행 교통신호 데이터 표준(KS R 1600-3)이 북미 표준*에 성공적으로 반영된 바 있다. * SAE J2735(V2X Communication Message Set Diction",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172566/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24986": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
-  "date": null,
+  "date": "2026-12-21",
   "link": "https://www.etnews.com/20261221000344",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24987": {
   "body": "- 이소영 장관 제안으로 매달 혁신기술 체험…11월 자율주행에는 193명 참여 - 12월부터 직원 약 650명 대상, 외국어 통·번역과 정보 검색 등 체험 중소벤처기업부(장관 이소영, 이하 중기부)는 지난 11월 자율주행자동차 (FSD)체험에 이어 12월에는 인공지능(이하 AI) 안경을 두 번째 혁신기술 체험 주제로 선정하고, 직원들이 직접 착용해 보는 프로그램을 운영한다고 밝혔다. 이번 체험은 벤처·스타트업 육성 정책을 담당하는 직원들이 빠르게 변화하는 기술을 직접 경험해 보자는 이소영 장관의 제안으로 시작되었으며, 직원들이 사용자의 관점에서 혁신기술의 쓰임새와 한계를 살펴볼 수 있도록 마련되었다. 첫 번째 주제는 ‘자율주행’이었으며, 지난 11월 16일(월)부터 18일(수)까지 직원 193명이 정부세종청사 인근 도로에서 자율주행 기술이 실제 교통 상황에서 어떻게 작동하는지 살펴보았다. 두 번째 체험에서는 직원들이 AI안경을 사무실에서 직접 착용하여, 업무에 활용해 볼 계획이다. 예를 들어 외국어로 된 정책 보고서를 읽다가 AI안경에 번역을 요청하고, 생소한 용어가 나오면 음성으로 의미를 확인하거나 자료를 요약한 결과를 원문과 비교해 주요 수치 등을 검토할 예정이다. 체험 과정에서는 촬영·녹음 금지 등 보안 규정을 철저히 준수하고, AI안경은 사무실 내에서만 사용하도록 관리할 방침이다. 중기부는 앞으로 웨어러블 로봇 등으로 체험 대상을 넓혀 직원들이 벤처·스타트업의 기술과 제품이 현장에서 어떻게 쓰이는지 이해하고 정책을 마련하는 데 참고하도록 할 계획이다. 이소영 장관 및 직원들의 혁신기술 체험 모습은 영상으로 제작해 중기부 공식 유튜브 채널을 통해 공개할 예정이다. 이소영 중기부 장관은 “중기부가 혁신을 담당하는 부처인만큼, 직원들이 세상이 바뀌는 흐름을 직접 체험하고 기술 이해도",
   "date": null,
   "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1073450&parentSeq=1073450",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=24988": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -6179,7 +6179,85 @@
   "body": "산업통상부(장관 김정관, 이하 산업부)와 KOTRA(사장 강경성)는 오는 12월 21일(월)부터 ‘산업바우처’와 ‘긴급대응바우처’로 구성된 ‘2027년 수출바우처’ 참여기업 모집을 시작한다고 밝혔다. 이번 사업은 역대 최대 규모인 총 949억 원의 예산이 투입된다. 산업바우처는 총 525억 원을 투입해 중소·중견기업 1,000개사 이상을 지원한다. 특히, 기업당 지원 한도를 최대 2억 원(기존 1억원)으로 상향하고, 면접 폐지 등 절차를 과감하게 개선하여 선정 기간을 30일로 단축(기존 50일)하였다. 아울러 KOTRA 현지무역관 연계 특화 서비스와 업종별 패키지 전용 메뉴판*을 새롭게 선보여, 기업들이 자신의 상황에 맞는 최적의 서비스를 쉽고 빠르게 선택할 수 있도록 이용 편의성을 높일 예정이다. (‘27.2.12. 선정) 또한, 특정기업 편중지원을 방지하고 신규기업의 참여기회 확대를 위해 졸업제를 강화(6년 → 5년)하고 재선정 시 보조율 단계적 인하 등을 추진하여 보다 많은 기업이 지원 받을 수 있도록 하였다. * 업종별 자주 겪는 수출 애로와 대응서비스를 수출단계별로 분류하여 안내 한편, 긴급대응바우처는 총 424억 원 규모로, 급변하는 대외 통상 환경 속에서 수출기업의 애로를 적시에 해결하기 위해 기업당 최대 1.5억 원 한도로 관세·비관세 대응 애로해소를 지원하며, 연중 수시 지원(‘26.12월, ’27.4월, ’27.6월)을 통해 통상 환경 변화에 유연하게 대응하고. 평가 항목 축소와 패스트 트랙 운영을 통해 바우처를 신속하게 보급할 예정이다. (‘27.1.15. 선정) 산업부는 “급변하는 글로벌 통상 환경 속에서 우리 기업이 적기에 대응하는 것이 무엇보다 중요하다”면서, “앞으로도 행정 절차를 과감히 개선하여 수출 현장의 어려움을 가장 빠르게 해결하는 ‘속도감 있는 지원",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172567/view?utm_source=chatgpt.com",
-  "tries": 2
+  "tries": 3
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25005": {
+  "body": "총연장 51.1km, 왕복 4차로 신설… 광주~강진 이동시간 65→31분 단축 호남권 반도체 메가클러스터 배후 교통망 확충 및 남해안 관광 접근성 개선 □ 국토교통부(장관 홍지선)는 국가간선도로망 남북2축*을 구성하는 강진~광주 고속도로(고속국도 제255호)를 12월 24일(목) 오전 10시 개통한다. * 완도~광주~아산~수원~파주 등을 연결하는 총연장 521km의 남북 연결노선 ㅇ 이번 개통으로 광주 도심과 강진군이 30분대 생활권으로 연결되어 호남권 서남부 지역의 교통 접근성이 크게 향상되고, 지역 간 교류 확대와 산업·물류 경쟁력도 한층 강화될 전망이다. □ 강진~광주 고속도로는 전남광주통합특별시 강진군 작천면에서 서구 벽진동까지 총연장 51.1km의 왕복 4차로 신규 건설 노선으로, 2017년 8월 착공 이후 약 9년 만에 완공되었다. 총사업비는 2조 1,601억 원이다. ㅇ 남해고속도로와 광주 제2순환도로를 남북으로 연결하며, 영암·월출산·북영암·봉황·남나주·동나주·대촌·남광주 등 8개 나들목(IC)을 설치하여 나주시, 영암군, 강진군 등 인근 지역 주민들의 고속도로 이용 편의를 높였다. ㅇ 강진~광주 간 이동거리는 기존 국도 이용 대비 63km에서 51km로 12km(19%) 단축되고, 통행시간은 65분에서 31분으로 34분(52%) 줄어들어 연간 약 478억 원의 교통·물류비용 절감 효과가 예상된다. ㅇ 특히, 이 노선은 호남권 반도체 메가클러스터의 배후 교통망으로서, 새롭게 출범한 전남광주통합특별시의 광역교통 기반을 확충하고 광주·목포·광양 등 호남권 주요 중추도시 간 산업·경제적 연계를 강화하여 실질적인 광역생활권 형성에 기여할 것으로 기대된다. ㅇ 아울러 호남권 내륙에서 강진·해남·완도 등 남해안 관광벨트*로의 접근성이 개선되어 관광객 유입과 체류 확대를 통한 지역경",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092775",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25006": {
+  "body": "(재)자율주행기술개발혁신사업단 사업단장 공고문산업통상부 공고 제2026-781호, 과학기술정보통신부 공고 제2026-1176호, 국토교통부 공고 제2026-1696호, 경찰청 공고 제2026-67호정부는 자동차-ICT-도로교통 융합 신기술ㆍ서비스 개발 및 법·제도 개선, 표준화 등 생태계 기반마련을 통한 자율주행 융합신산업 발굴·육성을 목표로 산업통상부, 과학기술정보통신부, 국토교통부, 경찰청 공동으로 ‘자율주행기술개발혁신사업’을 추진 중입니다. 이에 동 사업을 성공적으로 이끌어 나갈 능력을 갖춘 사업단장을 다음과 같이 공모하오니 신청하여 주시기 바랍니다. 2026년 12월 22일 산업통상부, 과학기술정보통신부, 국토교통부, 경찰청 (재)자율주행기술개발혁신사업단 사업단장 공고문산업통상부 공고 제2026-781호, 과학기술정보통신부 공고 제2026-1176호, 국토교통부 공고 제2026-1696호, 경찰청 공고 제2026-67호정부는 자동차-ICT-도로교통 융합 신기술ㆍ서비스 개발 및 법·제도 개선, 표준화 등 생태계 기반마련을 통한 자율주행 융합신산업 발굴·육성을 목표로 산업통상부, 과학기술정보통신부, 국토교통부, 경찰청 공동으로 ‘자율주행기술개발혁신사업’을 추진 중입니다. 이에 동 사업을 성공적으로 이끌어 나갈 능력을 갖춘 사업단장을 다음과 같이 공모하오니 신청하여 주시기 바랍니다. 2026년 12월 22일 산업통상부, 과학기술정보통신부, 국토교통부, 경찰청 Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/BORD0201/m_69/DTL.jsp?id=N01_B&cate=&mode=view&idx=271004&key=&search=&search_regdate_s=2025-12-23&search_regdate_e=2026-12-23&order=&desc=asc&srch_prc_stts=&item_num=0&search_dept_id=&search_dept_nm=&srch_usr_nm=N&srch_usr_titl=N&srch_usr_ctnt=N&srch_mng_nm=N&old_dept_nm=&search_gbn=&search_section=&source=&search1=&lcmspage=2",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25007": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-23",
+  "link": "https://www.yna.co.kr/view/AKR20261223003000061",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25008": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-23",
+  "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822795",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25009": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://www.koit.co.kr/news/articleView.html?idxno=210603",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25010": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438010",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25011": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://www.etnews.com/20261222000094",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25012": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308128",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25013": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://blockchaintoday.co.kr/news/articleView.html?idxno=67405",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25014": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://www.hkilbo.kr/news/articleView.html?idxno=157071",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25015": {
+  "body": "정부는 12.22(화) 제54회 국무회의에서 ｢2027년 경제정책방향｣을 확정·발표하였습니다. 정부는 12.22(화) 제54회 국무회의에서 ｢2027년 경제정책방향｣을 확정·발표하였습니다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080312&menuNo=4010100",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25016": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.kbsm.net/news/view.php?idx=547154",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25017": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-22",
+  "link": "https://www.etnews.com/20261222000061",
+  "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -9695,7 +9773,7 @@
   "body": "The global robotaxi market is entering a period of rapid commercial expansion as autonomous ride-hailing services move beyond limited trials and become available across a growing number of cities. According to the report, the worldwide robotaxi fleet is forecast to increase from approximately 6,500 vehicles at the end of 2025 to 1.53 million by 2036, representing a compound annual growth rate (CAGR) of 64.4%...중략... [전 세계 로보택시 차량 대수가 2025년 6,500대에서 2036년 153만 대로 증가할 전망] 자율주행 차량 호출 서비스가 시범 운영 단계를 벗어나 점점 더 많은 도시에서 상용화됨에 따라 전 세계 로보택시 시장은 급속한 상업적 확장기에 접어들고 있습니다. 보고서에 따르면 전 세계 로보택시 차량 수는 2025년 말 약 6,500대에서 2036년 153만 대로 증가할 것으로 예상되며, 이는 연평균 복합 성장률(CAGR) 64.4%에 해당합니다. The global robotaxi market is entering a period of rapid commercial expansion as autonomous ride-hailing services move beyond limited trials and become available across a growing number of cities. According to the report, the wor",
   "date": null,
   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425259/28124/en/global-robotaxi-fleet-forecast-to-grow-from-6-500-vehicles-2025-to-1-53-million-by-2036-profiling-waymo-baidu-apollo-go-pony-ai-19-other-key-players.html",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24991": {
   "body": "[후블리-다르와드 구간에 스마트 신호등이 곧 설치되어 교통 흐름을 모니터링하고 교통 체증을 줄일 예정입니다.] 후블리-다르와드 경찰청장 부샨 보라세는 두 도시의 주요 교차로 22곳에 스마트 신호등을 설치할 예정이라고 밝혔습니다. 이 스마트 신호등은 인공지능 알고리즘을 사용하여 교통 흐름을 감지합니다. [후블리-다르와드 구간에 스마트 신호등이 곧 설치되어 교통 흐름을 모니터링하고 교통 체증을 줄일 예정입니다.] 후블리-다르와드 경찰청장 부샨 보라세는 두 도시의 주요 교차로 22곳에 스마트 신호등을 설치할 예정이라고 밝혔습니다. 이 스마트 신호등은 인공지능 알고리즘을 사용하여 교통 흐름을 감지합니다. Copyright © 2018 ITS Korea. All rights reserved.",
@@ -9719,19 +9797,19 @@
   "body": "[중국] 광저우시, 336개 지점 ITS 인프라 고도화 및 차량 5,000대 C-V2X 단말기 구축 추진 중국 광저우시는 하이주구 전역(90.4㎢)을 대상으로 약 2억 7,735만 위안 규모의 차량-도로-클라우드 통합 시범사업(1단계) 사업제안서를 승인했다. 336개 지점의 지능형 노변시설 고도화, 5G·C-V2X 통신망 및 도시 단위 클라우드 제어 플랫폼 구축, 차량 5,000대의 C-V2X 단말기 설치를 추진할 계획이다. [중국] 광저우시, 336개 지점 ITS 인프라 고도화 및 차량 5,000대 C-V2X 단말기 구축 추진 중국 광저우시는 하이주구 전역(90.4㎢)을 대상으로 약 2억 7,735만 위안 규모의 차량-도로-클라우드 통합 시범사업(1단계) 사업제안서를 승인했다. 336개 지점의 지능형 노변시설 고도화, 5G·C-V2X 통신망 및 도시 단위 클라우드 제어 플랫폼 구축, 차량 5,000대의 C-V2X 단말기 설치를 추진할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://fgw.gz.gov.cn/tzgg/xmgg/content/post_11156072.html",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24996": {
   "body": "호주 정부는 미래항공모빌리티 산업 육성과 투자 기반 마련을 위해 최초의 국가 AAM 전략을 발표했다. 도시·지역 간 교통 연결성 강화, 경제적 가치 극대화, 시장 및 인프라 계획 연계를 중점 추진하며, 2027년 정부 및 산업계 협력을 통해 국가 AAM 실행계획을 수립할 예정이다. 호주 정부는 미래항공모빌리티 산업 육성과 투자 기반 마련을 위해 최초의 국가 AAM 전략을 발표했다. 도시·지역 간 교통 연결성 강화, 경제적 가치 극대화, 시장 및 인프라 계획 연계를 중점 추진하며, 2027년 정부 및 산업계 협력을 통해 국가 AAM 실행계획을 수립할 예정이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.infrastructure.gov.au/department/media/news/preparing-australia-future-aviation",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24997": {
   "body": "[러시아] 28개 도시 ITS 성숙도 1단계 달성 전망…AI 기반 교통관리 확대 러시아 교통부는 2026년 말까지 28개 도시가 ITS 성숙도 1단계에 도달할 것으로 전망했다. 페름주에서는 3,000개 이상의 ITS 시설을 운영하며 AI 기반 교통신호 자동제어와 보행자 자동검지 기술을 적용하고 있다. 교통부는 단계적 ITS 도입을 통해 최근 5년간 평균 통행속도가 11%, 모빌리티 지표가 20% 향상됐다고 밝혔다. [러시아] 28개 도시 ITS 성숙도 1단계 달성 전망…AI 기반 교통관리 확대 러시아 교통부는 2026년 말까지 28개 도시가 ITS 성숙도 1단계에 도달할 것으로 전망했다. 페름주에서는 3,000개 이상의 ITS 시설을 운영하며 AI 기반 교통신호 자동제어와 보행자 자동검지 기술을 적용하고 있다. 교통부는 단계적 ITS 도입을 통해 최근 5년간 평균 통행속도가 11%, 모빌리티 지표가 20% 향상됐다고 밝혔다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://mintrans.gov.ru/press-center/news/13236",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=24999": {
   "body": "[베트남] 다낭시, 3,525억 동 규모 AI 기반 통합교통관제센터 및 교통감시시스템 구축 추진 베트남 다낭시는 총 3,525억 동 규모의 통합교통관제센터 및 교통감시시스템 구축계획을 발표했다. 기존 교통신호기와 CCTV를 연계하고 2028년까지 지역 교통관제센터를 운영할 계획이다. 2030년까지 AI 기반 교통상황 분석·예측 및 위반 검지 기능을 고도화하고, 교통법규 위반의 90% 이상을 전자적으로 처리하는 것을 목표로 한다. [베트남] 다낭시, 3,525억 동 규모 AI 기반 통합교통관제센터 및 교통감시시스템 구축 추진 베트남 다낭시는 총 3,525억 동 규모의 통합교통관제센터 및 교통감시시스템 구축계획을 발표했다. 기존 교통신호기와 CCTV를 연계하고 2028년까지 지역 교통관제센터를 운영할 계획이다. 2030년까지 AI 기반 교통상황 분석·예측 및 위반 검지 기능을 고도화하고, 교통법규 위반의 90% 이상을 전자적으로 처리하는 것을 목표로 한다. Copyright © 2018 ITS Korea. All rights reserved.",
@@ -9755,18 +9833,54 @@
   "body": "[미국] 뉴욕시, 로보택시 도입 검토 위한 전담조직 출범 및 자율주행차 시험운행 규정 강화 미국 뉴욕시는 로보택시 도입에 따른 교통안전, 운수종사자 고용 및 교통혼잡 등의 영향을 검토하기 위해 13개 시정부 기관이 참여하는 전담조직을 출범시켰다. 자율주행차 시험운행 데이터 보고·공개 요건을 강화하고, 시민 의견수렴과 시뮬레이션을 통해 로보택시 도입 여부 및 운행 규제체계를 검토할 계획이다. [미국] 뉴욕시, 로보택시 도입 검토 위한 전담조직 출범 및 자율주행차 시험운행 규정 강화 미국 뉴욕시는 로보택시 도입에 따른 교통안전, 운수종사자 고용 및 교통혼잡 등의 영향을 검토하기 위해 13개 시정부 기관이 참여하는 전담조직을 출범시켰다. 자율주행차 시험운행 데이터 보고·공개 요건을 강화하고, 시민 의견수렴과 시뮬레이션을 통해 로보택시 도입 여부 및 운행 규제체계를 검토할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-launches-robotaxi-task-force--tightens-testing-rul",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25003": {
   "body": "[독일] 카이저슬라우테른시, 44개 교통신호시설 현대화 및 C-ITS 구축 추진 독일 카이저슬라우테른시는 연방교통부 지원 KIMONO I 프로젝트를 통해 교통신호시설 44개소를 현대화하고 디지털 통신장비를 구축한다. 12월 둘째 주부터 남부 간선도로 7개소의 추가 공사에 착수했으며, 버스·긴급차량의 신속한 이동을 지원하고 향후 AI 기반 도로망 단위 신호제어를 추진할 계획이다. [독일] 카이저슬라우테른시, 44개 교통신호시설 현대화 및 C-ITS 구축 추진 독일 카이저슬라우테른시는 연방교통부 지원 KIMONO I 프로젝트를 통해 교통신호시설 44개소를 현대화하고 디지털 통신장비를 구축한다. 12월 둘째 주부터 남부 간선도로 7개소의 추가 공사에 착수했으며, 버스·긴급차량의 신속한 이동을 지원하고 향후 AI 기반 도로망 단위 신호제어를 추진할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.kaiserslautern.de/buerger_rathaus_politik/medienportal/pressemitteilungen/081718/index.html.de",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25004": {
   "body": "[오스트리아] 벨스시, 차세대 AI 기반 스마트 교통신호시스템 운영 개시 오스트리아 벨스시는 Yunex Traffic과 협력해 주요 교차로 3개소에 차세대 AI 교통신호시스템을 구축했다. 카메라 10대로 12종의 교통 이용자를 실시간 분류하고 교통수요에 따라 신호시간을 조정한다. 보행속도와 횡단 수요에 따른 녹색신호 자동 연장 기능과 5G·C-ITS 연계 기술도 적용했다. [오스트리아] 벨스시, 차세대 AI 기반 스마트 교통신호시스템 운영 개시 오스트리아 벨스시는 Yunex Traffic과 협력해 주요 교차로 3개소에 차세대 AI 교통신호시스템을 구축했다. 카메라 10대로 12종의 교통 이용자를 실시간 분류하고 교통수요에 따라 신호시간을 조정한다. 보행속도와 횡단 수요에 따른 녹색신호 자동 연장 기능과 5G·C-ITS 연계 기술도 적용했다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.wels.gv.at/news/detail/wels-ist-erste-oesterreichische-stadt-mit-neuesten-ki-ampeln/",
-  "tries": 2
+  "tries": 3
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25018": {
+  "body": "The U.S. Department of Transportation today launched the Drone Infrastructure Inspection Grant (DIIG) Program, a program in which Unmanned Aircraft Systems (UAS) can be used to speed up construction and repairs of critical infrastructure. The Department is investing $9 million to launch the initiative and government entities, including state and local governments, are eligible to apply. This investment builds on the Trump Administration’s push to unleash next-generation aviation technology to make everyday life safer and more efficient for Americans...중략... [트럼프 행정부의 교통부가 드론을 활용한 기반 시설 점검 현대화 프로그램을 시작했습니다.] 미국 교통부는 오늘 무인항공시스템(UAS)을 활용하여 주요 기반 시설의 건설 및 보수 작업을 신속하게 진행할 수 있도록 하는 드론 기반 시설 검사 보조금(DIIG) 프로그램을 출범했습니다. 교통부는 이 프로그램에 900만 달러를 투자하며, 주 정부 및 지방 정부를 포함한 정부 기관이 신청할 수 있습니다. 이번 투자는 트럼프 행정부가 차세대 항공 기술을 활용하여 미국인들의 일상생활을 더욱 안전하고 효율적으로 만들고자 추진해 온 정책의 일환입니다. The U.S. Department of Transportat",
+  "date": null,
+  "link": "https://www.transportation.gov/briefing-room/trumps-transportation-department-launches-drone-program-modernize-infrastructure",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25019": {
+  "body": "The demonstration used a simulated roadworks scenario based on Austin, Texas, to illustrate how different technologies can work together within a single traffic management workflow. The solution combined roadworks information from the city of Austin with traffic intelligence and road network data from TomTom. Microsoft Fabric served as the data integration and management layer, while EcoTrafiX 4 orchestrated the operational workflow. By bringing these sources together, the system demonstrated how traffic disruptions can be identified and analysed, with the resulting information translated into actionable recommendations and traffic management measures within milliseconds...중략... [Kapsch TrafficCom은 Microsoft 및 TomTom과의 협업을 통해 차세대 교통 관리 기능을 선보입니다.] 이번 시연에서는 텍사스주 오스틴을 기반으로 한 모의 도로 공사 시나리오를 사용하여 다양한 기술이 단일 교통 관리 워크플로 내에서 어떻게 협력할 수 있는지 보여주었습니다. 이 솔루션은 오스틴 시의 도로 공사 정보와 TomTom의 교통 정보 및 도로망 데이터",
+  "date": "2026-12-22",
+  "link": "https://ertico.com/kapsch-trafficcom-demonstrates-next-level-traffic-management-with-microsoft-and-tomtom",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25020": {
+  "body": "...중략...실시간으로 교통 체증에 대응하기 위해 이 시스템은 카메라, 센서 및 운영 보고서를 중앙 집중식 제어 하에 있는 354개의 신호등 교차로와 결합합니다. 이 인프라를 통해 원격으로 타이밍을 조정하고, 신호등 포화도가 높아질 경우 녹색 신호등 순환 구간과 같은 특수 동기화 기능을 활성화할 수 있습니다...중략... ...중략...실시간으로 교통 체증에 대응하기 위해 이 시스템은 카메라, 센서 및 운영 보고서를 중앙 집중식 제어 하에 있는 354개의 신호등 교차로와 결합합니다. 이 인프라를 통해 원격으로 타이밍을 조정하고, 신호등 포화도가 높아질 경우 녹색 신호등 순환 구간과 같은 특수 동기화 기능을 활성화할 수 있습니다...중략... Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-22",
+  "link": "https://www.eldiariodehoy.com/noticias/nacionales/controles-vehiculares-vmt-transporte/104655/2026/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25021": {
+  "body": "...중략...Built on Xpeng's flagship GX SUV, the robotaxi is engineered to L4 standards and uses a pure-vision solution that does not rely on LiDAR or high-definition maps. The vehicle is equipped with 4 in-house Turing AI chips delivering 3,000 TOPS of effective computing power, with driving decisions powered by the second-generation Vision-Language-Action (VLA 2.0) large model...중략... 샤오펭의 플래그십 GX SUV를 기반으로 제작된 이 로보택시는 레벨 4 표준에 맞춰 설계되었으며, 라이다나 고화질 지도에 의존하지 않는 순수 비전 솔루션을 사용합니다. 이 차량에는 3,000 TOPS의 유효 컴퓨팅 성능을 제공하는 자체 개발 튜링 AI 칩 4개가 장착되어 있으며, 주행 결정은 2세대 비전-언어-행동(VLA 2.0) 대형 모델을 기반으로 이루어집니다. ...중략...Built on Xpeng's flagship GX SUV, the robotaxi is engineered to L4 standards and uses a pure-vision solution that does not rely on LiDAR or high-definition maps. The vehicle is equipped with 4 in-house Turing AI chips delivering 3,000 TOPS of effective computing power, with driving decisions powere",
+  "date": "2026-12-22",
+  "link": "https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25022": {
+  "body": "Uber said on Tuesday that Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, the latest expansion in a multi-city partnership between the two companies. WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. The pilot is part of the U.K. government’s plan to begin trials for self-driving vehicles...중략... 우버는 화요일에 중국 자율주행차 개발업체인 WeRide가 런던에서 자율주행차 지도 제작 및 테스트를 시작할 예정이라고 밝혔는데, 이는 두 회사 간의 다도시 파트너십의 최신 확장판입니다. WeRide는 앞으로 몇 주 안에 런던에 GXR 자율주행차를 출시할 예정입니다. 이 파일럿은 자율주행차 시험을 시작하려는 영국 정부의 계획의 일환입니다. Uber said on Tuesday that Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, the latest expansion in a multi-city partnership between the two companies. WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. The pilot is part ",
+  "date": "2026-12-22",
+  "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25023": {
+  "body": "[유럽] EU, 불가리아에 4G·5G 기반 eCall 인프라 현대화 의무 이행 촉구 EU 집행위원회는 불가리아의 eCall 관련 법적 의무 미이행을 이유로 법령 위반 절차에 착수했다. 회원국은 긴급신고 접수센터 인프라를 현대화하고 4G·5G 기반 긴급신고 수신·처리 및 관련 시험을 수행해야 한다. 불가리아는 2개월 이내에 답변하고 미비점을 개선해야 한다. [유럽] EU, 불가리아에 4G·5G 기반 eCall 인프라 현대화 의무 이행 촉구 EU 집행위원회는 불가리아의 eCall 관련 법적 의무 미이행을 이유로 법령 위반 절차에 착수했다. 회원국은 긴급신고 접수센터 인프라를 현대화하고 4G·5G 기반 긴급신고 수신·처리 및 관련 시험을 수행해야 한다. 불가리아는 2개월 이내에 답변하고 미비점을 개선해야 한다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/inf_26_2491/INF_26_2491_EN.pdf#page=14",
+  "tries": 1
  }
 }
