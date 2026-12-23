@@ -60,41 +60,41 @@
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.itsinternational.com/kodiak-ai-launches-driverless-freight-service-for-ikea/
 
-12. Odisha Capital Upgrades To AI-Enabled Traffic Management To Ease Congestion
+12. The Ministry of Construction is accelerating the investment in the ITS system for the Bien Hoa - Vung Tau expressway.
+   - 분야: 신호·관제 / 게재일: 2026-12-16 / 매체: Vietnam.vn
+   - 원문: https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2UzYXZQMkl6dlJiSzlrajhsR3JuMGp5X0kyQ0oycnlCTko4blRKRUtCMWJFbEx5aGlTb1d3cEE3SHRsYkZxQXlOYkw0U3J1cVRjQnRtZHFKcE9GSFpJM0Uwa0hHSFk2WERRNy1OcnU5ek92SUxVQW1YdWtwSVlMMmtRX3FxU3hOMWZrV2NoMnp6UHVpRUR3dnhGV0k?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+13. Odisha Capital Upgrades To AI-Enabled Traffic Management To Ease Congestion
    - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: Odisha Bytes
    - 원문: https://news.google.com/rss/articles/CBMiogFBVV95cUxNam9sQWRzbDhVbGc2aFlmNUdXaXlmUzFSZXJlUHAzM1FTdGhvQ0xsUENoaTBYVGZBQjkzQjZpRHJNTV9pdWtnWnJHbi15LWwxNXN2d3plQjc2cFBLWlNKNjJ4V19MczNEMlBOUVRsbEQ3YmxKQlZ0bVlmNkJrQmdMT1V6akhkeEdjQldJSXhYV0l4Rk5BRzJtQUZ5MV96QTdKb2fSAacBQVVfeXFMTWJ5eFFJSGFMV19tYTlhRE5ieWtxYzJ0SVNpeHIyRGpydHBGYlQ5ZTB6a2gtN3hpbkJMVlJJN2R1ZGtNaFpOMnFBRTNlT0lDWjhseV9NRXpvOHFSeEtCTnFSV1RUV0dQQ3RsRFFwbGgyWFBxNV9qZ3RPRHZQSnlyLWxMSWdIQ3R0bm1Pc3FoWGZIM3Q5NXNvYk5Eb09aSktpRmRFRUdLQTg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. AI-powered traffic management system priority of council committee on IT in 2027
+14. AI-powered traffic management system priority of council committee on IT in 2027
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: Mindanao Times
    - 원문: https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2dEYWxqMVQ1MldCX0JiSlYtYlJBdk15cUFwVkUyeV9la0ZRZjlTV2pQR3BaSTNhcG5ScWxFOHZxWmJuRC1zZFk4YWh2c1pGRXpqWHliSnBBenI4dXdIT0FQSWFud0VRUUxOSGpmUVJRTDdIRlp6N2ZKV3hEOEJ4SFlXMF9JZlZueWtaUEtxUTIya0F3emZ0OUJQaDVqU282Vl9lQmF4X21Tb0dXS1MzZUxDT1U?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan
+15. Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ET Infra
    - 원문: https://news.google.com/rss/articles/CBMi8AFBVV95cUxORFVQc2pmUklXaEtHOXlBNmxZNEZUdW1fZHhxVDlQY1J5YjkwZUE5X1V6cVRrUjBaUm1oRzVrcXZnRTFFRU43Z093bWtPb1lIa19FQWwzNW5VTWJmcGpycjl2WVRiSHZpZVpGNDdrdXJOWC1wRHBDaEFqRllxeHlDbXAwbHFCalJnbWZoaEhocEJSeWZkUHlZcTdoSnVjWXEzWWtEck00Z2h4MEI2eXRZYjYwYW0wVWdkZ2MzeC12Z3g1V3l2bXhyWElVUzI3TERBS0tpc0ZiSEplbnJOYVdFQWRZTDM3QUt1NnlPMnA1V2XSAfYBQVVfeXFMT1dLaHo3SEtvZEFKNzRDT3BYcGdScDJEMTFIRXBXZ3gzTGdyWDdKZDhQNDVxQVY5YkNDOHZiUW04TEtDcXNwSklmYWdFMk9TMWtqb3RDaDVnQ0YzT202am1sZTVnNWpER21UeWRGSlNRcWh4Tnl5QUQ2czdJWEhyUmdIU2dFYWtQUVBkMzlGaXdUVU9kNXo2U3FWUE5GVDA2d2ZWanMzMDZHMHRKX3RYOU15RmVTcVMtTTFnVVhFVjR4cWdWeU9MSk1MNDhIUi02OURpb1NvTEppUlBtVHpveEVYZF8tMWd4aUNfZ1NrbnBQa084Tm9B?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. Delhi-Gurugram border: Payment glitches hit cab drivers ahead of cashless toll rollout
+16. Delhi-Gurugram border: Payment glitches hit cab drivers ahead of cashless toll rollout
    - 분야: 요금·통행료 / 게재일: 2026-12-16 / 매체: The Financial Express
    - 원문: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVGhQeGlJUHJpOVRWX2RURjk3YktoQWZ0SG5uUmpUUVNFM2pVNzEyOTU2dEE1LWQ3RFduUWhsZk1zcFNWZ081NS1MU2xGYUpzRWZvV0xFbGVOVlVubXRrTGVTY1RUOFpxYU1hLWZtNVBmLWFUcEZnVmVKeS04VmROQjJ0T0FTanh2ejJEWVFDZTRYOUxLYXF5RUliNWFScmx3WVBONFU5aTZxU3ZTSTV5cjhWZ1BGVDNLcUZfRWlsTm0xaEI0WVhnOXc0MXJtZTJFRU02Yno4MG9XX2lrMWfSAeQBQVVfeXFMT0s0UjEyWnBZbm43X3M1MTlaZlEtLVVMdEpBa1JHRS1wM2s2TXQyWUltVkhLSl9zenVpLU1UT0dXTl84NG1HVmt3ak5ZMDlJQnBfRTlybDduRzVwQnZoWXJid0hBaC1wVE1iMnBVSEd5bkJocGg4WXVsRDh6ZmlvWGVrZXI4TkNUamhOdkE5alFCTTliY0JjZlptWExCVXNEbzhkT3VDODdsX1V1WkVFN2lBSWw1Q3F4dVY1WndYUnR2VGlOZlVaSmVKWFpsRk5nU043ZTlHelNMVlRmeUFlZm5NdVNU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. DEME wins contract for maintenance dredging on the Elbe River in Germany
+17. DEME wins contract for maintenance dredging on the Elbe River in Germany
    - 분야: 산업·투자 / 게재일: 2026-12-16 / 매체: Yahoo Finance
    - 원문: https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFB4aUFiYUlXbkVCWmFEZ2FvNzV4dzF1YnZlZGE5QVRrdUtMZm9jbklwMG5vRm9VSElTemtuNFlaM1BBb2pKcFE2bUVZbnJQVlVCc1JYYVlXWHRRTXVhNHdGdXROc09JamxrMFZDVTBESlRNaW5Rd0JfRU90YWUxNVBqN19hWXZSZ2pLOFJjWXNsNDQwRmpXT2gwSThfc1J5M1RYNzFiVEJZM1d3TXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. SLB OneSubsea wins umbilical contract for ExxonMobil’s latest Guyana project
+18. SLB OneSubsea wins umbilical contract for ExxonMobil’s latest Guyana project
    - 분야: 기타 / 게재일: 2026-12-16 / 매체: Upstream Online
    - 원문: https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Boldyn Networks Wins Contract for Heathrow’s Shared 5G Network
+19. Boldyn Networks Wins Contract for Heathrow’s Shared 5G Network
    - 분야: 산업·투자 / 게재일: 2026-12-17 / 매체: Securities.io
    - 원문: https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0VIWEdNVzh5bW9PWjdoc29uRmo0bGxfU2tfalViYVFodHZIeUtaSVRSRDdVOG5sdVozdU9jSWhIOXAzUTljVDN6cFBucGFtTXhRa0drc0V4YnlvVG1rNzRTWjJjQmRtUXQxVVA5RUc4b20zUVFLOHBOa0ZYdFYzc1VQbG5tWEZ0OEh6X1ZYWXJSUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. Government Plans Major Road Safety Reform with Real-Time Traffic Monitoring, Early Warning Systems
+20. Government Plans Major Road Safety Reform with Real-Time Traffic Monitoring, Early Warning Systems
    - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: БТА
    - 원문: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmlSY1FOX205WURhcTNYMHlnQkZiMGpsMURlN0lmMU1hX09SWUlTOGdoWjlxS3B4ZGtFRVZrR3pjWnVKLTJGTjI4QTU2ZmZxM2xEcGJtWDM0aFRoNFhaN3BscGFLZXFRUXM5cVZBdWdJdWR0aTBhVUtxanMxTFdNWHNBcUt4TUtsS2xYeWxMV0ZvdFFLYm1CQUR3ZnNrZTd0eWpEUWhhQUJibS0xcVhKMVhTbzJxNHZ3YVB2WUFpV3Q?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. Traffic signal contract and New Year Classic 5K approved
-   - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: Local News Digital
-   - 원문: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjMyRkpDM2FXeTNQUE9RUWJVcVVPcll2SjB2MHhicngtVFRJUWR5WGZ5QkdFTF93U3dSS3FpUWk3dUR2OV9sSVd0MF9zX3ZOd1dzOVRwTXUzcGJsSkF4ZHFCeXFMUFU1U1lOYXcyUzdYYjJlVmpHYzh0NHdubVFiN2JQM2tUaFJCdmVORjZSVVJrc1pobFFUSm9BTURyVzljSFk3ejBQMVk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -170,17 +170,17 @@
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: CWN
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GZFRRdXNWNzUxY1pyTjRIS2lwLVJiaEdNbmxJNmFRUXNkal9hSG9mdU9uWHY4U0VKYVl0d2JpR3phWnB2dHhJdlBIZ1pSUHpIYkIyWDM2c25lOXp1RWkxSlV3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. HL클레무브, 성남서 자율주행 시험차 운전 담당자 채용
-   - 분야: 자율주행 / 게재일: 2026-12-16 / 매체: 잡포스트
-   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVmd6enBhU3M5cW56Ym04QkFUTG5SZ3NEZ282aW1NS04yMmh4WXUydmZOVlpOTHlWaHlzZ2h6ZFJvQ1ROeTFKak1Pa2ZyRldmNW5wT0FXaXZjaXBQQnFmYm1ZS09RT0dERlh1Zlhn0gFyQVVfeXFMTldUZ1ozaTl0TlZ6Wmo5V2hzNnNEbmladlpxSkJiWEZpNFExVzhxRlotNHN0RXNucUs4RWpoRHRUSVhybDZFSWFzTzFWcWkwUExjSmRwZTRFc2plWTBlTXBjZmxZb216RW5ZTW1HWW1oVjl3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
+18. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
    - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: cpbc News
    - 원문: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oZWNfQXBHcVNLUmtqXzJheGJZZHQtU0l3S2t3RkRIWXV2bjNBbDVWaS1PalBhVEFqNWNpSVdiNFFlNmU2dC1Ca0JsZHBqbDZa?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 에티포스가 개발한 ESAC 국내 최초 5G-V2X 통신 모뎀칩
+19. 에티포스가 개발한 ESAC 국내 최초 5G-V2X 통신 모뎀칩
    - 분야: C-ITS·V2X / 게재일: 2026-12-20 / 매체: 전자신문
    - 원문: https://news.google.com/rss/articles/CBMi5AVBVV95cUxQc08yTmRzVzBxajhWMUVqMHVXNlJWZlFGNkhyUGFkaGVuTlItQ2VFRjZxTWVySlBobDNCWHdBNFZmNE55Y0hhZTJ4d1d0RUx5eDJRdWwtZy1vRkNIb3cwZUg2VmxxYnRqVG5XX21ua196dWJ0RXN3QjdsbWZyaTdMOC1ZSkEyRG5YcDI2VUlhY0lSbmpVeWZvWnp4QmpraVhvRmVKbzlzcGYyRVItYlQzNW9GYWdKLW94NXJrUnZtaWx0Z2IzdjBnMVAzYl80VGw3RGpQSmFuZGZPRlJnUW5jM3JRN2RqVGhjSVBzR0l3WV90TWVRcTE1SGRiN3d1M1NhTXgzYTM3Yms4a2huc1BpNzJtTXNfaUZXOVp1MHNEV1hTOHhER2hIamo4a0wtTHVuUGoxQ2Z6dFpFcDk4dUE4R1RENUQtajlPQXFFLXh6OUtCdUtDWHh3YkhJN2ZrN3JzelVCNjhjeEdZRHREUXVUUHlEc0UwTFlhblVlV3VzRzEtdVA5UXdpdHdvOXppaXp0SnlEMElicDJUS0N2aTlrLWhLUENSUDdEdzdrZWRVQ0s4R2h1UzdjM1BNQ1pmUGZjYVlta0tFbEU0OFhlRndNWUM4bnVyRzRPd3VLYzVBNllYR3lUZnJUNjNtQmFGZXZZbkUyTEpOMWN1ekZXWWdGeFlfeFZlVjFfM0JFV3dSSl82NkgxVHFCZE1hanAxc2hPenhmQ1dOTXJkVVB2X2pIR3ZTUFdtT3QyZWJYdWwtYVpDTnRQZE94dHl2eHdRZ2xubnBoVlpwN2VBcjZJZ0FMeGVOeUdKV2ZZSXZjWjFONXNNSWlITmM3amJPSjlvOGVsaGMzUlBIU194a0dvdk5MQ2ducjZ4WU1NaWhTazd3TDdraWZxM3hyb0FQcjZDY0laNjZHckIzTzhORU5IeExkN3FOWjFhZ0ZWNHhhTkttZXJqWnJ1NlhLbkhIdHYzanBmQjc5NA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 춘천 도심 누비는 자율주행버스 타보니…내년 1월 정식 운행
+   - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: 연합뉴스
+   - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LY1Q4aWtuUmwwMFhQS0gyWnNZY0IxdXVoRzhVQTQ2c2pEd1hqaEphVVZlU2VDeWJDbFlCN2ZEa3M3dldwUE85cWJEbmRPY1FmdnlPSUJDblFGNWfSAWBBVV95cUxQUjVPNDZNemJlZURrRTcwN2V2WUtXbmFrU05vLTgtRDNSN0MzV1otRFpWTTRhbGNlOUpWV0s0cWlOMzctYXBoMjJYdnVJWHVJS1lYRWljdDNMSlBCMXQyMW8?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
