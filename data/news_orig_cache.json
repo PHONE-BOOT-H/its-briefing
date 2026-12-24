@@ -6251,7 +6251,7 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.kbsm.net/news/view.php?idx=547154",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25017": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -6263,31 +6263,31 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092776",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25026": {
   "body": "□ 국토교통부(장관 홍지선)는 12월 23일 ｢제1차 철도지하화통합개발 종합계획｣을 고시한다. ㅇ 이번 계획은 ｢철도지하화 및 철도부지 통합개발에 관한 특별법｣에 따라 처음 수립한 법정계획으로서, 전국 철도지하화 통합개발의 중장기 추진 전략, 사업추진 방향과 대상 사업 등을 담고 있다. □ 대상 사업은 서울역~금천구청역(경부선)과 온수역~인천역(경인선) 등 전국 12곳에서 철도시설과 주변 부지를 함께 개발하는 계획이며, 대상 구간의 총 연장은 122.4km, 개발구역 면적은 792만㎡이다. ㅇ 국토부는 6개의 광역 시·도가 제안한 사업들의 철도 시설계획과 부지 활용방안, 사업 실현가능성 등을 종합적으로 검토하여 신규사업 9개를 선정하고 작년에 선정된 선도사업 3개를 함께 종합계획에 반영하였다. ※ 지방정부의 제안 사업들 중 이번 계획에 반영하지 못한 사업들은 수정, 보완, 여건 변동 시 향후 계획 수립 시 반영 여부 검토 ㅇ 서울의 서울역~금천구청역(경부선), 서빙고역~도봉산역(경원선), 전남광주시 광주역(광주선), 부산의 구포~가야차량기지(경부선), 인천과 부천을 잇는 온수역~인천역(경인선), 경기 안산시의 초지역~중앙역(안산선), 안양시의 석수역~명학역(경부선), 파주시의 운정역(경의선) 구간의 철길을 지하로 옮기거나 이전하여 지상에 업무·상업·주거 및 공공시설 등을 조성하는 계획이 포함되었다. ㅇ 한편, 부산시는 부산역~부산진역 구간의 선로 위에 인공지반(데크)을 만들어 원도심과 북항을 잇는 구상을 내놓았으며, 대전시의 대전조차장과 대전역, 경기도 평택시의 서정리역도 데크화 방식으로 개발할 예정이다. □ 선도사업(3개)은 현재 기본계획 수립 중으로 ‘27년에 공공기관 예비타당성 조사에 착수할 계획이다. 신규 9개 사업에 대해서는 계획 보완과 사전타당성 조사를 거쳐 기본계획을 수립",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092777",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25029": {
   "body": "- 23일 광주 자율주행 실증도시 방문… 실증차량 시승 및 안전관리 실태 점검 □ 정의경 국토교통부 제2차관은 12월 23일 오후 광주 빛그린국가산업단지에 위치한 광주미래차모빌리티진흥원을 찾아 자율주행 실증도시 사업 추진현황을 점검하고 현장 관계자들을 격려하였다. ㅇ 이번 방문은 11월 30일 광주 자율주행 실증도시에서 실제 도로 운행이 시작되는 등 실증사업이 본격화됨에 따라 현장 운영상황을 살피고 참여기업의 건의사항과 애로사항을 청취하기 위해 마련되었다. □ 정 차관은 먼저 현대자동차와 라이드플럭스의 실증차량을 살펴보고 자율주행차량에 탑재된 센서와 제어기 등 주요 장치에 대한 설명을 들은 뒤, 실증차량에 직접 탑승하였다. ㅇ 약 25분간 빛그린국가산업단지 인근 도로를 주행하며 일반 도로와 국도, 지하차도 등 다양한 주행환경에서 자율주행차의 주행성능과 안전성을 확인하였다. □ 시승을 마친 정 차관은 진흥원 내 통합관제사무실을 찾아 운송플랫폼사인 현대자동차로부터 통합관제시스템의 구성과 운영 방식에 대한 설명을 듣고, 실증차량의 위치와 상태를 실시간으로 모니터링하는 시연을 참관하였다. ㅇ 정 차관은 “실증 규모가 확대될수록 국민의 안전을 최우선으로 한 운행관리가 중요하다”며, “실시간 모니터링을 통해 이상상황을 신속하게 파악하고 대응할 수 있도록 안전관리 체계를 꼼꼼히 점검해 달라”고 당부하였다. □ 이어 정 차관은 현대자동차, A2Z, 라이드플럭스 등 참여기업 입주공간을 찾아 실증차량에서 수집한 데이터를 전송하는 과정과 기술관제(원격지원) 시연과정을 확인하고, 기업별 실증 환경과 운영체계를 살펴보았다. ㅇ 또한 자율주행 기술개발에 힘쓰고 있는 관계자들을 격려하고, 실증사업 추진 과정에서 기업들이 겪는 어려움과 현장에서 필요한 지원사항을 청취하였다. □ 정 차관은 “자율주행 기술 경쟁력을",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092791",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25030": {
   "body": "- 로봇기업 5개사 1.2조원 투자협력 MOU, 경북대 인력양성 MOU 체결 - - 기업 현장방문, 투자기업·청년 간담회, 대구광역시장과 미래전략 논의 등 - 산업통상부(이하 산업부) 김정관 장관은 12월 23일(수) 대구를 찾아 ‘5극3특 지역 현장행보’를 이어갔다. 이번 방문은 10월 28일(수) 경북 구미 방문에 이은 10번째 5극3특 현장행보이며, 대구 방문은 지난 2월 5일(목)에 이어 두번째이다. 김정관 장관은 이날 ▲대구 산업단지 청년 오찬 간담회를 시작으로, ▲자동차부품 기업인 에스엘 성서공장을 방문한데 이어, ▲대구지역 성장엔진 투자기업 간담회, ▲로봇 공급-수요 기업 매칭데이, ▲로봇 기업 간담회를 차례로 개최하였으며, ▲추경호 대구광역시장과도 만나 지역 산업 현안을 논의하였다. 이번 현장행보는 지난 9월 국내 첫 로봇 국가첨단전략산업 특화단지로 지정된 대구·경북을 국내 로봇산업의 핵심축으로 육성하겠다는 정부의 지원 의지를 밝히는데 초점을 두었다. 아울러, 정부의 ‘5극3특 성장엔진 육성’ 정책의 속도를 가속화하는 차원에서 지역 기업 및 청년들과 직접 소통하기 위해 마련되었다. 현장행보 첫 일정으로 김정관 장관은 청년의 관점에서 현장의 목소리를 듣기 위해 대구지역 산업단지에서 근무 중인 청년들과 오찬 간담회를 갖고 산업단지의 근로·정주·문화 여건에 대한 현장의 목소리를 청취하였다. 간담회에 참석한 청년들은 산업단지 내 ▲기숙사·공공임대주택 확충, ▲출퇴근 교통 개선, ▲문화·편의시설 신축 등 청년들의 일상과 맞닿아 있는 개선사항을 건의한 한편, 산업단지 입주기업의 경쟁력 강화를 위한 아이디어도 함께 논의하였다. 김 장관은 대구 산업단지를 청년이 찾고 미래를 꿈꾸는 공간인 동시에 로봇 등 첨단산업의 거점으로 육성하겠다는 계획을 공유했다. 김정관 장관은 1월 ‘전북 완주",
   "date": null,
   "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25031": {
   "body": "- 새만금청, 대규모 기업 투자에 대비한 근로자 정주여건 개선 논의 - 지역간 정책 추진 경험 공유 및 지속적인 실무협력 방안 모색 □ 새만금개발청(청장 문성요)은 12월 23일 전남광주통합특별시를 방문해 기업 이전에 따른 근로자와 가족의 정주여건 개선 방안을 논의했다. ㅇ 이번 방문은 대규모 기업 투자가 진행 중인 두 지역이 정주여건 개선과제를 함께 발굴하고, 추진 과정의 어려움을 나누며 기관 간 소통창구를 열기 위해 마련됐다. □ 새만금개발청은 현대자동차그룹의 새만금 투자에 발맞춰 지난 11월 3일 전북특별자치도, 현대자동차그룹 등과 함께 「새만금 정주여건 개선 지역협의체」를 출범하고, 주거·교육·의료·교통·문화 등 5대 분야의 개선과제를 구체화하고 있다. ㅇ 전남광주통합특별시도 호남권 반도체 클러스터 조성에 대비해 반도체도시 정주여건 혁신 전담팀(TF)을 통해 정주여건 종합 전략을 마련 중이며, 지난 14일에는「반도체 정주여건 신속행정협의체」를 가동해 9개 개발사업의 인허가 협의를 앞당기기로 했다. □ 이날 참석 기관들은 두 지역의 추진 현황을 공유하고, 기업과 근로자가 실제로 체감할 수 있는 개선과제를 분야별로 논의했다. ㅇ 먼저 주거 분야에서는 전남광주의 미분양·공실주택 활용 구상과 새만금의 기존 주택 활용, LH 매입임대주택 연계, 전담 공인중개사 제도를 함께 공유하고, 입주 초기 주거 수요 대응 방안을 논의했다. ㅇ 이어서 교육 분야에서는 전남광주의 반도체 마이스터고와 국제학교 등 교육여건 개선 구상과 새만금의 기업 맞춤형 교육과정, 외국교육기관 유치 구상을 비교 검토하여 전문인력양성과 자녀 교육여건 개선 방안을 검토했다. ㅇ 의료 분야에서는 전남광주의 상급종합병원 중심 의료체계 구상과 새만금의 소아·분만·응급 진료 개선과 응급환자 이송체계 구축 내용을 살펴보고, 산업단지",
   "date": null,
   "link": "https://www.saemangeum.go.kr/sda/brd/view.do?nttSn=11909&key=2009074409621&pageIndex=1&sc=&sw=",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25032": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -6323,7 +6323,7 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092788",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25042": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -6353,6 +6353,24 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": "2026-12-24",
   "link": "https://www.asn24.com/news/articleView.html?idxno=606114",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25048": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.newstnt.com/news/articleView.html?idxno=735725&utm",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25050": {
+  "body": "- 인공지능(AI) 전환·공급망 위기 대응체계 구축 등 7대 추진전략 제시 - ‘35년까지 물류산업 AI 활용률 70%, 물류경쟁력지수(LPI) 세계 10위권 진입 목표 □국토교통부(장관 홍지선)와 해양수산부(장관 황종우)는 향후 10년간의 육상·해상·항공 물류 전반의 정책방향과 추진과제를 담은「제6차 국가물류기본계획」(’26~’35)을 공동으로 수립하였다. ㅇ 국가물류기본계획은「물류정책기본법」제11조에 따라 5년마다 수립하는 10년 단위의 물류분야 최상위 법정계획으로, ㅇ 이번 계획은 산학연 분과회의, 전문가 자문회의 및 공청회 등 폭넓은 의견수렴과 관계부처·지방정부 협의와 국가물류정책위원회 심의를 거쳐 확정되었다. □ 제5차 기본계획(’21~’30) 시행 이후 물류시장 매출액이 연평균 12.5% 성장하고(’20~’24), 물류경쟁력지수(LPI)가 ‘18년 25위에서 ’23년 17위로 상승하는 등 성과를 거두었으나, ㅇ 최근 전자상거래 확대로 소량·다빈도 배송 수요 급증과 지정학적 갈등에 따른 공급망 위기 대응 필요성의 증가 등 물류 환경은 급변하고 있으며, ㅇ 물류산업의 높은 AI 활용 잠재력에도 불구하고 ‘24년 운수업의 AI 이용률은 25.1%로, 전체 산업평균(32.9%)을 밑돌고 있어 첨단 기술의 현장 적용과 확산 또한 시급한 상황이다. □ 제6차 기본계획은 이러한 여건 변화를 반영하여 “스마트 혁신과 공정한 상생으로 도약하는 K-글로벌 물류강국”을 비전으로 설정하고, ㅇ 인공지능·디지털전환(AX·DX) 기반 스마트화, 물류 인프라 확충, 소비자 및 종사자 보호, 친환경 전환과 산업 생태계 조성, 공급망 위기 대응, K-물류 경쟁력 강화 등 7대 추진전략을 제시한다. ㅇ ’35년까지 물류산업의 AI 활용률을 70%로 높이고, 물류 경쟁력 지수(LPI) 순위를 세계 10위권으",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092785",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25051": {
+  "body": "- 선로작업 안전관리 통합시스템 구축, 기관 간 소통개선을 위한 거버넌스 강화 - 상태 기반 유지보수, 장비 첨단화 등 스마트 관리체계 구축으로 인적오류 예방 - 수소전기동차·트램 도입, 기후대응·사이버보안 등 미래철도안전 기반 마련 □국토교통부(장관 홍지선)는 반복적으로 발생하는 철도장애·사고를 근절하기 위해 관계기관 합동으로 ‘철도안전 강화 종합대책’을 발표하였다. ㅇ 그간 철도사고는 감소* 추세에 있으나 작업자 사망, 열차 탈선 등 동일유형 사고**가 지속 발생하고, 운행장애도 연 130~140회 발생하고 있어 보다 근본적인 대책이 필요하다는 지적이 있었다. * 사고건수: `16)124→`18)97→`20)58→`22)82→`24)46→`26)25(9월 기준) ** (작업자 사망) 청도사고(`25), 의왕사고(`26) / (탈선, `26) 경전선, 부산역, 소정리역 등 ㅇ 사고 원인 분석* 결과, ①선로 작업 안전관리의 분절화 및 안전사각지대 등 구조적 문제, ②인력중심의 작업방식(차량 정리·정비 등), ③차량·시설 노후화에 따른 임시방편 위주의 유지관리 등이 주요 원인으로 나타났다. * 10차례 안전간담회·대책회의, 지난 5년간 발표한 철도안전 대책 24건 이행현황 분석 등 ㅇ 또한, ④새로운 교통수단의 등장과 극한 기후에 따른 잠재적 위험에도 선제적으로 대응할 필요가 있는 것으로 분석되었다. * 최근(`21~`26.9) 운행장애 총 788건 중 426건(54%)은 노후화 등, 104건(13%)은 인적오류가 원인 (작업절차) 그간 관제-현장 정보 단절로 인해 안전사고가 우려되던 현장 여건과 작업 절차 등을 획기적으로 개선한다. ’27년 7월부터는 ‘사전 협의-변경-승인-투입-철수’ 등 철도작업 전 과정을 중앙·지역 관제실과 현장작업자가 실시간으로 공유할 수 있는 통합시스템을 통",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092790",
   "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
@@ -9983,19 +10001,19 @@
   "body": "[중국] 중국자동차공정연구원, 17억 800만 위안 규모 지능형 커넥티드 자동차 종합시험장 확장 추진 중국자동차공정연구원은 충칭시 다쭈구의 지능형 커넥티드 자동차 시험장 2단계 투자사업을 승인했다. 약 17억 800만 위안을 투입해 200만㎡ 규모의 부지에 지능형 커넥티드 자동차 시험구역, 성능시험도로, 고속주회로 및 완성차 시험시설을 구축하고 승용차·상용차·특수차량의 연구개발, 시험평가 및 인증을 지원할 계획이다. [중국] 중국자동차공정연구원, 17억 800만 위안 규모 지능형 커넥티드 자동차 종합시험장 확장 추진 중국자동차공정연구원은 충칭시 다쭈구의 지능형 커넥티드 자동차 시험장 2단계 투자사업을 승인했다. 약 17억 800만 위안을 투입해 200만㎡ 규모의 부지에 지능형 커넥티드 자동차 시험구역, 성능시험도로, 고속주회로 및 완성차 시험시설을 구축하고 승용차·상용차·특수차량의 연구개발, 시험평가 및 인증을 지원할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.cnstock.com/commonDetail/845754",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25028": {
   "body": "[인도] 비자야푸라시, 2027년 1월부터 AI 기반 지능형 교통관리시스템 운영 인도 비자야푸라시는 2027년 1월 1일부터 AI 기반 지능형 교통관리시스템(ITMS)을 운영할 계획이다. 주요 지점 25개소에 AI 카메라 47대를 신규 설치하고 기존 카메라 100대를 연계해 통합 영상관제망을 구축한다. 교통수요 기반 감응신호 제어, 긴급차량 우선신호 및 차량번호판 자동인식 기반 교통법규 위반 자동단속 기능을 적용한다. [인도] 비자야푸라시, 2027년 1월부터 AI 기반 지능형 교통관리시스템 운영 인도 비자야푸라시는 2027년 1월 1일부터 AI 기반 지능형 교통관리시스템(ITMS)을 운영할 계획이다. 주요 지점 25개소에 AI 카메라 47대를 신규 설치하고 기존 카메라 100대를 연계해 통합 영상관제망을 구축한다. 교통수요 기반 감응신호 제어, 긴급차량 우선신호 및 차량번호판 자동인식 기반 교통법규 위반 자동단속 기능을 적용한다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://timesofindia.indiatimes.com/city/hubballi/vijayapura-to-roll-out-ai-powered-traffic-management-system-from-jan-1-with-47-new-cameras-adaptive-signals-and-citywide-automated-e-challans/articleshow/136929930.cms",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25035": {
   "body": "...중략...이 법이 시행되면 최소 2042년까지 중국 자동차 업체들의 미국 진출이 어려워진다. 이후에도 미국 상무부가 국가안보를 이유로 규제기간을 연장할 수 있다. 정권이 교체되거나 통상정책이 바뀌어도 이 법이 시행되는 한 중국산 자동차는 미국에서 판매할 수 없기 때문에 이미 미국에서 11%대 시장을 점유하고 있는 현대차와 기아 입장에선 유리한 조건이 되는 셈이다...중략... ...중략...이 법이 시행되면 최소 2042년까지 중국 자동차 업체들의 미국 진출이 어려워진다. 이후에도 미국 상무부가 국가안보를 이유로 규제기간을 연장할 수 있다. 정권이 교체되거나 통상정책이 바뀌어도 이 법이 시행되는 한 중국산 자동차는 미국에서 판매할 수 없기 때문에 이미 미국에서 11%대 시장을 점유하고 있는 현대차와 기아 입장에선 유리한 조건이 되는 셈이다...중략... Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.newstree.kr/article/view/ntr202612230006",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25038": {
   "body": "The central government plans to roll out an Advanced Traffic Management System (ATMS) across roughly 50,000 kilometres of four-lane and wider national highways and expressways by 2029 under a ₹6,000-crore programme designed to sharpen road safety, detect crashes faster, and automate traffic enforcement...중략... [인도의 새로운 AI 고속도로 감시 네트워크는 2029년까지 어떻게 교통법규 위반자를 적발하고 생명을 구할 수 있을까요?] 중앙 정부는 도로 안전을 강화하고, 사고를 더 빠르게 감지하며, 교통 단속을 자동화하기 위해 6,000억 루피 규모의 사업을 통해 2029년까지 약 5만 킬로미터에 달하는 4차선 이상의 국도 및 고속도로에 첨단 교통 관리 시스템(ATMS)을 도입할 계획입니다. The central government plans to roll out an Advanced Traffic Management System (ATMS) across roughly 50,000 kilometres of four-lane and wider national highways and expressways by 2029 under a ₹6,000-crore programme designed to sharpen road safety, detect crashes faster, and automate traffic enforcement...중략... [인도의 새로운 AI 고속도로 감시 네트워크는 2029년까지 어떻게 교통법규 위반자를 적발하고 생명을 구할 수",
@@ -10013,6 +10031,30 @@
   "body": "...중략...According to the two companies, non-commercial testing is expected to begin in early 2027, with rides eventually available through both the Verne and Uber apps. Verne will operate the fleet, with the vehicles powered by Pony.ai’s seventh-generation autonomous driving technology. Berlin marks the third European city where the three companies are working together...중략... [Pony.ai와 Verne은 2027년 초 베를린에서 로보택시 시범 운행을 실시할 계획입니다.] 두 회사에 따르면 비상업적 테스트는 2027년 초에 시작될 예정이며, 최종적으로는 Verne과 Uber 앱 모두를 통해 탑승 서비스가 제공될 것으로 예상됩니다. Verne은 Pony.ai의 7세대 자율주행 기술이 적용된 차량으로 구성된 차량단을 운영할 예정입니다. 베를린은 이 세 회사가 협력하는 세 번째 유럽 도시입니다. ...중략...According to the two companies, non-commercial testing is expected to begin in early 2027, with rides eventually available through both the Verne and Uber apps. Verne will operate the fleet, with the vehicles powered by Pony.ai’s seventh-generation autonomous driving technolo",
   "date": "2026-12-23",
   "link": "https://driveteslacanada.ca/news/ponyai-verne-uber-berlin-robotaxi/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25047": {
+  "body": "[에콰도르] 키토시, 256개 버스노선 실시간 운행관리 및 통합전자요금징수시스템 도입 추진 에콰도르 키토시는 2027년 1월 1일부터 일반 버스 운송사업자를 통합관리 플랫폼에 연결해 256개 노선의 실시간 운행관리를 추진한다. 버스운행관리시스템(SAE)과 이용자 교통정보시스템(SIU)을 우선 연계하고, 5월에는 통합요금징수시스템(SIR)을 도입할 계획이다. [에콰도르] 키토시, 256개 버스노선 실시간 운행관리 및 통합전자요금징수시스템 도입 추진 에콰도르 키토시는 2027년 1월 1일부터 일반 버스 운송사업자를 통합관리 플랫폼에 연결해 256개 노선의 실시간 운행관리를 추진한다. 버스운행관리시스템(SAE)과 이용자 교통정보시스템(SIU)을 우선 연계하고, 5월에는 통합요금징수시스템(SIR)을 도입할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-18",
+  "link": "https://quitoinforma.quito.gob.ec/2026/12/18/desde-enero-el-transporte-publico-convencional-de-quito-inicia-una-nueva-etapa-de-modernizacion/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25052": {
+  "body": "[일본] 국토교통성, ETC 보안규격 변경 및 양자내성암호 기반 차세대 차량단말기 개발 추진 일본 국토교통성은 고속도로 통행료 결제정보의 보안 강화를 위해 2031회계연도 말(2032년 3월 말) ETC 보안규격을 변경할 계획이다. 2027년 4월부터 구형 규격 차량단말기의 신규 등록을 중단하고, 보안규격 변경 이후 기존 단말기의 이용을 단계적으로 제한한다. 또한 AI 및 양자컴퓨터 발전에 따른 보안 위협에 대응하기 위해 양자내성암호와 차세대 ITS 서비스 기능을 탑재한 새로운 차량단말기 개발을 추진한다. [일본] 국토교통성, ETC 보안규격 변경 및 양자내성암호 기반 차세대 차량단말기 개발 추진 일본 국토교통성은 고속도로 통행료 결제정보의 보안 강화를 위해 2031회계연도 말(2032년 3월 말) ETC 보안규격을 변경할 계획이다. 2027년 4월부터 구형 규격 차량단말기의 신규 등록을 중단하고, 보안규격 변경 이후 기존 단말기의 이용을 단계적으로 제한한다. 또한 AI 및 양자컴퓨터 발전에 따른 보안 위협에 대응하기 위해 양자내성암호와 차세대 ITS 서비스 기능을 탑재한 새로운 차량단말기 개발을 추진한다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.mlit.go.jp/report/press/road01_hh_002189.html",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25053": {
+  "body": "[미국] 웨이모, 2026년 로보택시 서비스 15개 도시로 확대…누적 무인 자율주행거리 6억 7,600만km 돌파 웨이모는 2026년 완전 무인 자율주행 상용 서비스 운영도시를 5개에서 15개로 확대했다. 운영 차량은 7,000대 이상이며 누적 무인 자율주행거리는 약 6억 7,600만km를 넘어섰다. 2027년 1월 5일 CES 2027 기조연설에서 향후 기술 및 사업 확장 방향을 공개할 예정이다. [미국] 웨이모, 2026년 로보택시 서비스 15개 도시로 확대…누적 무인 자율주행거리 6억 7,600만km 돌파 웨이모는 2026년 완전 무인 자율주행 상용 서비스 운영도시를 5개에서 15개로 확대했다. 운영 차량은 7,000대 이상이며 누적 무인 자율주행거리는 약 6억 7,600만km를 넘어섰다. 2027년 1월 5일 CES 2027 기조연설에서 향후 기술 및 사업 확장 방향을 공개할 예정이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-22",
+  "link": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25054": {
+  "body": "대만 교통부는 고속도로 도로작업차량 추돌사고 예방을 위해 자동차 제조사와 운전자 대상 ADAS 안전 가이드라인을 발표했다. 차량 판매 시 ADAS 기능과 한계를 설명하고 구매자의 안전교육 영상 시청 및 서명 절차를 마련하는 한편, 제조사에 도로작업차량 인식 성능 개선을 요청했다. 대만 교통부는 고속도로 도로작업차량 추돌사고 예방을 위해 자동차 제조사와 운전자 대상 ADAS 안전 가이드라인을 발표했다. 차량 판매 시 ADAS 기능과 한계를 설명하고 구매자의 안전교육 영상 시청 및 서명 절차를 마련하는 한편, 제조사에 도로작업차량 인식 성능 개선을 요청했다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-23",
+  "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961",
   "tries": 1
  }
 }
