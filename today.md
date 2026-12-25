@@ -76,25 +76,25 @@
    - 분야: 신호·관제 / 게재일: 2026-12-18 / 매체: Local News Digital
    - 원문: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjMyRkpDM2FXeTNQUE9RUWJVcVVPcll2SjB2MHhicngtVFRJUWR5WGZ5QkdFTF93U3dSS3FpUWk3dUR2OV9sSVd0MF9zX3ZOd1dzOVRwTXUzcGJsSkF4ZHFCeXFMUFU1U1lOYXcyUzdYYjJlVmpHYzh0NHdubVFiN2JQM2tUaFJCdmVORjZSVVJrc1pobFFUSm9BTURyVzljSFk3ejBQMVk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. Boost Air, linked to Pablo Casado's Hyperion Fund, wins contract to maintain Spain's state Falcon jets
-   - 분야: 산업·투자 / 게재일: 2026-12-18 / 매체: Avi-Go
-   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE02VTJNOGtzVm9SdXprMVpRMDI2cWJKeXNNMnp3dExQcHZpTmhNaVJXd09mNTQ0MUVaZ2NlSzVpWlRYcjhGUm1vOTZBeGV0QTkwRExIZHJhLThvQkR0REJkT09Xd29hcWNGS05QbWVGUGo1aXM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-17. Barrier-free toll collection system goes live at Delhi’s Jhinjholi; Ghazipur e-notices fall by half
+16. Barrier-free toll collection system goes live at Delhi’s Jhinjholi; Ghazipur e-notices fall by half
    - 분야: 요금·통행료 / 게재일: 2026-12-19 / 매체: ThePrint
    - 원문: https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3VqU0pQUzV1S0RidVpKdDhUMGV0eGt4S1EzT0RnSVlnYWhuQVFqTjNIUDZad2JvX21jOVFsNUZMcjBERzc3R0E5Y3RGTlZ3Z3d6bUFuTlgzdnE2czhWbW5Ucmxhck04VnlqX29XXzJqUXdYSnlXa2txSG9HMVpDaFBRVGRXcHBzQkZLYW0wSDl6R3NDOXl1M0hvdGllb0lGbUpUTjRLMDJMZkhPNmpFSl9VRUNKU0w5WHpmbE5jRjdDdkFjaVJycS14TWTSAdIBQVVfeXFMUDZqTW1iN2ZPeVVQOWpVMHpTVTJvblpvMm1rS2lrSFRZeXRobnpQblU5ekItbkRGVDlXYl8yZHdVaVpLRjJlQ1ptWEhOQXMxS1VVNzRRaEo0SlpwNUF1aW9wbzRoWWQ2Nm5Kd3E4SUo3TU92RVlXdlI3NTYzYlA2THVWOG9YcjVGNkR2VjNfdTFkdjNnc3o0OFdCRGswcGQ2ckxBbXNUWGtCdnh5Qmp1SkowLTh4Y1cyeU96elFFajVpWlBxbHBPRUZzQnBGLUZDZHN3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Indra Group awarded contract to deploy an advanced digital tower at Singapore airport
+17. Indra Group awarded contract to deploy an advanced digital tower at Singapore airport
    - 분야: 산업·투자 / 게재일: 2026-12-21 / 매체: ATC Network
    - 원문: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUFveEFIX0JiVExlekgxbmc5V0pGQnU4cWVEdndETTBHUUZ4NDFXYldsczUyajBrd0tnbXZHU19udGxXUnllZjc2dWUzdlRYcHkwa2FEZHlYVzBramY5TU5IN3Fmc3hKMnB5WmNhdW9na2xteUVlQ0toU3pSRDF0d1JVeGp2T1MyaHVYYWZaWFFxXzVfRDI0QS1yTUFBYWZ5dEZOeUhMb0o5ZzdpeUlXRHdlcXg0WkpWQ1FWMGd4eVdGNkNvZGIyZVFxcTJXb1phM3c2dzZMbWg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. What Do Smart Parking's (ASX:SPZ) Record FY26 Revenue and ANPR Site Growth Mean for the Parking Technology Group?
+18. What Do Smart Parking's (ASX:SPZ) Record FY26 Revenue and ANPR Site Growth Mean for the Parking Technology Group?
    - 분야: 단속·집행 / 게재일: 2026-12-21 / 매체: Kalkine
    - 원문: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYnlWN3RHdjNlQU5JbWh3LTdOc19MbHZ6cUMzNVFiMXZMQnJpWTkyLUgyMUF0MmtOa0c0S0NxU19LT0FnaC1uMTJOYlo4dXZjWFJja1pvLXpzMUczOFpJSGs0RWozSE5TLVptb2w2ZEJhTXRFUzRUdkVWcXZwTk9feE0xY28yU1hRRTZGREtJcFpUOVhIYUdsZmxCODloSUUtekdCUzBsV2NjUmlOMGlRYWhGTEtCb2RwSUkyanhQUmJpNzk1ZE82di0yUTJWTHhHMWQxSzNRMzNiaGNOZjJ6cQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
+19. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
    - 분야: 대중교통·물류 / 게재일: 2026-12-22 / 매체: finance.biggo.com
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbmE4MmtaQ1ZRcnBPZjk0ckNPWGdJMkRPd2dtVTR3UWRTUC1TNTRpUHR0OFp2emFVakYzaEJwRVZwaXdxWndsS2VsSGVNc0VkbmY2ZVlSNUZRWXM0NW1Jandn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [미국] 뉴욕시, 로보택시 도입 검토 위한 전담조직 출범 및 자율주행차 시험운행 규정 강화
+   - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
+   - 원문: https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-launches-robotaxi-task-force--tightens-testing-rul
 
 ---
 
@@ -142,45 +142,45 @@
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.chosun.com/economy/tech_it/2026/12/24/BSCUF6FZ2NCJ5GVB2PVN3KO5UE/
 
-11. 철도연, '열차자율주행 T2T 통신기술' 개발 성공
-   - 분야: 자율주행 / 게재일: 2026-12-19 / 매체: 토목신문
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE0wT3F2VjJGdUc1aEl3VGRUVDktTVVyZ29lLW9sQVcwM0d3cS1mSkVPU0tfTVFnaF9tc1ZoUjR0YnpMdnpNbzZQV29VWGhpQlJtQ2JUT2JUbV93Vm13TXJzTGNzWVZ1eUY4eVE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+11. 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: 비전21뉴스
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQkNuM1J5by04bm1qSzJmR2ppbkFMSzljTDJYR05KZkI1QVk4NnhiQy1DeUkyQTJ0ZDRUMGdqaWZ4Y2YyTWpSMGhmWF9ZeU55ci05eXBfdmJHRGNFVWpHVg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
-   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: 서프라이즈뉴스
-   - 원문: https://news.google.com/rss/articles/CBMibkFVX3lxTFBnSkpubFlrWGgtaVBZYW94VDRwSUY5Y3lMX0lMREkyOUZ0MndLc3VPcWttVWxVRTdObjJHYVdOR1RJOVAxQnctOFlKN0lyNmRtNkQ4YTRFZDI3Sm5UQThLNlJIb3FZemxFZUtKNElR?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-13. 서울의 '탈것들'...직접 타본 '무인 자율주행택시'와 '7단 따릉이'
-   - 분야: 자율주행 / 게재일: 2026-12-18 / 매체: cpbc News
-   - 원문: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oZWNfQXBHcVNLUmtqXzJheGJZZHQtU0l3S2t3RkRIWXV2bjNBbDVWaS1PalBhVEFqNWNpSVdiNFFlNmU2dC1Ca0JsZHBqbDZa?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. 에티포스가 개발한 ESAC 국내 최초 5G-V2X 통신 모뎀칩
-   - 분야: C-ITS·V2X / 게재일: 2026-12-20 / 매체: 전자신문
-   - 원문: https://news.google.com/rss/articles/CBMi5AVBVV95cUxQc08yTmRzVzBxajhWMUVqMHVXNlJWZlFGNkhyUGFkaGVuTlItQ2VFRjZxTWVySlBobDNCWHdBNFZmNE55Y0hhZTJ4d1d0RUx5eDJRdWwtZy1vRkNIb3cwZUg2VmxxYnRqVG5XX21ua196dWJ0RXN3QjdsbWZyaTdMOC1ZSkEyRG5YcDI2VUlhY0lSbmpVeWZvWnp4QmpraVhvRmVKbzlzcGYyRVItYlQzNW9GYWdKLW94NXJrUnZtaWx0Z2IzdjBnMVAzYl80VGw3RGpQSmFuZGZPRlJnUW5jM3JRN2RqVGhjSVBzR0l3WV90TWVRcTE1SGRiN3d1M1NhTXgzYTM3Yms4a2huc1BpNzJtTXNfaUZXOVp1MHNEV1hTOHhER2hIamo4a0wtTHVuUGoxQ2Z6dFpFcDk4dUE4R1RENUQtajlPQXFFLXh6OUtCdUtDWHh3YkhJN2ZrN3JzelVCNjhjeEdZRHREUXVUUHlEc0UwTFlhblVlV3VzRzEtdVA5UXdpdHdvOXppaXp0SnlEMElicDJUS0N2aTlrLWhLUENSUDdEdzdrZWRVQ0s4R2h1UzdjM1BNQ1pmUGZjYVlta0tFbEU0OFhlRndNWUM4bnVyRzRPd3VLYzVBNllYR3lUZnJUNjNtQmFGZXZZbkUyTEpOMWN1ekZXWWdGeFlfeFZlVjFfM0JFV3dSSl82NkgxVHFCZE1hanAxc2hPenhmQ1dOTXJkVVB2X2pIR3ZTUFdtT3QyZWJYdWwtYVpDTnRQZE94dHl2eHdRZ2xubnBoVlpwN2VBcjZJZ0FMeGVOeUdKV2ZZSXZjWjFONXNNSWlITmM3amJPSjlvOGVsaGMzUlBIU194a0dvdk5MQ2ducjZ4WU1NaWhTazd3TDdraWZxM3hyb0FQcjZDY0laNjZHckIzTzhORU5IeExkN3FOWjFhZ0ZWNHhhTkttZXJqWnJ1NlhLbkhIdHYzanBmQjc5NA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-15. 레고랜드~강원대 자율주행버스 내년 1월 4일부터 정식 운행
+12. 레고랜드~강원대 자율주행버스 내년 1월 4일부터 정식 운행
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: 뉴스1
    - 원문: https://news.google.com/rss/articles/CBMiVEFVX3lxTE52QzhvUzRBYXNDZE9YNFJ2NDF5aEtOVTZYa3AzNGw0alV6a3ZBR2J4NmhHbzYtSE1SVkEwS0lnS3ZrekFRbW1ZajBiaVctSFVFUDloSA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 상암 자율주행 택시 첫발…순항 속 초기 과제
+13. 상암 자율주행 택시 첫발…순항 속 초기 과제
    - 분야: 자율주행 / 게재일: 2026-12-23 / 매체: 딜라이브뉴스
    - 원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsNXpFcWRHckdYZXU4S2w2S1c0eFM2dVQ0VWlIOVVESlRXdWhwb0JZcXpvb1puRlZxSkxOcmY2MUkyTllCVkluZjJpRHI4c1pxVnRzU1J1Y0drcmZwZnNRQmVhMlotQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 자동차가 스스로 달리는 시대… 국내 자율주행 관련주 매수폭발
+14. 자동차가 스스로 달리는 시대… 국내 자율주행 관련주 매수폭발
    - 분야: 자율주행 / 게재일: 2026-12-24 / 매체: 핀포인트뉴스
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa2tONTdpNUxIRGR1dVFYMnh3OGc5MnhyU0Fud21ndmppZ2kxeHR3eXA4Tlp6RWdZMEZWWjZRNWhBOVI5UTI0V1FKNEw4eVpDaG1DbFdveTVNbEg2Z200Rm10RWh6UFVCOXA2VVRPVURsMlXSAXdBVV95cUxPTG9hd0VrZ0dGWTJ1RVBVMVFkVnVKa0pFek9CLXJpRHNaZ0RyX181bWJnaHRERGgtRXJiNzNjQmxNS1lPd2xoS3cwZkFlYkFlLWVFc2pRLUhYMGx6X05QSUFGa1pVdnhfdVBlSHo3eGY1Z2staDkwUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 고양시, 교통신호 최적화로 통행속도 높이고 대기시간 줄여
+15. 고양시, 교통신호 최적화로 통행속도 높이고 대기시간 줄여
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: 사회적경제뉴스
    - 원문: https://news.google.com/rss/articles/CBMiP0FVX3lxTE9KbGJHVk9uNFVTMHpwdXFmUGltNXFlem1ZbEJUZndZNzNUTFVZMDV0ODdhY3hLMWp4ME9qTzlvVQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 테슬라, 자율주행 시스템과 관련된 사고로 의사 사망에 대해 소송 당해
+16. 테슬라, 자율주행 시스템과 관련된 사고로 의사 사망에 대해 소송 당해
    - 분야: 자율주행 / 게재일: 2026-12-21 / 매체: VOI.ID
    - 원문: https://news.google.com/rss/articles/CBMiREFVX3lxTE9RRmR3ZkRwOUF5VzBKVGMwdDh1TUNxQXRmNXlGMmkwMTZSci1rdDBvNEoyYXJwd2o1MDZVUW5rX2d6UTg0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 中지리, 韓서 'GEEHEV' 상표출원…전기·하이브리드부터 자율주행車까지 총공세 모드
+17. 中지리, 韓서 'GEEHEV' 상표출원…전기·하이브리드부터 자율주행車까지 총공세 모드
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: 뉴시스
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DTUlLRFhyNUtpTXpGeXN2VXlSdGJJaHdnMl9TQk83RFp1LVVCTmd5aGFJR3RuQ2JyeEhoTndsRUo4ZUVUZGJSZS00dHJXLWJKNzhrVzhKbnZzXzNjZmltRtIBeEFVX3lxTE5QNU9lbl9NTW56UEVDdm1SblZPc1BHQ3JFRDkyV0xoVE13MkNlYWdjMWxubzZIR0ZfTjQxejBibDZZM2Vjc3E4TlIyQWZVcEROZEFFMlU4YS1ITU5lalRzNXhfLUxSUVVSdGlkbnRLNkFoZm1HWTh2SA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. CES 2027 기조연설 웨이모 독무대… 자율주행 상용화 박차
+   - 분야: 자율주행 / 게재일: 2026-12-23 / 매체: 핀포인트뉴스
+   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE95R2RFZnFuWEc0aWFiYzlPOW1DZVozUXIyR3BHd2lsVnRvUnVyMjJLd09uOU5Fb2F1VlB4b3M1WTBEWEltR2d0NDlkaW1LeXNjNFZpU3FGMExBSTd2TncxQ2lWa2VhckZhSVBxS2JTazJ2M2fSAXdBVV95cUxPTE5idmdqdmFZaEh0c1pCSElQTjRra0R3WVQ0dnc4T3lmY3lKVm41XzVPRm91UnQ4RmpkWjlfYWRKa2lqQmd2bHcwNGMtd1VfZmU3QkdGNWFVNGpTT0ZJY1VwTVA5UFdmbHhFVE1ERGJOUDRGYXFURQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. CES 2027, 로봇과 함께 자율주행 부각…현대차그룹 경쟁력 시험대
+   - 분야: 자율주행 / 게재일: 2026-12-23 / 매체: 뉴스티앤티
+   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE1JV1Nmc3dEdkU5ZDBIanFoaXNMX1ZsVW92cUpySWVQRTVrZzE0am44UmI5anJ6TmdMWnBCMUdJUXBBRHluRnZCVmcyakVESE5GWnhtdjhaVFhBVlI5Nmh0VU5ieHNESXctUGc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [국토부/보도자료] 철도 지하화로 도시를 다시 잇는다
+   - 분야: 대중교통·물류 / 게재일: 2026-12-23 / 매체: ITS Korea
+   - 원문: https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092777
 
 ---
 
