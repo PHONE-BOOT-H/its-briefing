@@ -48,53 +48,53 @@
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.itsinternational.com/kodiak-ai-launches-driverless-freight-service-for-ikea/
 
-9. Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan
-   - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ET Infra
-   - 원문: https://news.google.com/rss/articles/CBMi8AFBVV95cUxORFVQc2pmUklXaEtHOXlBNmxZNEZUdW1fZHhxVDlQY1J5YjkwZUE5X1V6cVRrUjBaUm1oRzVrcXZnRTFFRU43Z093bWtPb1lIa19FQWwzNW5VTWJmcGpycjl2WVRiSHZpZVpGNDdrdXJOWC1wRHBDaEFqRllxeHlDbXAwbHFCalJnbWZoaEhocEJSeWZkUHlZcTdoSnVjWXEzWWtEck00Z2h4MEI2eXRZYjYwYW0wVWdkZ2MzeC12Z3g1V3l2bXhyWElVUzI3TERBS0tpc0ZiSEplbnJOYVdFQWRZTDM3QUt1NnlPMnA1V2XSAfYBQVVfeXFMT1dLaHo3SEtvZEFKNzRDT3BYcGdScDJEMTFIRXBXZ3gzTGdyWDdKZDhQNDVxQVY5YkNDOHZiUW04TEtDcXNwSklmYWdFMk9TMWtqb3RDaDVnQ0YzT202am1sZTVnNWpER21UeWRGSlNRcWh4Tnl5QUQ2czdJWEhyUmdIU2dFYWtQUVBkMzlGaXdUVU9kNXo2U3FWUE5GVDA2d2ZWanMzMDZHMHRKX3RYOU15RmVTcVMtTTFnVVhFVjR4cWdWeU9MSk1MNDhIUi02OURpb1NvTEppUlBtVHpveEVYZF8tMWd4aUNfZ1NrbnBQa084Tm9B?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+9. AI-powered traffic management system priority of council committee on IT in 2027
+   - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: Mindanao Times
+   - 원문: https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2dEYWxqMVQ1MldCX0JiSlYtYlJBdk15cUFwVkUyeV9la0ZRZjlTV2pQR3BaSTNhcG5ScWxFOHZxWmJuRC1zZFk4YWh2c1pGRXpqWHliSnBBenI4dXdIT0FQSWFud0VRUUxOSGpmUVJRTDdIRlp6N2ZKV3hEOEJ4SFlXMF9JZlZueWtaUEtxUTIya0F3emZ0OUJQaDVqU282Vl9lQmF4X21Tb0dXS1MzZUxDT1U?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 10. Hanoi to establish Traffic Management and Maintenance Center from January 1, 2027
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMiogFBVV95cUxONm9oV3BLeGdORmxGbkNaVXZoZElVMnAwSkpyNHBvaktJdEUxOU1neTZRejllZjZMVWQzcGF1cTUzcXZwTXhQcEgxYzB5YU4xU3o0T1NFdUFLbkZ6MFJzb3doOVZaaUlRaVJSVDZuSk5PN3Juc3RPTEZZcGkxcDJlZWdieHpEZDVPcUtiUzhxMnZ6enNtNW9iQlY5TEk0dG00aEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. Barrier-free toll collection system goes live at Delhi’s Jhinjholi; Ghazipur e-notices fall by half
+11. Cabinet approves Rs 1,789 crore intelligent traffic management system for Delhi
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: DD News
+   - 원문: https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzBxT0sxTEdCUnEwTEdybVlFSFB5bU9xaVhwVUxHcjhueWRXM3VLdTRTRjdkUnFxQUlnUXVaVjNleDBuMFQxNE9QclV0N0doVHFxTUkzcmZidjE4SFA2bmU0WHpROWlwVm52bTViY3Y1R2drZzdrMFVRajhGbFd6eDczUm53Y0VLRGxNa0FzeUhnRXczQmprRE9GZ1FnMmlvVTh1WUV5cw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+12. Rajasthan: Advanced Traffic Management Systems approved across 2,447 km of NHs in state
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: News On AIR
+   - 원문: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnhOQ0ZGd2VaOXhiVDRiOHZUemNTcWdWRWs5SnhWUWRDekd6Y1RfZXZFeEFDVnE4T2hLUFV5UEJpZ1R1LTEtSVBKc053elNJTWZqUDg0eWZJbVcyTzJrYmV5eVByeEE4UnAzRHJ4ZmNuSUtMNTBnUDRBVEczdG9hWEtveUVIR1ZLUThEbUxaZGZ0cTdKbnJXdjhjNUx6VVBiWmNWYkpSVmE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+13. Barrier-free toll collection system goes live at Delhi’s Jhinjholi; Ghazipur e-notices fall by half
    - 분야: 요금·통행료 / 게재일: 2026-12-19 / 매체: ThePrint
    - 원문: https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3VqU0pQUzV1S0RidVpKdDhUMGV0eGt4S1EzT0RnSVlnYWhuQVFqTjNIUDZad2JvX21jOVFsNUZMcjBERzc3R0E5Y3RGTlZ3Z3d6bUFuTlgzdnE2czhWbW5Ucmxhck04VnlqX29XXzJqUXdYSnlXa2txSG9HMVpDaFBRVGRXcHBzQkZLYW0wSDl6R3NDOXl1M0hvdGllb0lGbUpUTjRLMDJMZkhPNmpFSl9VRUNKU0w5WHpmbE5jRjdDdkFjaVJycS14TWTSAdIBQVVfeXFMUDZqTW1iN2ZPeVVQOWpVMHpTVTJvblpvMm1rS2lrSFRZeXRobnpQblU5ekItbkRGVDlXYl8yZHdVaVpLRjJlQ1ptWEhOQXMxS1VVNzRRaEo0SlpwNUF1aW9wbzRoWWQ2Nm5Kd3E4SUo3TU92RVlXdlI3NTYzYlA2THVWOG9YcjVGNkR2VjNfdTFkdjNnc3o0OFdCRGswcGQ2ckxBbXNUWGtCdnh5Qmp1SkowLTh4Y1cyeU96elFFajVpWlBxbHBPRUZzQnBGLUZDZHN3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. Indra Group awarded contract to deploy an advanced digital tower at Singapore airport
+14. Indra Group awarded contract to deploy an advanced digital tower at Singapore airport
    - 분야: 산업·투자 / 게재일: 2026-12-21 / 매체: ATC Network
    - 원문: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdUFveEFIX0JiVExlekgxbmc5V0pGQnU4cWVEdndETTBHUUZ4NDFXYldsczUyajBrd0tnbXZHU19udGxXUnllZjc2dWUzdlRYcHkwa2FEZHlYVzBramY5TU5IN3Fmc3hKMnB5WmNhdW9na2xteUVlQ0toU3pSRDF0d1JVeGp2T1MyaHVYYWZaWFFxXzVfRDI0QS1yTUFBYWZ5dEZOeUhMb0o5ZzdpeUlXRHdlcXg0WkpWQ1FWMGd4eVdGNkNvZGIyZVFxcTJXb1phM3c2dzZMbWg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. What Do Smart Parking's (ASX:SPZ) Record FY26 Revenue and ANPR Site Growth Mean for the Parking Technology Group?
+15. What Do Smart Parking's (ASX:SPZ) Record FY26 Revenue and ANPR Site Growth Mean for the Parking Technology Group?
    - 분야: 단속·집행 / 게재일: 2026-12-21 / 매체: Kalkine
    - 원문: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYnlWN3RHdjNlQU5JbWh3LTdOc19MbHZ6cUMzNVFiMXZMQnJpWTkyLUgyMUF0MmtOa0c0S0NxU19LT0FnaC1uMTJOYlo4dXZjWFJja1pvLXpzMUczOFpJSGs0RWozSE5TLVptb2w2ZEJhTXRFUzRUdkVWcXZwTk9feE0xY28yU1hRRTZGREtJcFpUOVhIYUdsZmxCODloSUUtekdCUzBsV2NjUmlOMGlRYWhGTEtCb2RwSUkyanhQUmJpNzk1ZE82di0yUTJWTHhHMWQxSzNRMzNiaGNOZjJ6cQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
+16. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
    - 분야: 대중교통·물류 / 게재일: 2026-12-22 / 매체: finance.biggo.com
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbmE4MmtaQ1ZRcnBPZjk0ckNPWGdJMkRPd2dtVTR3UWRTUC1TNTRpUHR0OFp2emFVakYzaEJwRVZwaXdxWndsS2VsSGVNc0VkbmY2ZVlSNUZRWXM0NW1Jandn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. [미국] 뉴욕시, 로보택시 도입 검토 위한 전담조직 출범 및 자율주행차 시험운행 규정 강화
+17. [미국] 뉴욕시, 로보택시 도입 검토 위한 전담조직 출범 및 자율주행차 시험운행 규정 강화
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-launches-robotaxi-task-force--tightens-testing-rul
 
-16. Cow dung-covered number plates to evade tolls: Nitin Gadkari reveals bikers' bizarre tricks in Parliament Winter Session
+18. Cow dung-covered number plates to evade tolls: Nitin Gadkari reveals bikers' bizarre tricks in Parliament Winter Session
    - 분야: 요금·통행료 / 게재일: 2026-12-23 / 매체: India Today
    - 원문: https://news.google.com/rss/articles/CBMixwFBVV95cUxQUDZJelZWVk90Yk4tZG41NzR0NFZwdGpsNHlBT1p2OXBoc0pHQWtUcHpnSDFKUW0wRWVoSTlyY2o2UXNleEt3RHpoOHVGaGc1N2F6RnhVdnJqSS1YZFY5RnVNbVdiN0RmV2ZQekZZQnRqcmFnRmprMlhtYUNaNmlfYU1HVjRGMEhvNGlTbTBEVHI3Z0ItWFRKcUZLUWk2UEU2ZVcydldDMUJJQWc4ZzBKUkhmamtiWnVpZ2lMSWJoQnhZdjlxTVFv?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. [영국] Uber and WeRide expand self-driving vehicle partnership to London
+19. [영국] Uber and WeRide expand self-driving vehicle partnership to London
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
 
-18. [엘살바도르] 연말 교통대책 가동…교차로 354곳 중앙 원격제어로 '그린웨이브' 운영
+20. [엘살바도르] 연말 교통대책 가동…교차로 354곳 중앙 원격제어로 '그린웨이브' 운영
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.eldiariodehoy.com/noticias/nacionales/controles-vehiculares-vmt-transporte/104655/2026/
-
-19. Aecom wins contract to help design HS2’s overhead electrification system with Colas
-   - 분야: 산업·투자 / 게재일: 2026-12-24 / 매체: New Civil Engineer
-   - 원문: https://news.google.com/rss/articles/CBMizwFBVV95cUxNbzNFUFhGRGFUSTB5M2YwY0c1VDRtM1ZSXzFKejlabmpvV09UbmZjWldTU1lEeEl2ZTRzQU53bGFRTm5ZeXNlVjZTYWZ5VzdRc3FmTmhteEREc2NfUVgwWEM3Y3JDemhIQjA5MnYtTnBiZjhDUmREYlFjb0ZhRHg5bnY1cXAzQjdMcUxhQjFsQmZDcVE1Wl9yZ19tSzNMYzM4UDd3UEp6Rjc0VkRtR1BGSG5xV29aU1BWRzJ5d2dmeG9WWXJRMkhlQVNZMWcwVUk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. Traffic Monitoring in Jakarta During Christmas 2026: Smooth Flow on Toll and Non-Toll Roads
-   - 분야: 요금·통행료 / 게재일: 2026-12-25 / 매체: Kompas.com
-   - 원문: https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlVwNnZkcDB5SzlrbnFGVkJ6eHdiOGd0bXZUZ2FraWpTd29jWjBHWmJObk51U1pKaWZyR1IwNDRyTnllRWlJOTZ5UmlLZTBHazJZWk5VNXVRX3ZfMEtHZ0ttSXBhNjdtZ0k3aHhpX1pKUWFORjk5dGVaVTNqN0FSZmhOWUVVdUZWbHNIakVuOWZpTTVmN0l5eXJFSHByREtZQW9tQ0FiT3NielJvbmIzWVE5MUtKX1F4TzVCQ1J3TDc5VUx4SGc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -206,10 +206,6 @@
   - 마감 2027-01-07 / 발주처 GRAD ZAGREB
   - 원문: https://ted.europa.eu/en/notice/-/detail/893381-2026
 
-- [폴란드] Poland – Feasibility study, advisory service, analysis – Aktualizacja Planu Zrównoważonej Mobilności Miejskiej dla Koszalińsko-Kołobrzesko-Białogardzkiego Obszaru Funkcjonalnego 2021-2030
-  - 마감 2027-01-08 / 발주처 Gmina Miasto Koszalin
-  - 원문: https://ted.europa.eu/en/notice/-/detail/882468-2026
-
 - [프랑스] France – Signalling equipment – Études et fourniture d’Équipements Bord STM KVB et autres prestations associées
   - 마감 2027-01-11 / 발주처 SPL SPIIT - SOCIETE PUBLIQUE INTERREGIONALE DES INVESTISSEMENTS EN FAVEUR DES TRANSPORTS
   - 원문: https://ted.europa.eu/en/notice/-/detail/898191-2026
@@ -245,3 +241,7 @@
 - [폴란드] Poland – Electronic bulletin boards – Dostawa, montaż i uruchomienie 67 dwustronnych elektronicznych tablic informacji pasażerskiej (DIP) w 66 lokalizacjach na terenie miasta Wałbrzych
   - 마감 2027-01-21 / 발주처 Gmina Wałbrzych - Miasto na Prawach Powiatu
   - 원문: https://ted.europa.eu/en/notice/-/detail/894885-2026
+
+- [불가리아] Bulgaria – Traffic lights – „Текущ ремонт на светофарни уредби и внедряване на интелигентна транспортна система за управление на движението и автоматична система за наблюдение и преброяване на трафика на кръстовища, на територията на община Русе, включително доставка на необходимите модули и елементи“
+  - 마감 2027-01-21 / 발주처 ОБЩИНА РУСЕ
+  - 원문: https://ted.europa.eu/en/notice/-/detail/894767-2026
