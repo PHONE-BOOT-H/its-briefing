@@ -52,17 +52,17 @@
    - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.itsinternational.com/kodiak-ai-launches-driverless-freight-service-for-ikea/
 
-10. AI-powered traffic management system priority of council committee on IT in 2027
-   - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: Mindanao Times
-   - 원문: https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2dEYWxqMVQ1MldCX0JiSlYtYlJBdk15cUFwVkUyeV9la0ZRZjlTV2pQR3BaSTNhcG5ScWxFOHZxWmJuRC1zZFk4YWh2c1pGRXpqWHliSnBBenI4dXdIT0FQSWFud0VRUUxOSGpmUVJRTDdIRlp6N2ZKV3hEOEJ4SFlXMF9JZlZueWtaUEtxUTIya0F3emZ0OUJQaDVqU282Vl9lQmF4X21Tb0dXS1MzZUxDT1U?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+10. Vijayapura to roll out AI-powered traffic management system from Jan 1, with 47 new cameras, adaptive sig
+   - 분야: 신호·관제 / 게재일: 2026-12-21 / 매체: The Times of India
+   - 원문: https://news.google.com/rss/articles/CBMivgJBVV95cUxNSWlIaElja2pwYmlSMHJqTzBjUFNpTzhGcm5lSHZfc00zSDc4enl2R0JzTVNpYlBTYVdwc1J4OEpIQU4yaUxNNVItSVlCY045Y1dMTHdDbmlwQi1waXpPc1ZtSTNaTXZuQ1dhbFlHWVVuZnNhUGg2eUxFMGkwSzhVLXJweTd3VkpXQUgzdWFqc0k5YjFxYnNiUm1yTFZfRHJkSm1JUGg5OWtPaXdfWkEyODdjYVE3VnhNY1A4VDFjY01DZENwLUJpd21GX0NGOUFKZld5b3VwNEpvSzFndU8wU2dONWNTNWtBUERTQU1Ta1pqam0yVG8zTmYtQ1FIY2xKSGd3TjZHQmlvc2FiZ21BQl9DTnRxUzFOMWFxdlNndzJFYTNzUS10Q3JqdUlEdmN2RHJRT2tfV0dQM1JvcHfSAcMCQVVfeXFMTXFVY0k4VlVlVFBRRmxyYUlyWGo4d1lXbzR4ZThReGJGelQwR3I0V29xMWU5WmxaakhDVTFtaHhzRnVfNU5CVWl6NGx3T3VwSW1oZFloNi1iUU9tU1B5UmdhajViaXItU0p0c2NZRUd4U3Nscmh4TWVRWVdteUt0bnFrYmdDbHhyR1lOQkJpZzVhelhhNzJpb25SekYtQjczQUxtMFBTQVFuREsxblg2b2R0Y0lJV1V2eklrTXpYY00tOGZHc2dMcDBQZVY2RkxzdEtYNWRjZDdQZ1dhejFWM0RrRng4NFV4RloyVXg3bzB2NmtLTGtNZkFwazU3aGhxQmNITG9uLXRQeEViRENRSUxNbkpOVmVqWGhGYlp3SjNCemF2Rk1JUTk4cFExdE1pejNJYm5NNEdBMmtKSlRIa3RFVUk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. Hanoi to establish Traffic Management and Maintenance Center from January 1, 2027
+11. Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan
+   - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ET Infra
+   - 원문: https://news.google.com/rss/articles/CBMi8AFBVV95cUxORFVQc2pmUklXaEtHOXlBNmxZNEZUdW1fZHhxVDlQY1J5YjkwZUE5X1V6cVRrUjBaUm1oRzVrcXZnRTFFRU43Z093bWtPb1lIa19FQWwzNW5VTWJmcGpycjl2WVRiSHZpZVpGNDdrdXJOWC1wRHBDaEFqRllxeHlDbXAwbHFCalJnbWZoaEhocEJSeWZkUHlZcTdoSnVjWXEzWWtEck00Z2h4MEI2eXRZYjYwYW0wVWdkZ2MzeC12Z3g1V3l2bXhyWElVUzI3TERBS0tpc0ZiSEplbnJOYVdFQWRZTDM3QUt1NnlPMnA1V2XSAfYBQVVfeXFMT1dLaHo3SEtvZEFKNzRDT3BYcGdScDJEMTFIRXBXZ3gzTGdyWDdKZDhQNDVxQVY5YkNDOHZiUW04TEtDcXNwSklmYWdFMk9TMWtqb3RDaDVnQ0YzT202am1sZTVnNWpER21UeWRGSlNRcWh4Tnl5QUQ2czdJWEhyUmdIU2dFYWtQUVBkMzlGaXdUVU9kNXo2U3FWUE5GVDA2d2ZWanMzMDZHMHRKX3RYOU15RmVTcVMtTTFnVVhFVjR4cWdWeU9MSk1MNDhIUi02OURpb1NvTEppUlBtVHpveEVYZF8tMWd4aUNfZ1NrbnBQa084Tm9B?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+12. Hanoi to establish Traffic Management and Maintenance Center from January 1, 2027
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMiogFBVV95cUxONm9oV3BLeGdORmxGbkNaVXZoZElVMnAwSkpyNHBvaktJdEUxOU1neTZRejllZjZMVWQzcGF1cTUzcXZwTXhQcEgxYzB5YU4xU3o0T1NFdUFLbkZ6MFJzb3doOVZaaUlRaVJSVDZuSk5PN3Juc3RPTEZZcGkxcDJlZWdieHpEZDVPcUtiUzhxMnZ6enNtNW9iQlY5TEk0dG00aEE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-12. Rajasthan: Advanced Traffic Management Systems approved across 2,447 km of NHs in state
-   - 분야: 신호·관제 / 게재일: 2026-12-23 / 매체: News On AIR
-   - 원문: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnhOQ0ZGd2VaOXhiVDRiOHZUemNTcWdWRWs5SnhWUWRDekd6Y1RfZXZFeEFDVnE4T2hLUFV5UEJpZ1R1LTEtSVBKc053elNJTWZqUDg0eWZJbVcyTzJrYmV5eVByeEE4UnAzRHJ4ZmNuSUtMNTBnUDRBVEczdG9hWEtveUVIR1ZLUThEbUxaZGZ0cTdKbnJXdjhjNUx6VVBiWmNWYkpSVmE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 13. Cabinet approves Rs 1,789 crore intelligent traffic management system for Delhi
    - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: DD News
@@ -154,9 +154,9 @@
    - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: ITS Korea
    - 원문: https://www.chosun.com/economy/tech_it/2026/12/24/BSCUF6FZ2NCJ5GVB2PVN3KO5UE/
 
-14. [KAN] 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
-   - 분야: 신호·관제 / 게재일: 2026-12-25 / 매체: 코리아아트뉴스
-   - 원문: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JRXNGZEh6Z1JFWE1EY2dWb3JBd181cTQxV0t6SXR1d21rNldsT0E5cnRrdURDVEtia0Y1NFI2aVFCNGtVWnE2NjVmOGo3T1E?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+14. 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: HKBC환경방송
+   - 원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CdTItRWpPc21sUWFMeWMySDJZMm9lMlF1Q2o3UWF6NXdBQ2pwNnFWczB4aXBPblNpcXN5NElDSXVhOUJydTJPRHZXWm43VkFXVkdBUGFDUWxXelZSZDlfNGtCNNIBZ0FVX3lxTE5wTFpId1REbHFuN0xIQXZleUNnYlBUS25fUS1vbFVJSlJQTFFScGg2YzNWUER0LXhoeTJBdDNoNVBFVkQ5amRyODJwcTZWLXFfM21kd01wV0pvVFdGRUNHZ25qSjNoeEk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 15. 에티포스가 개발한 ESAC 국내 최초 5G-V2X 통신 모뎀칩
    - 분야: C-ITS·V2X / 게재일: 2026-12-20 / 매체: 전자신문
@@ -174,13 +174,13 @@
    - 분야: 신호·관제 / 게재일: 2026-12-21 / 매체: 연합뉴스
    - 원문: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wa01NYzB3N0wxU0kyLXNyYkZJTk5Ramx2ZUgyVXU5RXhjU0J0U0RKUGZJLUJYZ1pxdnlGUTRZY3JmNkhzeFlfM2pBWmRqS1ZORWtTY2RwUDZBRkHSAWBBVV95cUxOUkNvQ2FrQUdQOHRrSnpFcmZzVllPNm9GdkptdXQ5a1BOQ2l0bjZocDZabThFSmVsX19RbTcwMXpCdEgyOTZUWld1dDNjZlNXRm5QSi14QU95MVJkS0NFa3c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 전기안전공사, 가로등·교통신호등 원격점검 전국 확대 추진한다
-   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: 에너지데일리
-   - 원문: https://news.google.com/rss/articles/CBMickFVX3lxTE1SdEM3dTdiQWxCa1hySFpBb2dtWS1aNnNjY1NKXzFUdV8zR1dubnpqQVc1aGQyXzlScXNpT0tyYkhaR3V4T0hwVDJ1MjhpUVhLQmlBbWVYRF84Q1ZQNy13ZG02R3pCclI2b3R6dlJYcnlkUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+19. 뉴빌리티, 美 대학 캠퍼스 4곳에 자율주행 배달로봇 50대 공급
+   - 분야: 자율주행 / 게재일: 2026-12-21 / 매체: 전자신문
+   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwSEpITmktUjBQMlA3TmF1TzV2WWU5Nm92dTJ1c193TDNSQ0NTM0JCQzJCVFlkb2N0UnpMeDdHZW42cllBelhXR2dPd2YwZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 한미 자율주행 표준 공동 로드맵 마련…5년간 협력 과제 제시
-   - 분야: 자율주행 / 게재일: 2026-12-20 / 매체: 뉴시스
-   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wMmlyUnJURHJYaEJXbF9SUEp5MVdOT2ozSGRieFdlY1FPNnZJYldVY2NTakR4Yld1UVRrV3ZQUkN0ZzZ3c3hmaGh5dkgzLXl6UWNrVm1wSlJ3cFhwNVZRTNIBeEFVX3lxTE1XQTBRTHloOGlVRVNhS2NrRl9idEpocHFQUWJaNFlfeWxBd0NOWS1WSlJjcUtFejV5RDNXTDJEUWJkUmJ2Q1d0cGdpdlFvMjg0UE1kcXJZdEwtYmhQTC1JTzc0Nl94aU94YUt1bHpaM2RhS29DZnJZUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+20. [여성 과학자로 산다는 것] 연구실에서 정책자문까지, 자율주행 31년
+   - 분야: 자율주행 / 게재일: 2026-12-25 / 매체: 여성신문
+   - 원문: https://news.google.com/rss/articles/CBMib0FVX3lxTFBObGtVa1BJUUpMLTdMcHpuSXFtYzRyT3doOFZYVnliN1dXeHVqbVRhQnloc1YtWTloTEpmLTdZb3IwbWs5aTkxU0hDbGVzSm5qNmYwbnV1R0ZoeXRaRzhMWHhOTmVrQnZLRXpnUlp4UdIBc0FVX3lxTFBBRXdmU0JnT01HdmE5enZuZWxkV0l4QV9OaDRzN0ppZmdHMEVSUHk2ZU5Zb3p1LWpWcHV6cC1aX0Z5elp3MjFCQUcyS3l6cU1uLWtZTERwSVV4WENMbE0xQ1M1a21rREJ3X3JaUVZuMExOanM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
