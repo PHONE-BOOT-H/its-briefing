@@ -1309,6 +1309,58 @@
  },
  {
   "schema_version": 3,
+  "id": "ted-903730-2026",
+  "kind": "tender",
+  "source": "TED",
+  "type": "입찰",
+  "country": "GRC",
+  "country_ko": "그리스",
+  "title": "Greece – Signalling equipment – Διακήρυξη 26017/2026 Ανοικτού Ηλεκτρονικού Διαγωνισμού Άνω των Ορίων για την ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ EKATO (100) ΝΕΩΝ ΑΥΤΟΜΑΤΩΝ ΣΥΣΤΗΜΑΤΩΝ ΙΣΟΠΕΔΩΝ ΔΙΑΒΑΣΕΩΝ (ΑΣΙΔ) SIL4 ΣΤΑ ΤΜΗΜΑΤΑ ΓΡΑΜΜΗΣ ΘΕΣΣΑΛΟΝΙΚΗ – ΕΙΔΟΜΕΝΗ, ΘΕΣΣΑΛΟΝΙΚΗ-ΑΛΕΞΑΝΔΡΟΥΠΟΛΗ, ΘΕΣΣΑΛΟΝΙΚΗ-ΦΛΩΡΙΝΑ, ΣΤΡΥΜΩΝΑ-ΠΡΟΜΑΧΩΝΑ, ΠΕΙΡΑΙΑΣ – ΠΛΑΤΥ ΚΑΙ ΑΛΕΞΑΝΔΡΟΥΠΟΛΗ – ΟΡΜΕΝΙΟ, ΜΕΤΑ ΤΗΣ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ ΠΛΗΡΟΥΣ ΣΥΝΤΗΡΗΣΗΣ ΚΑΙ ΑΡΣΗΣ ΒΛΑΒΩΝ.",
+  "project_title": null,
+  "org": "ΣΙΔΗΡΟΔΡΟΜΟΙ ΕΛΛΑΔΟΣ ΜΑΕ",
+  "org_type": "중앙 공기업",
+  "budget": {
+   "currency": "EUR",
+   "amount": 25000000.0,
+   "is_project_total": false
+  },
+  "nature": "물품",
+  "selection_method": "최저가",
+  "source_scope": null,
+  "contact_name": null,
+  "contact_email": "dipef@hellenicrailways.gr",
+  "contact_phone": "2105297711",
+  "duration": "46개월",
+  "funder": null,
+  "terms": {
+   "참여 제한": "제한 없음",
+   "GPA 적용": "예",
+   "선정기준 출처": "공고에 명시",
+   "수행 지역(NUTS)": "EL303",
+   "프레임워크": "프레임워크 아님",
+   "입찰 유효기간": "12개월",
+   "절차 유형": "일반경쟁"
+  },
+  "published": "2026-12-28",
+  "deadline": "2027-02-01",
+  "deadline_time": "10:00",
+  "ref_no": "903730-2026",
+  "link": "https://ted.europa.eu/en/notice/-/detail/903730-2026",
+  "cpv": [
+   "34942000"
+  ],
+  "score": 52,
+  "score_hits": [
+   "cpv:34942000",
+   "signalling"
+  ],
+  "already_posted": false,
+  "collector": "ted",
+  "first_seen": "2026-12-28",
+  "notes": null
+ },
+ {
+  "schema_version": 3,
   "id": "ted-901182-2026",
   "kind": "tender",
   "source": "TED",

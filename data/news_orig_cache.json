@@ -6443,12 +6443,24 @@
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092797",
-  "tries": 1
+  "tries": 2
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25066": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092792",
+  "tries": 2
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25068": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.mcee.go.kr/home/web/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardId=1918210&boardMasterId=939&boardCategoryId=&decorator=",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25069": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132117",
   "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
@@ -10133,6 +10145,42 @@
   "body": "대만 교통부는 고속도로 도로작업차량 추돌사고 예방을 위해 자동차 제조사와 운전자 대상 ADAS 안전 가이드라인을 발표했다. 차량 판매 시 ADAS 기능과 한계를 설명하고 구매자의 안전교육 영상 시청 및 서명 절차를 마련하는 한편, 제조사에 도로작업차량 인식 성능 개선을 요청했다. 대만 교통부는 고속도로 도로작업차량 추돌사고 예방을 위해 자동차 제조사와 운전자 대상 ADAS 안전 가이드라인을 발표했다. 차량 판매 시 ADAS 기능과 한계를 설명하고 구매자의 안전교육 영상 시청 및 서명 절차를 마련하는 한편, 제조사에 도로작업차량 인식 성능 개선을 요청했다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": "2026-12-23",
   "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869961",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25070": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-27",
+  "link": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25071": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://autodockai.com/robotaxi-cities",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25072": {
+  "body": "[BYD, 역사상 최대 규모의 OTA 업데이트 출시: 300만 대 이상의 차량을 대상으로 하는 평생 무료 God's Eye C City Navigation] [BYD, 역사상 최대 규모의 OTA 업데이트 출시: 300만 대 이상의 차량을 대상으로 하는 평생 무료 God's Eye C City Navigation] Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": "2026-12-27",
+  "link": "https://finance.biggo.com/news/e1de481e-b4df-45f1-9e39-2b9651edd6a8",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25073": {
+  "body": "[Vinhomes Green Paradise의 임시 ISO 37122 인증은 계획된 38개 스마트 시티 기능에 대한 측정 기준을 설정] [Vinhomes Green Paradise의 임시 ISO 37122 인증은 계획된 38개 스마트 시티 기능에 대한 측정 기준을 설정] Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.sinchew.com.my/news/20261225/mysinchew/8232791",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25074": {
+  "body": "[일본] 2027년도 예산안에 레벨 4 자율주행 트럭 실증 및 운행관리 지원 15억 엔 반영 일본 정부는 2027년도 당초 예산안에 레벨 4 자율주행 트럭의 조기 상용화를 위한 실용화 가속화 사업비 15억 엔을 반영했다. 민간사업자 등의 컨소시엄을 대상으로 주행기술 검증, 유인·무인 운행 전환 거점 조성, 운행관리시스템 구축 및 비즈니스 모델 검토 등을 지원할 계획이다. [일본] 2027년도 예산안에 레벨 4 자율주행 트럭 실증 및 운행관리 지원 15억 엔 반영 일본 정부는 2027년도 당초 예산안에 레벨 4 자율주행 트럭의 조기 상용화를 위한 실용화 가속화 사업비 15억 엔을 반영했다. 민간사업자 등의 컨소시엄을 대상으로 주행기술 검증, 유인·무인 운행 전환 거점 조성, 운행관리시스템 구축 및 비즈니스 모델 검토 등을 지원할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.mlit.go.jp/page/content/002052712.pdf#page=9",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=9&idx=25075": {
+  "body": "[UAE] 두바이 도로교통청, AI 기반 자동차 자동검사시스템 실증…검사시간 최대 50% 단축 기대 두바이 도로교통청(RTA)은 AI·컴퓨터 비전 기반 자동차 자동검사시스템(Auto Check 360)의 시범운영에 착수했다. 차량 영상과 데이터를 분석해 기술적 결함을 검지하고 검사시간을 최대 50% 단축할 것으로 기대하고 있다. 검사 정확도와 운영 효율성 등을 평가한 후 확대 적용 여부를 검토할 계획이다. [UAE] 두바이 도로교통청, AI 기반 자동차 자동검사시스템 실증…검사시간 최대 50% 단축 기대 두바이 도로교통청(RTA)은 AI·컴퓨터 비전 기반 자동차 자동검사시스템(Auto Check 360)의 시범운영에 착수했다. 차량 영상과 데이터를 분석해 기술적 결함을 검지하고 검사시간을 최대 50% 단축할 것으로 기대하고 있다. 검사 정확도와 운영 효율성 등을 평가한 후 확대 적용 여부를 검토할 계획이다. Copyright © 2018 ITS Korea. All rights reserved.",
+  "date": null,
+  "link": "https://www.wam.ae/en/article/17lgtfe-dubai%E2%80%99s-rta-opens-uae%E2%80%99s-first-dedicated-corporate",
   "tries": 1
  }
 }
