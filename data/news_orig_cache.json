@@ -6371,13 +6371,85 @@
   "body": "- 인공지능(AI) 전환·공급망 위기 대응체계 구축 등 7대 추진전략 제시 - ‘35년까지 물류산업 AI 활용률 70%, 물류경쟁력지수(LPI) 세계 10위권 진입 목표 □국토교통부(장관 홍지선)와 해양수산부(장관 황종우)는 향후 10년간의 육상·해상·항공 물류 전반의 정책방향과 추진과제를 담은「제6차 국가물류기본계획」(’26~’35)을 공동으로 수립하였다. ㅇ 국가물류기본계획은「물류정책기본법」제11조에 따라 5년마다 수립하는 10년 단위의 물류분야 최상위 법정계획으로, ㅇ 이번 계획은 산학연 분과회의, 전문가 자문회의 및 공청회 등 폭넓은 의견수렴과 관계부처·지방정부 협의와 국가물류정책위원회 심의를 거쳐 확정되었다. □ 제5차 기본계획(’21~’30) 시행 이후 물류시장 매출액이 연평균 12.5% 성장하고(’20~’24), 물류경쟁력지수(LPI)가 ‘18년 25위에서 ’23년 17위로 상승하는 등 성과를 거두었으나, ㅇ 최근 전자상거래 확대로 소량·다빈도 배송 수요 급증과 지정학적 갈등에 따른 공급망 위기 대응 필요성의 증가 등 물류 환경은 급변하고 있으며, ㅇ 물류산업의 높은 AI 활용 잠재력에도 불구하고 ‘24년 운수업의 AI 이용률은 25.1%로, 전체 산업평균(32.9%)을 밑돌고 있어 첨단 기술의 현장 적용과 확산 또한 시급한 상황이다. □ 제6차 기본계획은 이러한 여건 변화를 반영하여 “스마트 혁신과 공정한 상생으로 도약하는 K-글로벌 물류강국”을 비전으로 설정하고, ㅇ 인공지능·디지털전환(AX·DX) 기반 스마트화, 물류 인프라 확충, 소비자 및 종사자 보호, 친환경 전환과 산업 생태계 조성, 공급망 위기 대응, K-물류 경쟁력 강화 등 7대 추진전략을 제시한다. ㅇ ’35년까지 물류산업의 AI 활용률을 70%로 높이고, 물류 경쟁력 지수(LPI) 순위를 세계 10위권으",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092785",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=8&idx=25051": {
   "body": "- 선로작업 안전관리 통합시스템 구축, 기관 간 소통개선을 위한 거버넌스 강화 - 상태 기반 유지보수, 장비 첨단화 등 스마트 관리체계 구축으로 인적오류 예방 - 수소전기동차·트램 도입, 기후대응·사이버보안 등 미래철도안전 기반 마련 □국토교통부(장관 홍지선)는 반복적으로 발생하는 철도장애·사고를 근절하기 위해 관계기관 합동으로 ‘철도안전 강화 종합대책’을 발표하였다. ㅇ 그간 철도사고는 감소* 추세에 있으나 작업자 사망, 열차 탈선 등 동일유형 사고**가 지속 발생하고, 운행장애도 연 130~140회 발생하고 있어 보다 근본적인 대책이 필요하다는 지적이 있었다. * 사고건수: `16)124→`18)97→`20)58→`22)82→`24)46→`26)25(9월 기준) ** (작업자 사망) 청도사고(`25), 의왕사고(`26) / (탈선, `26) 경전선, 부산역, 소정리역 등 ㅇ 사고 원인 분석* 결과, ①선로 작업 안전관리의 분절화 및 안전사각지대 등 구조적 문제, ②인력중심의 작업방식(차량 정리·정비 등), ③차량·시설 노후화에 따른 임시방편 위주의 유지관리 등이 주요 원인으로 나타났다. * 10차례 안전간담회·대책회의, 지난 5년간 발표한 철도안전 대책 24건 이행현황 분석 등 ㅇ 또한, ④새로운 교통수단의 등장과 극한 기후에 따른 잠재적 위험에도 선제적으로 대응할 필요가 있는 것으로 분석되었다. * 최근(`21~`26.9) 운행장애 총 788건 중 426건(54%)은 노후화 등, 104건(13%)은 인적오류가 원인 (작업절차) 그간 관제-현장 정보 단절로 인해 안전사고가 우려되던 현장 여건과 작업 절차 등을 획기적으로 개선한다. ’27년 7월부터는 ‘사전 협의-변경-승인-투입-철수’ 등 철도작업 전 과정을 중앙·지역 관제실과 현장작업자가 실시간으로 공유할 수 있는 통합시스템을 통",
   "date": null,
   "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092790",
-  "tries": 2
+  "tries": 3
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25055": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.itbiznews.com/news/articleView.html?idxno=235700",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25056": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://biz.chosun.com/it-science/ict/2026/12/24/KEYPJQRJVZHXLFSKHP2AOXEZL4/",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25057": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25058": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.newstomato.com/ReadNews.aspx?no=1325377",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25059": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.thelec.kr/news/articleView.html?idxno=67389",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25060": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-24",
+  "link": "https://www.mt.co.kr/estate/2026/12/24/2026122317140588345",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25061": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-26",
+  "link": "https://www.shilbo.kr/news/articleView.html?idxno=273548",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25062": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-25",
+  "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098766",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25063": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-25",
+  "link": "https://www.sijung.co.kr/news/articleView.html?idxno=444620",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25064": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": "2026-12-28",
+  "link": "https://www.asiae.co.kr/article/2026122807282580628",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25065": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092797",
+  "tries": 1
+ },
+ "https://itskorea.kr/boardDetail.do?type=8&idx=25066": {
+  "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010100\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
+  "date": null,
+  "link": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092792",
+  "tries": 1
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=23063": {
   "body": "ITS Korea --> /* $( document ).ready( function() { $( window ).scroll( function() { if ( $( this ).scrollTop() > 200 ) { $( '.top' ).fadeIn(); } else { $( '.top' ).fadeOut(); } } ); $( '.top' ).click( function() { $( 'html, body' ).animate( { scrollTop : 0 }, 400 ); return false; } ); } ); */ $(document).ready(function(){ // 좌측 메뉴 class 변경 var menuCode = \"09010200\"; var memu02 = menuCode.substring(0,4) + \"0000\"; var memu02Li = \"#li\" + memu02; var memu02Ul = \"#ul\" + memu02; var memu03 = menuCode.substring(0,6) + \"00\"; var memu03LiDown = \"#liDown\" + memu03; $(memu02Ul).css(\"display\", \"\"); $(memu02Li).addClass(\"active\"); $(memu03LiDown).addClass(\"active\"); $(\"li[id^='li']:not([id^='liDown'])\").click(function() { var val = $(this).val(); $(\"ul[id^='ul']\").css(\"display\", \"none\"); $(this).find('ul').css(\"display\", \"\"); }); }) function clickLeftMenu(menuType){ var searchType1 = \"\"; $('#menuType",
@@ -10049,7 +10121,7 @@
   "body": "[일본] 국토교통성, ETC 보안규격 변경 및 양자내성암호 기반 차세대 차량단말기 개발 추진 일본 국토교통성은 고속도로 통행료 결제정보의 보안 강화를 위해 2031회계연도 말(2032년 3월 말) ETC 보안규격을 변경할 계획이다. 2027년 4월부터 구형 규격 차량단말기의 신규 등록을 중단하고, 보안규격 변경 이후 기존 단말기의 이용을 단계적으로 제한한다. 또한 AI 및 양자컴퓨터 발전에 따른 보안 위협에 대응하기 위해 양자내성암호와 차세대 ITS 서비스 기능을 탑재한 새로운 차량단말기 개발을 추진한다. [일본] 국토교통성, ETC 보안규격 변경 및 양자내성암호 기반 차세대 차량단말기 개발 추진 일본 국토교통성은 고속도로 통행료 결제정보의 보안 강화를 위해 2031회계연도 말(2032년 3월 말) ETC 보안규격을 변경할 계획이다. 2027년 4월부터 구형 규격 차량단말기의 신규 등록을 중단하고, 보안규격 변경 이후 기존 단말기의 이용을 단계적으로 제한한다. 또한 AI 및 양자컴퓨터 발전에 따른 보안 위협에 대응하기 위해 양자내성암호와 차세대 ITS 서비스 기능을 탑재한 새로운 차량단말기 개발을 추진한다. Copyright © 2018 ITS Korea. All rights reserved.",
   "date": null,
   "link": "https://www.mlit.go.jp/report/press/road01_hh_002189.html",
-  "tries": 2
+  "tries": 3
  },
  "https://itskorea.kr/boardDetail.do?type=9&idx=25053": {
   "body": "[미국] 웨이모, 2026년 로보택시 서비스 15개 도시로 확대…누적 무인 자율주행거리 6억 7,600만km 돌파 웨이모는 2026년 완전 무인 자율주행 상용 서비스 운영도시를 5개에서 15개로 확대했다. 운영 차량은 7,000대 이상이며 누적 무인 자율주행거리는 약 6억 7,600만km를 넘어섰다. 2027년 1월 5일 CES 2027 기조연설에서 향후 기술 및 사업 확장 방향을 공개할 예정이다. [미국] 웨이모, 2026년 로보택시 서비스 15개 도시로 확대…누적 무인 자율주행거리 6억 7,600만km 돌파 웨이모는 2026년 완전 무인 자율주행 상용 서비스 운영도시를 5개에서 15개로 확대했다. 운영 차량은 7,000대 이상이며 누적 무인 자율주행거리는 약 6억 7,600만km를 넘어섰다. 2027년 1월 5일 CES 2027 기조연설에서 향후 기술 및 사업 확장 방향을 공개할 예정이다. Copyright © 2018 ITS Korea. All rights reserved.",
