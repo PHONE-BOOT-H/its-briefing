@@ -68,33 +68,33 @@
    - 분야: 신호·관제 / 게재일: 2026-12-23 / 매체: News On AIR
    - 원문: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnhOQ0ZGd2VaOXhiVDRiOHZUemNTcWdWRWs5SnhWUWRDekd6Y1RfZXZFeEFDVnE4T2hLUFV5UEJpZ1R1LTEtSVBKc053elNJTWZqUDg0eWZJbVcyTzJrYmV5eVByeEE4UnAzRHJ4ZmNuSUtMNTBnUDRBVEczdG9hWEtveUVIR1ZLUThEbUxaZGZ0cTdKbnJXdjhjNUx6VVBiWmNWYkpSVmE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. Applying artificial intelligence to traffic management: The key to shaping the traffic culture of the capital city.
-   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: Vietnam.vn
-   - 원문: https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmk2bE5tdkFWeGpZZDNqNjQ5SUw0d2N6SjZRc3kwdHlHVWhJTE8tWEVXTms0Vjd0VElqbXdpRzg1LW9jdWpzVE1NbnJVckwxbGY1MS1Sb2FfZzNpOEM5R0JHcjMyZzYxa3V1TTl2TnVnUEZ2MktWZmtGQTVQcjJmdWswbGctU1pqdDFfSjhCQTYwQ1pFMnh5dl9fU0x4X3NhSVhSRVBPZXpLdGg2SkhtX3Q2N19aMFFBQlN5V0tZQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-15. Karachi Port to Introduce Digital Traffic Management System
+14. Karachi Port to Introduce Digital Traffic Management System
    - 분야: 신호·관제 / 게재일: 2026-12-26 / 매체: ProPakistani
    - 원문: https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUbzVGWEE0OGhnY1BJUEZsR3JtLTZpb2tpLW9MQWYzN1kwejduZTBUbDBCNVU4Y1FubzRiN1A3NzdOSlpXWlVkZ3p30gGgAUFVX3lxTE9kTm1wbmJvam9oNjNzejBvWjRoMmZMaUtaZ19scFV5QW8xd2t4d045LWQ5eEt5T2hMeW13bUN1MmxIcnFkSEFfUlRtd2pYUmRaRXJXaHkxNWppd0tHNDdXRnpkU0picjY5eFlMQkpFVE9fUk9kNXZDNGU4MG1WMzBDS0N6WWFkR3BJZExIRGFtM0ctM2owdFZERjd2bTlIU0c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
+15. [PSS FY2026 Q3 Earnings Call] Taiwan High Speed Rail Parking Contract to Contribute Over NT$600 Million in Revenue Next Year; 2027 Revenue Target Set at NT$7 Billion
    - 분야: 대중교통·물류 / 게재일: 2026-12-22 / 매체: finance.biggo.com
    - 원문: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kbmE4MmtaQ1ZRcnBPZjk0ckNPWGdJMkRPd2dtVTR3UWRTUC1TNTRpUHR0OFp2emFVakYzaEJwRVZwaXdxWndsS2VsSGVNc0VkbmY2ZVlSNUZRWXM0NW1Jandn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 'Cow Dung On Number Plates': Gadkari On How Motorists Dodge Tolls, And How AI Will Catch Them
+16. 'Cow Dung On Number Plates': Gadkari On How Motorists Dodge Tolls, And How AI Will Catch Them
    - 분야: 요금·통행료 / 게재일: 2026-12-23 / 매체: NDTV Profit
    - 원문: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYzNPdWpPUVBkU2RYQlBSLU82MmFLbG16TnNRUVM0VEFkbFFneXd6NzZsb2xMVk80RUViMW1jWTFLT0I5QnBOcm1SQk45a054VHUxX3NyczFTX1E4NUNsSkpsajg3dElxTVFIT1RrV2I0bUhMTGFMRWk1T2V2VndfSjh0d1JBeEV2cDhtMTdVSzdLVklwdzhpcnJtWWFJczJXRDljdzAzRXN2ZjJaTjNpc1RENTFEMDNfQ0VOWG9ocTdfUS1OQWNBanZEd3ZBTldzdkE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. Cow dung-covered number plates to evade tolls: Nitin Gadkari reveals bikers' bizarre tricks
+17. Cow dung-covered number plates to evade tolls: Nitin Gadkari reveals bikers' bizarre tricks
    - 분야: 요금·통행료 / 게재일: 2026-12-23 / 매체: India Today
    - 원문: https://news.google.com/rss/articles/CBMixwFBVV95cUxQUDZJelZWVk90Yk4tZG41NzR0NFZwdGpsNHlBT1p2OXBoc0pHQWtUcHpnSDFKUW0wRWVoSTlyY2o2UXNleEt3RHpoOHVGaGc1N2F6RnhVdnJqSS1YZFY5RnVNbVdiN0RmV2ZQekZZQnRqcmFnRmprMlhtYUNaNmlfYU1HVjRGMEhvNGlTbTBEVHI3Z0ItWFRKcUZLUWk2UEU2ZVcydldDMUJJQWc4ZzBKUkhmamtiWnVpZ2lMSWJoQnhZdjlxTVFv0gHMAUFVX3lxTE1vaXZadXFYYzVMcm5IZUlEVXlRSEszSGpVVkhKcnNJZF80OG9mTDBLVXluUWNCZmNtajRqaC1sYmtBLTNxaVowQWpmZDJQdUpQVnNNUHhsZ3Q2Y1hpYUVlUHk3ZWdqcWVwb19HRXItU0xUenNQcFJDVkZxUHFaU2dMZ3U0QXlkc3pvOW9ha3dWeTF4R0lxdm9fMnlXU3kwRzB4ZEQtbS1NVU13N0RUbzg4SkdRcmRBZUFaQUhIU05BcDd5aHFiTlBMUXc2MA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. Aecom wins contract to help design HS2’s overhead electrification system with Colas
+18. Aecom wins contract to help design HS2’s overhead electrification system with Colas
    - 분야: 산업·투자 / 게재일: 2026-12-24 / 매체: New Civil Engineer
    - 원문: https://news.google.com/rss/articles/CBMizwFBVV95cUxNbzNFUFhGRGFUSTB5M2YwY0c1VDRtM1ZSXzFKejlabmpvV09UbmZjWldTU1lEeEl2ZTRzQU53bGFRTm5ZeXNlVjZTYWZ5VzdRc3FmTmhteEREc2NfUVgwWEM3Y3JDemhIQjA5MnYtTnBiZjhDUmREYlFjb0ZhRHg5bnY1cXAzQjdMcUxhQjFsQmZDcVE1Wl9yZ19tSzNMYzM4UDd3UEp6Rjc0VkRtR1BGSG5xV29aU1BWRzJ5d2dmeG9WWXJRMkhlQVNZMWcwVUk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. Morocco Plans to Integrate AI Into Traffic Monitoring Under New Road Safety Strategy
+19. Morocco Plans to Integrate AI Into Traffic Monitoring Under New Road Safety Strategy
    - 분야: 신호·관제 / 게재일: 2026-12-26 / 매체: Morocco World News
    - 원문: https://news.google.com/rss/articles/CBMizgFBVV95cUxPNFFacTBTY1l4akR1N0MwbW8tRDdqT3otcmJ0ODM4ZUFqVDhlN0hyaGtKdU5ITHpZN0t0RzZpS0lHWUtGSmNtRzBEa083S1VIZVVZbUJZOThMYnF6Y0ZlQzRCcVptOUs1MXBmSWVZTzk3UEZWRHpRaFVkaWtFWnliakhuaG1wbXZxaDFQRkZiLTBLQ1FubGxVZVRFU0ZtMlYteG16dkdYa3dKZUNFbHpPY19YaXNoQWtnM3pSTDFHemNFS3JZUWhqa2VUOTNxdw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. MBPP extends parking contract
+   - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: The Star
+   - 원문: https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3ZwRWJseXM2WXBZMVFaREJESmQ5eHRzVzFqc0JBQW9UVk1qR2tSZi02X2w1LXF0aWltaVZabFdNS2hKZ09aSnlrZkc2TkF5UUtNYm53TmtyakpzbVhkRm15ZVA5NHY4eXBjMzJaYkE0NDdhajhxRGhrajdHY19Ed05iM3RZWnJYSF94TA?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -122,57 +122,65 @@
    - 분야: 자율주행 / 게재일: 2026-12-24 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWI4LTBhaE1FcWk1WUJybHBBTjVyTGV2TnhFbXZ2YVY1amh0dktyLWhDcWV6eThSOG04d0dPR0Z1RkZ0cjJjejNBYklTcTBPdUhYZUp2eTlEQ2Y5WkR1R2hIR3pmakFwSW1ja0ZENEN5aVdlZGNUTFJCZzJRWGdpZ05SU3UtM1YtVHdrMnllNEU1Y3J5UUpIdU91R3BTaG9NWnhGd19SWEt3WTh6THJiUld0M1BkMTNYLU4wcTBn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-6. [회원사/동향] 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
+6. 세종시 자율주행 특구 지정 7년…상용화 문턱서 시비 부족으로 버스 1대만 레벨4로 개조
+   - 분야: 자율주행 / 게재일: 2026-12-27 / 매체: 대전인터넷신문
+   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE53TG85alk1Y2FuQ01BdXg0UDJzRE15WEZsbUVtdzJsOTc5b2x5TmswNmE2eFVqTDJobHBVanZiYnY1Vy00c2M1YjVOeU5sUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+7. [회원사/동향] 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
    - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: ITS Korea
    - 원문: https://www.safetoday.kr/news/articleView.html?idxno=112865
 
-7. [회원사/동향] 쏘카, 현대차·라이드플럭스 등과 제주서 자율주행 상용화 추진
+8. [미리 보는 CES 2027 ①] 자율주행 상용화 속도… 모빌리티 기업들의 신사업 각축전
+   - 분야: 자율주행 / 게재일: 2026-12-23 / 매체: 비즈트리뷴
+   - 원문: https://news.google.com/rss/articles/CBMicEFVX3lxTE1CRGlPdGpsNmNING1JaHlVMVhYRlpnTHNhZVJxeUJySkpvWGUxMWhtV21kY0d6Sl9XakhfT2tWejAwV3FPUHhtT3NLMTV4eHRfaldDYzNhbzhWNGEzei1sSjBkdXBkT09DYUZwMmNjMW0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+9. 중국, 첨단 자율주행차 최초 의무적 국가 안전 기준 도입… 레벨3와 레벨4 상용화 박차
+   - 분야: 자율주행 / 게재일: 2026-12-25 / 매체: 다나와 자동차
+   - 원문: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0RQd0l6OG9BcGRjQTNRUmtyV040YlU2eTM2d0F5MHF5WDZpQWZ1UlhDTzBrZUM5ZHM4UEQxejFfSmdJVldhdVE2X1ZLUFVtVTdUNThNMTZFc2R6NXRoZUhGLTVhM0c4Y085RWpqVDRDX0doa0t6RU5JY0ZyMUd2d0hVSTRqTGRvU0ZkcC15bFdfcFpCbF9JWjVTV0tKTDVnSHNqYUNzRVNkZEdIUXdiVjN3dWRHYlNXeVVscHRMWFl2VWxncEVpaW40Q0o0eE5ncDRjS0xYRlNsUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+10. 국토부, 자율주행 실증 무대 넓힌다…내년 차량 2000대 추가 투입
+   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 매일일보
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE0talVEdEhFWEtsV0VzdHFpQzM0WFN2c1FIMktSVXcyS3Znd0trRWNlVUc0QV9SZjdXdU9oOWJzeWpjTlAtWHVoYWVkVmRvdTRfLWlVY1ZfVEpvWExvaVRodTZOUjM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+11. [회원사/동향] 쏘카, 현대차·라이드플럭스 등과 제주서 자율주행 상용화 추진
    - 분야: 자율주행 / 게재일: 2026-12-24 / 매체: ITS Korea
    - 원문: https://biz.chosun.com/it-science/ict/2026/12/24/KEYPJQRJVZHXLFSKHP2AOXEZL4/
 
-8. [회원사/동향] 경기교통공사, 데이터 기반 교통정책으로 모빌리티 혁신 나선다
+12. [회원사/동향] 경기교통공사, 데이터 기반 교통정책으로 모빌리티 혁신 나선다
    - 분야: 기타 / 게재일: 2026-12-28 / 매체: ITS Korea
    - 원문: https://www.pointdaily.co.kr/news/articleView.html?idxno=331578
 
-9. 고양시, 교통신호 기술 실증 업무협약
-   - 분야: 신호·관제 / 게재일: 2026-12-27 / 매체: 경기도민일보 미디어
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE11eS1zWGlxOVFVaVRSVlNYRXhseVdHcTA0d1BnZGFiSU5wQU16Qm9KT2duSUlLTHhaS0lWOXFQaGR5Vm1rQ3hka0JxS0I2NEdDZWl2UnREaUtMbk1sek8zMTN6bmwyeUY0NVE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+13. 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: 경기매일
+   - 원문: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ycjNEOXE2WDZMTjBwcm9xc0cxZy1kTTEtWFBKLTJ3NTdDeGxFRV9Hb2RWYkRhYVJCTUJjX3ZhZWs2MnlRS2ZzVC12Vk1NdGE1RUZ5UjZXYVN0dk11MWVDVDBhTW9wMGM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 티맵모빌리티, 우회전 보행자 신호 안내 도입…안전 운전 지원
+14. [AI와 디지털전환] 자율주행차 3000대, 운전석을 비우기 전에
+   - 분야: 자율주행 / 게재일: 2026-12-22 / 매체: 전자신문
+   - 원문: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IcVhpckVKZmx6VF9RZUZ1S1NjNl9YU0czaFlGQnFmSnFxOFZSaUMzYVJpcElMVVBnNDNpd0IwZGYzMUZISl9kR0RESUk1QQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+15. 강남 자율주행택시, 호출 앱 3개로 확대
+   - 분야: 자율주행 / 게재일: 2026-12-27 / 매체: 매일일보
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE56bktmekpHRXQ4ZW92akg2N1pFYl9kTEk0OWx3ZXZ0OVd4S1VCaENMa20zcThyd3dUeHlHa0taWTRydGp3dkh4aFB3T1RIRm53ZlpPaDhNS0hySkNUS1BMSHFFQnM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+16. 마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
+   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: AI타임스
+   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNkRpTzBBN2JhbE5maTlNa2s2YkEzcjE3ZVhzM25pSFkyTnRLSXU4N3o1SnpVTkxhV2NWMTRLTkYwRXdrdXZxMzRFVTBEaGVoM044TUlwX2pUcWZ6amp4LXBTRzl3YVVVVXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+17. 마스오토, 美 대륙 7000㎞ 자율주행 물류 확대
+   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 아시아경제
+   - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1za2VLRkVhcXZTX2ptVnhvNjJtMDVORDBHSHJ6eFdOdnE3NkJCbVVXRW15WkJhWEFjQnExYy1Yd1M3Y1hyYk9LZ0EwRnExNnJ4VWpkWW1Fek5kYktKa0FZLQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 마스오토, 자율주행 화물운송 ARR 42억원 돌파
+   - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 콜드체인뉴스
+   - 원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qaXBtTkZrd3ZiRWtzVTdtWTdVQ2pJVU9Nb2ZpSnFRMU9UYmkwbm5vb3RKWGozV2RDRnhXWU1qMWJtdmZKd2hhbjFJMzYyMXFxdXIzTVZvQllWb3Zkb1JET2hHWmNLdw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 티맵모빌리티, 우회전 보행자 신호 안내 도입…안전 운전 지원
    - 분야: 신호·관제 / 게재일: 2026-12-28 / 매체: 서울경제TV
    - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BY0dBcU1rTy1NVmpHbEtUQi1WNzNpZm9Fcm03TDh6d1lBQ2prNnNTS19LcDREUkc1dzB5QWZJYUFiaE8zUG9JejNCTHNkZGp6VENKSDhQQWNMVWdBMm1DQmFxaVU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. [지자체] 헐고 보니 교통량 45% '뚝'…서울시, 서소문고가 설치 재검토
+20. [지자체] 헐고 보니 교통량 45% '뚝'…서울시, 서소문고가 설치 재검토
    - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: ITS Korea
    - 원문: https://www.mt.co.kr/estate/2026/12/24/2026122317140588345
-
-12. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
-   - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
-   - 원문: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02856886645683112&utm_source=chatgpt.com
-
-13. 고양시, 교통신호 최적화로 통행속도 높이고 대기시간 줄여
-   - 분야: 신호·관제 / 게재일: 2026-12-22 / 매체: 사회적경제뉴스
-   - 원문: https://news.google.com/rss/articles/CBMiP0FVX3lxTE9KbGJHVk9uNFVTMHpwdXFmUGltNXFlem1ZbEJUZndZNzNUTFVZMDV0ODdhY3hLMWp4ME9qTzlvVQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. [지자체] “교통이 민심”…용인시, 올해 최고 뉴스에 '용인의 철도지형 바뀐다'
-   - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
-   - 원문: https://www.asiae.co.kr/article/2026122807282580628
-
-15. “궁금할 땐 직접 보자”⋯ 제주 교통관제용 CCTV 308대로 확대
-   - 분야: 단속·집행 / 게재일: 2026-12-27 / 매체: 국민일보
-   - 원문: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVDFqSzI1LWJJbjZyV1Nad3MwZmpNQ3VoeGd0Rk8zVHp0VG5FSzJPVGhJMmNrbGhaRy1sSnZ3MUVhNTlEZFJNdGtYZ3drdUVOZExJblJlcnM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-16. [행안부/보도자료] CCTV 영상데이터와 AI 위험 탐지모델, 누구나 쓸 수 있도록 무료 공개
-   - 분야: 단속·집행 / 게재일: 2026-12-28 / 매체: ITS Korea
-   - 원문: https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132117
-
-17. [산자부/보도자료] 산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련
-   - 분야: 기술·표준 / 게재일: 2026-12-29 / 매체: ITS Korea
-   - 원문: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172594/view?mno=&pageIndex=1
-
-18. [회원사/동향] [NEW YEAR’S ESSAY 2027] 한지형 오토노머스에이투지 대표
-   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: ITS Korea
-   - 원문: https://www.forbeskorea.co.kr/news/articleView.html?idxno=403145
 
 ---
 
