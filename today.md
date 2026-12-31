@@ -146,41 +146,41 @@
    - 분야: 단속·집행 / 게재일: 2026-12-30 / 매체: ITS Korea
    - 원문: https://www.mt.co.kr/policy/2026/12/30/2026123010454722219
 
-12. 고양시, 교통신호 기술 실증 업무협약
-   - 분야: 신호·관제 / 게재일: 2026-12-27 / 매체: 경기도민일보 미디어
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE11eS1zWGlxOVFVaVRSVlNYRXhseVdHcTA0d1BnZGFiSU5wQU16Qm9KT2duSUlLTHhaS0lWOXFQaGR5Vm1rQ3hka0JxS0I2NEdDZWl2UnREaUtMbk1sek8zMTN6bmwyeUY0NVE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+12. 고양시, AI 기반 실시간 교통신호 기술 실증 업무협약 체결
+   - 분야: 신호·관제 / 게재일: 2026-12-24 / 매체: HKBC환경방송
+   - 원문: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CdTItRWpPc21sUWFMeWMySDJZMm9lMlF1Q2o3UWF6NXdBQ2pwNnFWczB4aXBPblNpcXN5NElDSXVhOUJydTJPRHZXWm43VkFXVkdBUGFDUWxXelZSZDlfNGtCNNIBZ0FVX3lxTE5wTFpId1REbHFuN0xIQXZleUNnYlBUS25fUS1vbFVJSlJQTFFScGg2YzNWUER0LXhoeTJBdDNoNVBFVkQ5amRyODJwcTZWLXFfM21kd01wV0pvVFdGRUNHZ25qSjNoeEk?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 자동차가 스스로 달리는 시대… 국내 자율주행 관련주 매수폭발
-   - 분야: 자율주행 / 게재일: 2026-12-24 / 매체: 핀포인트뉴스
-   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa2tONTdpNUxIRGR1dVFYMnh3OGc5MnhyU0Fud21ndmppZ2kxeHR3eXA4Tlp6RWdZMEZWWjZRNWhBOVI5UTI0V1FKNEw4eVpDaG1DbFdveTVNbEg2Z200Rm10RWh6UFVCOXA2VVRPVURsMlXSAXdBVV95cUxPTG9hd0VrZ0dGWTJ1RVBVMVFkVnVKa0pFek9CLXJpRHNaZ0RyX181bWJnaHRERGgtRXJiNzNjQmxNS1lPd2xoS3cwZkFlYkFlLWVFc2pRLUhYMGx6X05QSUFGa1pVdnhfdVBlSHo3eGY1Z2staDkwUQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
+13. 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 세이프투데이
    - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZVDZzSktNMUhOQnpCd21fNUxFX2x2WGNLNE1uQ05MX0owTEYydmZtZHozVk5fd1R6LXNLMTF4YXBBNW9WTC1WcHFkWUt1QjFybEtMdS1xVUhoMlh0NHRJZmxfNnBqNlRWRU5n0gFuQVVfeXFMT0o0cVdUVTNNMDFucVdjYmd3MU1RX0Q1dWNIcW5raG1RWDhTeGNRazBwU1hZSktpQWRaQjllalRId01xRTJ0cWlHY3hVUkxJR0R2QjA1U3VYaF82TGpmMXF3N3Axd3Nhck91Y1FLU1E?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
+14. 마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: AI타임스
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNkRpTzBBN2JhbE5maTlNa2s2YkEzcjE3ZVhzM25pSFkyTnRLSXU4N3o1SnpVTkxhV2NWMTRLTkYwRXdrdXZxMzRFVTBEaGVoM044TUlwX2pUcWZ6amp4LXBTRzl3YVVVVXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 마스오토, 美 대륙 7000㎞ 자율주행 물류 확대
+15. 마스오토, 美 대륙 7000㎞ 자율주행 물류 확대
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 아시아경제
    - 원문: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1za2VLRkVhcXZTX2ptVnhvNjJtMDVORDBHSHJ6eFdOdnE3NkJCbVVXRW15WkJhWEFjQnExYy1Yd1M3Y1hyYk9LZ0EwRnExNnJ4VWpkWW1Fek5kYktKa0FZLQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 마스오토, 자율주행 화물운송 ARR 42억원 돌파
+16. 마스오토, 자율주행 화물운송 ARR 42억원 돌파
    - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 콜드체인뉴스
    - 원문: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qaXBtTkZrd3ZiRWtzVTdtWTdVQ2pJVU9Nb2ZpSnFRMU9UYmkwbm5vb3RKWGozV2RDRnhXWU1qMWJtdmZKd2hhbjFJMzYyMXFxdXIzTVZvQllWb3Zkb1JET2hHWmNLdw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 연매출 42억 올린다는 자율주행 트럭이 정말로 화물운송 기사를 대체하려면
+17. 연매출 42억 올린다는 자율주행 트럭이 정말로 화물운송 기사를 대체하려면
    - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 네이버 프리미엄콘텐츠
    - 원문: https://news.google.com/rss/articles/CBMifkFVX3lxTE5fcXZvbnZhUVRMZTVQTjZqTHVnX1lHTWdNOV8zc0M5ZEsxc0pXaW1wUEtfb3NCOU92cXVSRDBFR2w3T0IwM3FlZGlkRUFhYUh2UnZhbVRudG1JZUFNcjgwd0RFYUlteEF0UFZLNkp3VFFmWm94TmJDSGVYdEhVQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑
+18. 테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑
    - 분야: 자율주행 / 게재일: 2026-12-30 / 매체: 지디넷코리아
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE92c29GeFRHbTdwSHFNU0xwLW5zTm53YmFvRTM0WmlyVlh1RXBPaFNOQTNIRnZ6Q1R2RDJ2bTJWWlZ5Mm9xcjlWWTh1QWh3SEdFMzg3RmtR?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
+19. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
    - 분야: 자율주행 / 게재일: 2026-12-30 / 매체: 울산저널i
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWmFFMjNmOW45NmRVV1dHeFoybmdTdVFhZHF0aXhlTGJXNlJtN2JZYTBERnJKbkNBbmFyamJGcmdOM0FHY1RfVXFlVXBHQ2pGbXd2cFFvU3NtZFVLNXkxalA1V29KYkthR0o4aEdDSzdGSVU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
+   - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
+   - 원문: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02856886645683112&utm_source=chatgpt.com
 
 ---
 
@@ -198,6 +198,10 @@
   - 마감 2027-01-14 / 발주처 Wojewódzki Podkarpacki Szpital Psychiatryczny im.prof.Eugeniusza Brzezickiego
   - 원문: https://ted.europa.eu/en/notice/-/detail/905525-2026
 
+- [폴란드] Poland – Motor vehicles – Dostawa pojazdów obserwacyjnych.
+  - 마감 2027-01-15 / 발주처 Komenda Główna Straży Granicznej
+  - 원문: https://ted.europa.eu/en/notice/-/detail/912116-2026
+
 - [폴란드] Poland – Construction work – Bieżące utrzymanie dróg na terenie administrowanym przez Generalną Dyrekcję Dróg Krajowych i Autostrad Oddział w Szczecinie z podziałem na 2 części
   - 마감 2027-01-19 / 발주처 Generalna Dyrekcja Dróg Krajowych i Autostrad
   - 원문: https://ted.europa.eu/en/notice/-/detail/907376-2026
@@ -214,6 +218,10 @@
   - 마감 2027-01-28 / 발주처 Stadt Bad Homburg v. d. Höhe - Der Magistrat, Fachbereich Recht - Vergabestelle -
   - 원문: https://ted.europa.eu/en/notice/-/detail/902577-2026
 
+- [스페인] Spain – Traffic control services – SERVICIO DE CONSULTORÍA PARA LA PUESTA EN MARCHA Y EXPLOTACIÓN DEL CENTRO DE COORDINACIÓN PARA LA GESTIÓN Y CONTROL DEL TRANSPORTE PÚBLICO DE ANDALUCÍA
+  - 마감 2027-01-29 / 발주처 Consejeria de Fomento y Movilidad
+  - 원문: https://ted.europa.eu/en/notice/-/detail/911320-2026
+
 - [체코] Czechia – Telematics system – Modernizace informačního systému MHD (modernizace zastávkových označníků), Teplice
   - 마감 2027-02-01 / 발주처 Městská doprava Teplice, p.o.
   - 원문: https://ted.europa.eu/en/notice/-/detail/903267-2026
@@ -226,6 +234,10 @@
   - 마감 2027-02-02 / 발주처 Dublin City Council
   - 원문: https://ted.europa.eu/en/notice/-/detail/900937-2026
 
+- [폴란드] Poland – Road traffic-control equipment – Dostawy stacjonarnych alkomatów dowodowych
+  - 마감 2027-02-03 / 발주처 Komenda Stołeczna Policji
+  - 원문: https://ted.europa.eu/en/notice/-/detail/912788-2026
+
 - [프랑스] France – Transport systems consultancy services – Renouvellement des systèmes d'information voyageurs du réseau de transport en commun du Grand Annecy
   - 마감 2027-02-08 / 발주처 GRAND ANNECY
   - 원문: https://ted.europa.eu/en/notice/-/detail/902953-2026
@@ -233,7 +245,3 @@
 - [인도] India - SOUTH ASIA- P179749- Uttarakhand Disaster Preparedness and Resilience Project - Procurement Plan
   - 마감 - / 발주처 Uttarakhand State Disaster Management Authority, Government of Uttarakhand
   - 원문: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099122326233527251
-
-- [Angola] Initial Project Information Document (PID) - Angola–Lobito Corridor Sustainable Plantation Forestry Value Chain  - P520413
-  - 마감 - / 발주처 -
-  - 원문: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099122426184027445
