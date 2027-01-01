@@ -146,41 +146,41 @@
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: AI타임스
    - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNkRpTzBBN2JhbE5maTlNa2s2YkEzcjE3ZVhzM25pSFkyTnRLSXU4N3o1SnpVTkxhV2NWMTRLTkYwRXdrdXZxMzRFVTBEaGVoM044TUlwX2pUcWZ6amp4LXBTRzl3YVVVVXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 마스오토, 美 대륙 7000㎞ 자율주행 물류 확대
-   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 아시아경제
-   - 원문: https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXV0TDgwUTNXVnFMcnE2OGY3RzhUcHZpNGVVTGNwa3VLRXJGeWlkYlVKc2NVRVBwTFJGYUdoNnNCVkx3a3ZROWozQXhHVXo0amswaTNfOXhuTm1VZmNaYnZ3OXZ3TktIOGxqU1pKMkZpd0lMdGFFTWRNc2F4VUM0RkJ3?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-13. 연매출 42억 올린다는 자율주행 트럭이 정말로 화물운송 기사를 대체하려면
-   - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 네이버 프리미엄콘텐츠
-   - 원문: https://news.google.com/rss/articles/CBMifkFVX3lxTE5fcXZvbnZhUVRMZTVQTjZqTHVnX1lHTWdNOV8zc0M5ZEsxc0pXaW1wUEtfb3NCOU92cXVSRDBFR2w3T0IwM3FlZGlkRUFhYUh2UnZhbVRudG1JZUFNcjgwd0RFYUlteEF0UFZLNkp3VFFmWm94TmJDSGVYdEhVQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-14. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
+12. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
    - 분야: 자율주행 / 게재일: 2026-12-30 / 매체: 울산저널i
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWmFFMjNmOW45NmRVV1dHeFoybmdTdVFhZHF0aXhlTGJXNlJtN2JZYTBERnJKbkNBbmFyamJGcmdOM0FHY1RfVXFlVXBHQ2pGbXd2cFFvU3NtZFVLNXkxalA1V29KYkthR0o4aEdDSzdGSVU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
+13. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
    - 분야: 기타 / 게재일: 2026-12-31 / 매체: 지디넷코리아
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zdG80Umx4WDVjbm00Q2dUUDZwVkp5WUpuNHFJd0dhOFB0bWhDbjlxU1JmaFF3b1MyTGJaQzV4bjdIMzA4RGxDNXp5RkdLTzltNmI3a2ln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
+14. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HYVo4X3ZxdWJiTjVCM3ZfdkYwdFFIWGxkU1k2eVBYWTVMSEs2QjVWd1VxZlBZOTRxS1M5TXBDV3ZZTU1Kcl91MndueXItVUJpbEF6TUZFbVpmZFlvM3hV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
+15. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UThqWHgwVzUwUW54WlkyVFY4dl94aUgzcUhnQXBtMFBYOHZJX05uZWZ5X3lCZkFkTjlTcEprYk84OElaN3kwSldkSDRwcVlWRTBTY3dLUWtiRGpuQ3I0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
+16. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
    - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
    - 원문: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02856886645683112&utm_source=chatgpt.com
 
-19. GM, 생성형 AI 결합된 '온스타 AI' 및 미래 자율주행 실내 비전 공개
-   - 분야: 자율주행 / 게재일: 2026-12-26 / 매체: 다나와 자동차
-   - 원문: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vbkY0cnFjS19sX3hieklvRkUtNFBzZ05CSnhQNFBSaDNZQjJCd3p1YnExNl9jMWlmOVB1aHI5eGVpSWV5T3BKUkx0R0hHQjBNWmdXRDF6VHBJc0NwYkE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 현대차 자율주행은 어디쯤 왔을까?
+17. 현대차 자율주행은 어디쯤 왔을까?
    - 분야: 자율주행 / 게재일: 2026-12-27 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMieEFVX3lxTE9ndXkzbUJFZFhFdUVsUFN0TmdjTHAwbmphX1NnVnhYZS1XdzZjOXlaempYNGFsbXFPUkRTMG5PMDhwak1IeDI0cjltU3JmRkk0ODFsU3FIY1VzS0NWc2VleUZheUUtUjhsdklqTzJRVDBfQ3B1Mm5qZg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+18. 비야디, 호라이즌 로보틱스 지분 확대…자율주행·로봇 경쟁력 강화
+   - 분야: 산업·투자 / 게재일: 2026-12-28 / 매체: 디지털투데이
+   - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tRklQVGNGWU1uYmdRczg4U2dEUEVDSmtxQ1JIWXR2ZXlTMmZDM0RIMVA0ZUFOdVpiTFZNcjM0LVB4eXRYLWZHejV3QmMzNTdDNTR1ZUk4T0pVcldSNm1xRFJkLW1hUGVURDBZTWMtU3A3VTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입
+   - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 로봇신문
+   - 원문: https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 스트라드비젼, 글로벌 완성차와 E2E 자율주행 양산 계약 체결
+   - 분야: 산업·투자 / 게재일: 2026-12-29 / 매체: 다나와 자동차
+   - 원문: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmpqc1p6TzAtUVlLd3QwUm1KWmxHbzRUZlo3cEM3dTdtWDRBUzNlLWxwdjRkMGNXblFDVVZpT1QxNW1lbjVUMnlDQkpsVnY0NnJTSFNaR3gzdXFTS1E1WGMwcENxVVdJN240M2dtNmxIMWpnNmxtdVNpcHFPLWFPQlJtOFhfaUxrcEFxUkV0QnViR3hiZjhCNHlaYll4NDR4SklsRGhmSU83cm5Bc1RGSU03YV9rV1lkd0Y5Szc0MmhsODcwQ3lhcFBWUWRuajdqSWtNdlBn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
