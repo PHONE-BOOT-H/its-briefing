@@ -1,4 +1,4 @@
-# ITS 브리핑 2027-01-01
+# ITS 브리핑 2027-01-02
 
 해외 ITS 기사·국내 ITS 기사·해외 발주 공고를 매일 06시에 모은 것입니다.
 이미 게시판에 올린 건, 관련도가 낮은 건, 원문이 오래된 건은 빼고 후보만 남겼습니다.
@@ -84,17 +84,17 @@
    - 분야: 신호·관제 / 게재일: 2026-12-29 / 매체: ITS Korea
    - 원문: https://www.emirates247.com/uae/dubai-new-years-eve-traffic-plan-rta-to-use-ai-to-predict-congestion-suggest-diversions-and-guide-drivers-via-smart-signs/9329
 
-18. Government approves INR 638 crore traffic management systems across 2,447 km of Rajasthan highways
-   - 분야: 신호·관제 / 게재일: 2026-12-25 / 매체: PropNewsTime
-   - 원문: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3ZjUWhSd3FacG9ZR0cwRjl6Vy05ZExhdHFMZEZLR29wN0VoV2dQdUJvV3FqU0FMdFhPMFd3NVRNTjVCVnpoNVhRUzBMSUI0ZmVlaHdGZ183VDU5RV85d3dzbWZxdGVlanhob0ZiUlBRVFpSZTg3b1U1NFJUM3R4ckV6S2FjMDljR0lDaUE1dnFiQk5FM3QyQVlKaW1QN1VhR3BSeVMwZG5DQkZpVzlpNVR5Wjlta3J5Si1VTGxuRGtxNHhoUHZ2TVZvcmRPWW5YZkIwNm5zZDdfMGxXdUgtVFROdXQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-19. Smart traffic management
-   - 분야: 신호·관제 / 게재일: 2026-12-29 / 매체: Amazon Web Services
-   - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYjQwbFMwT1FqdkUxVHJjMFpLenJXZTNobkg3cXA4SmRaakZoVGFzMWY5VExXVUszblZPVlpjaS1Yczk5WEoxVzV6SzdEU3p5c3hoNmIxSXl0V2REWWtr?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. CDA Continues Installation of Smart and Intelligent Traffic Management System in Islamabad to Modernise Traffic System
+18. CDA Continues Installation of Smart and Intelligent Traffic Management System in Islamabad to Modernise Traffic System
    - 분야: 신호·관제 / 게재일: 2026-12-31 / 매체: sabahnews.net
    - 원문: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdFFTMDRJdnUxbVJsMVZwcGVFcGNtbWV0THBiZFZkOFNzS1hFcDBrX3JDMklkbFhoQXN5WXdiQUpDWUtzWG5yVWREZ0JpdXBVeDlabE8xdkU4LUR3ZHpDZHJRcVYxUVJ5U1BScEViOFJWOFRTalJ1ZHp5OFRCSlRiVEhkR2RvU1hjbUgyeHlQZFZUXzV3bW1nM0t6bWliQ3BTcE1lUzJHb21RWEVCNnlsWUFfM1RObjVwaGphOXJid2U5cFFMd2Jkc2dvRHdHc0k1clFTWWVOZXN1dDlCSnJKZjZiREI3VWhlS2c?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. New traffic management system will see HGVs return to M48 Severn Bridge next month
+   - 분야: 신호·관제 / 게재일: 2026-12-31 / 매체: The Somerset Leveller
+   - 원문: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ3g2NUhhVWdOaE14dnoxaGFCWUU2WEJ2Y0psd2d5dkszWUMwV2syU1hGdWdfOFB6RDlxYnFIcG5DZUE1cjdPMUJ5RU9kUzYwTlpRRUF2a05HZXROeDRVTzRWZUlGT0g0Y2pFMUVNLXctQXJzd0dwX2E4XzY4eDhQZzNIT29JdW5nQkEyZ29USTlpSU81Z3d4TG9vOG1ST0JLMGVnMXVZdjMtQWxGV0pHamNURzBXMkxEMmttemxobjE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. New Year’s road closures announced across KuGompo City as traffic controls take effect
+   - 분야: 신호·관제 / 게재일: 2026-12-31 / 매체: Komani News
+   - 원문: https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVF3ckRJT1kzMURyOWxyQ0ktVVdoTHItUTBWU2Q3MWdEX2E3cXk2ZTlDMXMyZTRSaDYwMmtuQ1c5M2xZVzg0YTJXQWRndHQ3SXJjM0tKOXU1SV9WMjA0VGU3WmJnSGlNdTFkd3ZkeDVuZ2x4YVdaTFR4TDVGQlo4aERnd2pZTkdweUdCUjlyVGhfR2dVUlNuM1BsYy1pOWlPT1VqX2J4bVV0aUJtQjRpQg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
@@ -122,65 +122,65 @@
    - 분야: 신호·관제 / 게재일: 2026-12-30 / 매체: ITS Korea
    - 원문: https://megaeconomy.co.kr/news/newsview.php?ncode=1065597279719581
 
-6. 국토부, 자율주행 실증 무대 넓힌다…내년 차량 2000대 추가 투입
-   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 매일일보
-   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE0talVEdEhFWEtsV0VzdHFpQzM0WFN2c1FIMktSVXcyS3Znd0trRWNlVUc0QV9SZjdXdU9oOWJzeWpjTlAtWHVoYWVkVmRvdTRfLWlVY1ZfVEpvWExvaVRodTZOUjM?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-7. [지자체] 양주시, 통학로·생활도로 2곳 AI 충돌예측 시스템 구축·실증 완료
+6. [지자체] 양주시, 통학로·생활도로 2곳 AI 충돌예측 시스템 구축·실증 완료
    - 분야: 기타 / 게재일: 2026-12-29 / 매체: ITS Korea
    - 원문: https://www.newsis.com/view/NISX20261229_0003927637
 
-8. [지자체] 남양주시, ‘스마트 교통안전’ 구축…보행신호는 여유롭게, 차량신호는 또렷하게
+7. [지자체] 남양주시, ‘스마트 교통안전’ 구축…보행신호는 여유롭게, 차량신호는 또렷하게
    - 분야: 신호·관제 / 게재일: 2026-12-29 / 매체: ITS Korea
    - 원문: https://www.kyeonggi.com/article/20261229580544
 
-9. [회원사/동향] 주차장마다 따로 보던 CCTV…부천도시공사, 통합관제로 묶는다
+8. [회원사/동향] 주차장마다 따로 보던 CCTV…부천도시공사, 통합관제로 묶는다
    - 분야: 단속·집행 / 게재일: 2026-12-30 / 매체: ITS Korea
    - 원문: https://www.mt.co.kr/policy/2026/12/30/2026123010454722219
 
-10. 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
+9. 엔플럭스, 자율주행 순찰차·로봇 잇는 통합 관제 기술 개발
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 세이프투데이
    - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZVDZzSktNMUhOQnpCd21fNUxFX2x2WGNLNE1uQ05MX0owTEYydmZtZHozVk5fd1R6LXNLMTF4YXBBNW9WTC1WcHFkWUt1QjFybEtMdS1xVUhoMlh0NHRJZmxfNnBqNlRWRU5n0gFuQVVfeXFMT0o0cVdUVTNNMDFucVdjYmd3MU1RX0Q1dWNIcW5raG1RWDhTeGNRazBwU1hZSktpQWRaQjllalRId01xRTJ0cWlHY3hVUkxJR0R2QjA1U3VYaF82TGpmMXF3N3Axd3Nhck91Y1FLU1E?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-11. 마스오토, 미국 사업 힘입어 자율주행 화물운송 매출 ‘가속’
-   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: AI타임스
-   - 원문: https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNkRpTzBBN2JhbE5maTlNa2s2YkEzcjE3ZVhzM25pSFkyTnRLSXU4N3o1SnpVTkxhV2NWMTRLTkYwRXdrdXZxMzRFVTBEaGVoM044TUlwX2pUcWZ6amp4LXBTRzl3YVVVVXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+10. 연매출 42억 올린다는 자율주행 트럭이 정말로 화물운송 기사를 대체하려면
+   - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 네이버 프리미엄콘텐츠
+   - 원문: https://news.google.com/rss/articles/CBMifkFVX3lxTE5fcXZvbnZhUVRMZTVQTjZqTHVnX1lHTWdNOV8zc0M5ZEsxc0pXaW1wUEtfb3NCOU92cXVSRDBFR2w3T0IwM3FlZGlkRUFhYUh2UnZhbVRudG1JZUFNcjgwd0RFYUlteEF0UFZLNkp3VFFmWm94TmJDSGVYdEhVQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
+11. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
    - 분야: 자율주행 / 게재일: 2026-12-30 / 매체: 울산저널i
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWmFFMjNmOW45NmRVV1dHeFoybmdTdVFhZHF0aXhlTGJXNlJtN2JZYTBERnJKbkNBbmFyamJGcmdOM0FHY1RfVXFlVXBHQ2pGbXd2cFFvU3NtZFVLNXkxalA1V29KYkthR0o4aEdDSzdGSVU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
+12. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
    - 분야: 기타 / 게재일: 2026-12-31 / 매체: 지디넷코리아
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zdG80Umx4WDVjbm00Q2dUUDZwVkp5WUpuNHFJd0dhOFB0bWhDbjlxU1JmaFF3b1MyTGJaQzV4bjdIMzA4RGxDNXp5RkdLTzltNmI3a2ln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
+13. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HYVo4X3ZxdWJiTjVCM3ZfdkYwdFFIWGxkU1k2eVBYWTVMSEs2QjVWd1VxZlBZOTRxS1M5TXBDV3ZZTU1Kcl91MndueXItVUJpbEF6TUZFbVpmZFlvM3hV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
+14. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UThqWHgwVzUwUW54WlkyVFY4dl94aUgzcUhnQXBtMFBYOHZJX05uZWZ5X3lCZkFkTjlTcEprYk84OElaN3kwSldkSDRwcVlWRTBTY3dLUWtiRGpuQ3I0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-16. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
+15. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
    - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
    - 원문: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02856886645683112&utm_source=chatgpt.com
+
+16. 하노이시는 인공지능 카메라 설치 범위를 확대하여 교통 위반 단속을 현장에서 자동으로 실시하는 것을 목표로 하고 있다.
+   - 분야: 단속·집행 / 게재일: 2027-01-01 / 매체: Vietnam.vn
+   - 원문: https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUk2ZjlwWnJNTVpnTHl4S1hXQ3BEUmZ4N0t1ODBFdktwdGlybFFsVEhaZ0Z2N3pNZDh6RkYzRGNRcU9RMWl3dlNERnU0aFF0RVhCZHVOamJ4RGd6OE1Hc3ludEw4bk91RTU2b3k4YjlTSXFsc0dmc2lJdXdCZlRZbWEwcHdHWXpiV0lWN0ZZSHRUNm4xdXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 17. 현대차 자율주행은 어디쯤 왔을까?
    - 분야: 자율주행 / 게재일: 2026-12-27 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMieEFVX3lxTE9ndXkzbUJFZFhFdUVsUFN0TmdjTHAwbmphX1NnVnhYZS1XdzZjOXlaempYNGFsbXFPUkRTMG5PMDhwak1IeDI0cjltU3JmRkk0ODFsU3FIY1VzS0NWc2VleUZheUUtUjhsdklqTzJRVDBfQ3B1Mm5qZg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 비야디, 호라이즌 로보틱스 지분 확대…자율주행·로봇 경쟁력 강화
+18. 박민우 포티투닷 대표 "2027년, 현대차 자율주행 기술 제품으로 선보일 것"
+   - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 매일일보
+   - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jM1dQUFFBdmhFS2EzcWdiLW1HSG5wUmdPVzFFemRoTnNVdkIzMnZMWFd2WjB0VDh0UGpRWWtET0VlX2FzX2RJOEx2X0RwaTVNekxRV1duclhGaThfSlBjNnF5Nlc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+19. 비야디, 호라이즌 로보틱스 지분 확대…자율주행·로봇 경쟁력 강화
    - 분야: 산업·투자 / 게재일: 2026-12-28 / 매체: 디지털투데이
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tRklQVGNGWU1uYmdRczg4U2dEUEVDSmtxQ1JIWXR2ZXlTMmZDM0RIMVA0ZUFOdVpiTFZNcjM0LVB4eXRYLWZHejV3QmMzNTdDNTR1ZUk4T0pVcldSNm1xRFJkLW1hUGVURDBZTWMtU3A3VTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입
+20. 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입
    - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 로봇신문
    - 원문: https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-20. 스트라드비젼, 글로벌 완성차와 E2E 자율주행 양산 계약 체결
-   - 분야: 산업·투자 / 게재일: 2026-12-29 / 매체: 다나와 자동차
-   - 원문: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmpqc1p6TzAtUVlLd3QwUm1KWmxHbzRUZlo3cEM3dTdtWDRBUzNlLWxwdjRkMGNXblFDVVZpT1QxNW1lbjVUMnlDQkpsVnY0NnJTSFNaR3gzdXFTS1E1WGMwcENxVVdJN240M2dtNmxIMWpnNmxtdVNpcHFPLWFPQlJtOFhfaUxrcEFxUkV0QnViR3hiZjhCNHlaYll4NDR4SklsRGhmSU83cm5Bc1RGSU03YV9rV1lkd0Y5Szc0MmhsODcwQ3lhcFBWUWRuajdqSWtNdlBn?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
