@@ -90,7 +90,7 @@
 
 19. New traffic management system will see HGVs return to M48 Severn Bridge next month
    - 분야: 신호·관제 / 게재일: 2026-12-31 / 매체: The Somerset Leveller
-   - 원문: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ3g2NUhhVWdOaE14dnoxaGFCWUU2WEJ2Y0psd2d5dkszWUMwV2syU1hGdWdfOFB6RDlxYnFIcG5DZUE1cjdPMUJ5RU9kUzYwTlpRRUF2a05HZXROeDRVTzRWZUlGT0g0Y2pFMUVNLXctQXJzd0dwX2E4XzY4eDhQZzNIT29JdW5nQkEyZ29USTlpSU81Z3d4TG9vOG1ST0JLMGVnMXVZdjMtQWxGV0pHamNURzBXMkxEMmttemxobjE?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+   - 원문: https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3k1WlRUTE5aWS1HcGpmdjJYcmYyMnlMVDNPb2pzLTM1MHNnblpqcWdKRUFodlpzYXlLTmlkdjRIcWFOOHRQcWpnZTVRdldURHNONFRVM0lnNHViM0ZoUUNyQU5WeExHVUI2dmU0WmFfZzFud0pOcDVJVHhxMUttT3BVb0g1bzZKc2Q5MFhnTEc3bzBvd250VDJILXRqTU8yV1p0QlFJN29NdzlOWGFiNF8wOFVFaWVNZmVYZw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 20. New Year’s road closures announced across KuGompo City as traffic controls take effect
    - 분야: 신호·관제 / 게재일: 2026-12-31 / 매체: Komani News
@@ -138,49 +138,49 @@
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 세이프투데이
    - 원문: https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZVDZzSktNMUhOQnpCd21fNUxFX2x2WGNLNE1uQ05MX0owTEYydmZtZHozVk5fd1R6LXNLMTF4YXBBNW9WTC1WcHFkWUt1QjFybEtMdS1xVUhoMlh0NHRJZmxfNnBqNlRWRU5n0gFuQVVfeXFMT0o0cVdUVTNNMDFucVdjYmd3MU1RX0Q1dWNIcW5raG1RWDhTeGNRazBwU1hZSktpQWRaQjllalRId01xRTJ0cWlHY3hVUkxJR0R2QjA1U3VYaF82TGpmMXF3N3Axd3Nhck91Y1FLU1E?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-10. 연매출 42억 올린다는 자율주행 트럭이 정말로 화물운송 기사를 대체하려면
-   - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 네이버 프리미엄콘텐츠
-   - 원문: https://news.google.com/rss/articles/CBMifkFVX3lxTE5fcXZvbnZhUVRMZTVQTjZqTHVnX1lHTWdNOV8zc0M5ZEsxc0pXaW1wUEtfb3NCOU92cXVSRDBFR2w3T0IwM3FlZGlkRUFhYUh2UnZhbVRudG1JZUFNcjgwd0RFYUlteEF0UFZLNkp3VFFmWm94TmJDSGVYdEhVQQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
-
-11. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
+10. 자율주행 버스부터 광역전철까지…울산 시민 이동권은?
    - 분야: 자율주행 / 게재일: 2026-12-30 / 매체: 울산저널i
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE8zWmFFMjNmOW45NmRVV1dHeFoybmdTdVFhZHF0aXhlTGJXNlJtN2JZYTBERnJKbkNBbmFyamJGcmdOM0FHY1RfVXFlVXBHQ2pGbXd2cFFvU3NtZFVLNXkxalA1V29KYkthR0o4aEdDSzdGSVU?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-12. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
+11. 채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창
    - 분야: 기타 / 게재일: 2026-12-31 / 매체: 지디넷코리아
    - 원문: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zdG80Umx4WDVjbm00Q2dUUDZwVkp5WUpuNHFJd0dhOFB0bWhDbjlxU1JmaFF3b1MyTGJaQzV4bjdIMzA4RGxDNXp5RkdLTzltNmI3a2ln?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-13. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
+12. 중국 자율주행 스타트업 모멘타, 상하이 모터쇼서 글로벌 자동차 브랜드와 대규모 협력 계약
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HYVo4X3ZxdWJiTjVCM3ZfdkYwdFFIWGxkU1k2eVBYWTVMSEs2QjVWd1VxZlBZOTRxS1M5TXBDV3ZZTU1Kcl91MndueXItVUJpbEF6TUZFbVpmZFlvM3hV?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-14. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
+13. 우버, 중국 자율주행 기업들과 손잡고 글로벌 로보택시 시장 공략 강화
    - 분야: 자율주행 / 게재일: 2026-12-31 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UThqWHgwVzUwUW54WlkyVFY4dl94aUgzcUhnQXBtMFBYOHZJX05uZWZ5X3lCZkFkTjlTcEprYk84OElaN3kwSldkSDRwcVlWRTBTY3dLUWtiRGpuQ3I0?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-15. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
+14. [지자체] "여기 주차해도 될까?"…공공데이터 63만건, 피지컬 AI 학습에 쓴다
    - 분야: 대중교통·물류 / 게재일: 2026-12-28 / 매체: ITS Korea
    - 원문: https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02856886645683112&utm_source=chatgpt.com
 
-16. 하노이시는 인공지능 카메라 설치 범위를 확대하여 교통 위반 단속을 현장에서 자동으로 실시하는 것을 목표로 하고 있다.
+15. 하노이시는 인공지능 카메라 설치 범위를 확대하여 교통 위반 단속을 현장에서 자동으로 실시하는 것을 목표로 하고 있다.
    - 분야: 단속·집행 / 게재일: 2027-01-01 / 매체: Vietnam.vn
    - 원문: https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUk2ZjlwWnJNTVpnTHl4S1hXQ3BEUmZ4N0t1ODBFdktwdGlybFFsVEhaZ0Z2N3pNZDh6RkYzRGNRcU9RMWl3dlNERnU0aFF0RVhCZHVOamJ4RGd6OE1Hc3ludEw4bk91RTU2b3k4YjlTSXFsc0dmc2lJdXdCZlRZbWEwcHdHWXpiV0lWN0ZZSHRUNm4xdXc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-17. 현대차 자율주행은 어디쯤 왔을까?
+16. 현대차 자율주행은 어디쯤 왔을까?
    - 분야: 자율주행 / 게재일: 2026-12-27 / 매체: 다나와 자동차
    - 원문: https://news.google.com/rss/articles/CBMieEFVX3lxTE9ndXkzbUJFZFhFdUVsUFN0TmdjTHAwbmphX1NnVnhYZS1XdzZjOXlaempYNGFsbXFPUkRTMG5PMDhwak1IeDI0cjltU3JmRkk0ODFsU3FIY1VzS0NWc2VleUZheUUtUjhsdklqTzJRVDBfQ3B1Mm5qZg?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-18. 박민우 포티투닷 대표 "2027년, 현대차 자율주행 기술 제품으로 선보일 것"
+17. 박민우 포티투닷 대표 "2027년, 현대차 자율주행 기술 제품으로 선보일 것"
    - 분야: 자율주행 / 게재일: 2026-12-28 / 매체: 매일일보
    - 원문: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jM1dQUFFBdmhFS2EzcWdiLW1HSG5wUmdPVzFFemRoTnNVdkIzMnZMWFd2WjB0VDh0UGpRWWtET0VlX2FzX2RJOEx2X0RwaTVNekxRV1duclhGaThfSlBjNnF5Nlc?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-19. 비야디, 호라이즌 로보틱스 지분 확대…자율주행·로봇 경쟁력 강화
+18. 비야디, 호라이즌 로보틱스 지분 확대…자율주행·로봇 경쟁력 강화
    - 분야: 산업·투자 / 게재일: 2026-12-28 / 매체: 디지털투데이
    - 원문: https://news.google.com/rss/articles/CBMic0FVX3lxTE9tRklQVGNGWU1uYmdRczg4U2dEUEVDSmtxQ1JIWXR2ZXlTMmZDM0RIMVA0ZUFOdVpiTFZNcjM0LVB4eXRYLWZHejV3QmMzNTdDNTR1ZUk4T0pVcldSNm1xRFJkLW1hUGVURDBZTWMtU3A3VTQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
-20. 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입
+19. 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입
    - 분야: 자율주행 / 게재일: 2026-12-29 / 매체: 로봇신문
    - 원문: https://news.google.com/rss/articles/CBMibEFVX3lxTFBxVjR5d3FQODZxOEgwVFJxZkZWV25qZjN1R19pTzN0TFFOZlFYMGhMOHFuRWJ0clJCY0txMWVPcGRic0VPa3piWXpSeE1KSUwzOTV4NDA0TDcxbC1JTU1vQklJOVhqRllNYjBTdQ?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
+
+20. 스트라드비젼, 글로벌 완성차와 E2E 자율주행 양산 계약 체결
+   - 분야: 산업·투자 / 게재일: 2026-12-29 / 매체: 다나와 자동차
+   - 원문: https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVHBCYWZLWGgwblNYMlJmYTE4LXdrLVN2aWJWeEVxaVBqN0RvXy0xNkw2Y1pfeFZxT3k4SEY0Q2xkanJ0dUFyU05TaFNPTnBZVGpfRDNrbmZrUzlFSGR6Sk1HZHZBX1RIdXVDWTBwUXdIb2VfRmpkazNrVk1hci1PS1FfWHo0MVNfLXhFS1RfRmhwTFpHel9EWklFRG5FdEgtQ3NqWjVpSm1ZSjFXZjZDVzRhZ3RTcGh0RTVpaU9Yd01ycUhsSG1VVDRBMjJpbnkwaGZhbXRLbk9IX21zMmVicFlJbUFMWGI3Qk8wM0d2WG55UlBrNjJ5TFQ0cXFndw?oc=5  (구글뉴스 경유 — 브라우저로 열면 원문으로 이동)
 
 ---
 
